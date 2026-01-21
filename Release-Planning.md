@@ -2,5 +2,5 @@
 # Sprint Summary Example
 | Story ID    | Planned Story Points| Status             |
 | --------    | -------             | ------             |
-| [Link Text](WikiPage)      | 1                   | Done               |
-| US-0.2      | 999                 | Pushed To Sprint 2 |
+| [US-0.1](https://github.com/das-bhaskar/Conco-ordinates/wiki/Requirements#us-01)      | 1                   | Done               |
+| [US-0.2](https://github.com/das-bhaskar/Conco-ordinates/wiki/Requirements#us-02)      | 999                 | Pushed To Sprint 2 |
