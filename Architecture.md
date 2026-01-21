@@ -2,7 +2,7 @@
 >Describe the architectural style adopted and justify.
 # Domain Model
 >Example Below
-<img width="403" height="172" alt="image" src="https://github.com/user-attachments/assets/b5c7a6fa-8f50-49fd-893f-6941372af660" />
+<img width="2301" height="1512" alt="Domain-Model" src="https://github.com/user-attachments/assets/c7fbe9ae-ab4c-44c0-8630-ee6e16fdba86" />
 
 # Component Diagram
 >Example Below
