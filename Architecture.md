@@ -3,15 +3,19 @@
 # Domain Model
 >Example Below
 <img width="403" height="172" alt="image" src="https://github.com/user-attachments/assets/b5c7a6fa-8f50-49fd-893f-6941372af660" />
+
 # Component Diagram
 >Example Below
 <img width="147" height="164" alt="image" src="https://github.com/user-attachments/assets/9bb881e2-40de-407f-a572-59bdb0cb3b0f" />
+
 # ER Diagram
 >Example Below
 <img width="360" height="137" alt="image" src="https://github.com/user-attachments/assets/76898942-a56f-41a0-8d31-7212e8582c81" />
+
 # Class Diagram
 >Example Below
 <img width="403" height="172" alt="image" src="https://github.com/user-attachments/assets/b5c7a6fa-8f50-49fd-893f-6941372af660" />
+
 # Design Patterns
 ## Example: Strategy Pattern (Best Pattern)
 ### Description
