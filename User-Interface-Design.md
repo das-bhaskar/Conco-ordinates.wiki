@@ -97,28 +97,6 @@ This section describes representative users of the system. The personas were des
 - Large clickable buttons
 - Avoid drag-and-drop as the only interaction method
 
----
-
-## Persona 5: David Miller – Deaf User
-
-**Age:** 35  
-**Background:** Software tester  
-**Technical proficiency:** High  
-**Disability:** Deaf  
-
-### Goals
-- Access all information visually
-- Use the system without audio-based cues
-
-### Tasks
-- Read system notifications
-- View tutorial content
-- Respond to system alerts
-
-### Accessibility Considerations
-- Captions for all videos
-- Visual alerts instead of audio-only notifications
-- Clear written instructions
 
 # Equity
 > Equity research here
