@@ -13,7 +13,7 @@
 #### [[US-02]](https://github.com/das-bhaskar/Conco-ordinates/issues/10): See 3d building
 > As a Student who like 3d, when I am looking at the outdoor campus map, I want to see all building in 3d and the campus building distinguishable from the city building.
 
-#### [[US-3]](https://github.com/das-bhaskar/Conco-ordinates/issues/11): See one map at a time
+#### [[US-03]](https://github.com/das-bhaskar/Conco-ordinates/issues/11): See one map at a time
 > As a student, I want to be able to look at SGW map and Loyola map one at a time.(with a button preferably)
 
 #### [[US-04]](https://github.com/das-bhaskar/Conco-ordinates/issues/12): See which building I am in
