@@ -19,7 +19,7 @@
 #### [[US-04]](https://github.com/das-bhaskar/Conco-ordinates/issues/12): See which building I am in
 > As a user, I want to be able to see the building I am currently located in.
 
-#### US-05: Learn info about each building
+#### [[US-05]](https://github.com/das-bhaskar/Conco-ordinates/issues/13): Learn info about each building
 > As a user, I want to be able to somehow see more information about each building so that I know useful extra information about each building of Concordia.
 
 #### US-06: Generate route between two building
