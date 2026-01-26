@@ -10,7 +10,7 @@
 #### [[US-01]](https://github.com/das-bhaskar/Conco-ordinates/issues/9): View both campus map
 > As a Student, I want the ability to access both the map of SGW and Loyola Campus so I can familiarize myself with both layout of the campuses.
 
-#### US-02: See 3d building
+#### [[US-02]](https://github.com/das-bhaskar/Conco-ordinates/issues/10): See 3d building
 > As a Student who like 3d, when I am looking at the outdoor campus map, I want to see all building in 3d and the campus building distinguishable from the city building.
 
 #### US-15: Get direction between rooms in different buildings
