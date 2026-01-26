@@ -37,12 +37,5 @@ This retrospective summarizes the outcomes of Sprint 1, identifies areas for imp
 
 ---
 
-## Product Owner Feedback
-- The product owner appreciated the structured backlog and clear user stories.
-- Suggested improving UI mockups by increasing contrast and simplifying navigation.
-- Recommended prioritizing core features for Sprint 2 to ensure timely delivery.
-
----
-
 ## Conclusion
 Sprint 1 successfully established the foundation for the project. The team will apply the lessons learned to improve planning, communication, and accessibility considerations in Sprint 2.
