@@ -48,10 +48,7 @@ This screen allows users to select a campus from a list of available options bef
 
 ## Mockup 3: Map View
 
-![Map View Mockup](UPLOAD_MAP_IMAGE_HERE)
-
-**Related User Story:**  
-US-03 – As a user, I want to view a map so that I can navigate the campus effectively.
+![map](https://github.com/user-attachments/assets/d26d69de-6ccf-4f17-a5ee-b4741a17ce0e)
 
 **Description:**  
 The map view displays the campus map with interactive elements that allow users to explore buildings and routes.
@@ -69,10 +66,8 @@ The map view displays the campus map with interactive elements that allow users 
 
 ## Mockup 4: Building and Floor Selection
 
-![Building and Floor Selection Mockup](UPLOAD_BUILDING_FLOOR_IMAGE_HERE)
 
-**Related User Story:**  
-US-04 – As a user, I want to select a building and floor so that I can view detailed floor information.
+![building](https://github.com/user-attachments/assets/c06713da-7b7a-403e-9dc8-16aab017bbaa)
 
 **Description:**  
 This screen allows users to choose a building and specific floor using a simple selection interface.
