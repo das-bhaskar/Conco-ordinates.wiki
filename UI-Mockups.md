@@ -6,7 +6,7 @@ This page presents the UI mockups for the user stories planned for Sprint 2. The
 
 ## Mockup 1: Login Screen
 
-![Login Screen Mockup]!
+
 ![login](https://github.com/user-attachments/assets/c7a5703e-ab7a-4985-8e08-39fa1cd2c0c0)
 
 
@@ -28,10 +28,9 @@ The login screen allows users to authenticate using their credentials. The layou
 
 ## Mockup 2: Campus Selection Screen
 
-![Campus Selection Mockup](UPLOAD_CAMPUS_IMAGE_HERE)
 
-**Related User Story:**  
-US-02 – As a user, I want to select a campus so that I can view relevant maps and buildings.
+![campus](https://github.com/user-attachments/assets/588d8ff1-e453-49c1-8427-7e2f2bba9c58)
+
 
 **Description:**  
 This screen allows users to select a campus from a list of available options before accessing the map.
