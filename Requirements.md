@@ -13,10 +13,10 @@
 #### [[US-02]](https://github.com/das-bhaskar/Conco-ordinates/issues/10): See 3d building
 > As a Student who like 3d, when I am looking at the outdoor campus map, I want to see all building in 3d and the campus building distinguishable from the city building.
 
-#### US-15: Get direction between rooms in different buildings
-> As a student, I want to be able to plan my trip from a room in SGW and loyola and vice versa (or from Building to Building in the same campus), so that I can move quickly between room not in the same building.
+#### [[US-3]](https://github.com/das-bhaskar/Conco-ordinates/issues/11): See one map at a time
+> As a student, I want to be able to look at SGW map and Loyola map one at a time.(with a button preferably)
 
-#### US-04: See which building I am in
+#### [[US-04]](https://github.com/das-bhaskar/Conco-ordinates/issues/12): See which building I am in
 > As a user, I want to be able to see the building I am currently located in.
 
 #### US-05: Learn info about each building
