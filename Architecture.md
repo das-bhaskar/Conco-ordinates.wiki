@@ -1,12 +1,10 @@
 # Overview
 >Describe the architectural style adopted and justify.
 # Domain Model
->Example Below
 <img width="2301" height="850" alt="Domain-Model" src="https://github.com/user-attachments/assets/c7fbe9ae-ab4c-44c0-8630-ee6e16fdba86" />
 
 # Component Diagram
->Example Below
-<img width="147" height="164" alt="image" src="https://github.com/user-attachments/assets/9bb881e2-40de-407f-a572-59bdb0cb3b0f" />
+<img width="1257" height="647" alt="image" src="https://github.com/user-attachments/assets/69e629d3-d00a-470c-8750-510b3598e4a3" />
 
 # ER Diagram
 >Example Below
