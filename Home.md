@@ -6,7 +6,7 @@
 * Semester: Winter 2026
 * Group: IRS
 
-Conco-ordinates is a campus navigation and guidance system designed to help Concordia University students navigate efficiently across the SGW and Loyola campuses. The system focuses on outdoor and indoor navigation, accessibility-aware routing, and schedule-based directions to classrooms. The goal of the project is to improve students’ day-to-day campus experience by reducing navigation friction and improving accessibility.
+**Conco-ordinates** is a campus navigation and guidance system designed to help Concordia University students navigate efficiently across the SGW and Loyola campuses. The system focuses on outdoor and indoor navigation, accessibility-aware routing, and schedule-based directions to classrooms. The goal of the project is to improve students’ day-to-day campus experience by reducing navigation friction and improving accessibility.
 
 **1. Introduction**
 
