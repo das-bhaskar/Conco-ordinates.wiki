@@ -11,8 +11,7 @@
 <img width="360" height="137" alt="image" src="https://github.com/user-attachments/assets/76898942-a56f-41a0-8d31-7212e8582c81" />
 
 # Class Diagram
->Example Below
-<img width="403" height="172" alt="image" src="https://github.com/user-attachments/assets/b5c7a6fa-8f50-49fd-893f-6941372af660" />
+<img width="1532" height="1172" alt="image" src="https://github.com/user-attachments/assets/002b49c2-7a6e-4dfb-80ea-60421ad71dfe" />
 
 # Design Patterns
 ## Strategy Design Pattern
