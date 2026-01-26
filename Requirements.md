@@ -7,7 +7,7 @@
 
 ### Epic 1 - Users can explore and navigate campus map
 
-#### US-01: View both campus map
+#### [[US-01]](https://github.com/das-bhaskar/Conco-ordinates/issues/9): View both campus map
 > As a Student, I want the ability to access both the map of SGW and Loyola Campus so I can familiarize myself with both layout of the campuses.
 
 #### US-02: See 3d building
