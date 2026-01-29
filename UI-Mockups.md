@@ -20,9 +20,6 @@ The login screen allows users to authenticate using their credentials. The layou
 - Clear error messages displayed in text
 - Labels associated with all input fields
 
-**Product Owner Feedback:**
-- Improve visibility of error messages
-- Ensure login button is clearly distinguishable
 
 ---
 
@@ -40,9 +37,6 @@ This screen allows users to select a campus from a list of available options bef
 - Text labels in addition to icons
 - Logical tab order for keyboard navigation
 
-**Product Owner Feedback:**
-- Add brief descriptions for each campus
-- Highlight the currently selected campus
 
 ---
 
@@ -58,9 +52,6 @@ The map view displays the campus map with interactive elements that allow users 
 - High-contrast markers for buildings
 - Text-based alternatives for map information
 
-**Product Owner Feedback:**
-- Improve contrast of map markers
-- Add a legend explaining symbols
 
 ---
 
@@ -77,9 +68,6 @@ This screen allows users to choose a building and specific floor using a simple 
 - No reliance on drag-and-drop interactions
 - Visual and text feedback for selected options
 
-**Product Owner Feedback:**
-- Make floor numbers more prominent
-- Add a confirmation indicator for selected building and floor
 
 ---
 
