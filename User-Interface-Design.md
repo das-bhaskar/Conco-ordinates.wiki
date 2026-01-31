@@ -77,7 +77,23 @@ This section describes representative users of the system. The personas were des
 
 
 # Equity
-> Equity research here
+
+Ensuring that our software is accessible to as many people as possible is a key design consideration. Accessibility not only improves usability for people with disabilities but also makes the system more inclusive for all users, including illiterate or marginalized populations.
+
+### 1. Users with Disabilities
+- **Color-blind users**: We ensure that color is not the only means of conveying information. Use high-contrast palettes and text labels alongside color coding.
+- **Blind or visually impaired users**: The UI supports screen readers and provides descriptive alt text for images and icons.
+- **Users with motor impairments**: Keyboard navigation is fully supported, and buttons are large enough to accommodate users with limited dexterity.
+
+### 2. Users with limited reading skills
+- Use clear icons, visual cues, and minimal text.
+- Provide tooltips or visual explanations for important actions.
+- Avoid complex jargon and technical language.
+
+### 3. Marginalized Users
+- Ensure that color, language, and UI design are culturally neutral.
+- Avoid assumptions about gender, ethnicity, or socioeconomic status.
+- Design workflows that are simple and intuitive, reducing barriers to entry.
 
 
 # UI Mockups 
