@@ -1,7 +1,7 @@
 # Sprint 1 Retrospective
 
 **Sprint Duration:** Sprint 1  
-**Participants:** Development Team, Product Owner  
+**Participants:** Development Team  
 
 This retrospective summarizes the outcomes of Sprint 1, identifies areas for improvement, and documents feedback received from the product owner.
 
@@ -9,7 +9,7 @@ This retrospective summarizes the outcomes of Sprint 1, identifies areas for imp
 
 ## What Went Well
 - The team successfully set up the GitHub repository and collaboration workflow.
-- GitHub Wiki and Projects were configured early, which improved team organization.
+- GitHub Wiki and Projects were configured, which improved team organization.
 - Team communication was consistent through regular meetings and online collaboration tools.
 - Initial user stories and acceptance criteria were clearly defined.
 
@@ -18,7 +18,6 @@ This retrospective summarizes the outcomes of Sprint 1, identifies areas for imp
 ## What Could Be Improved
 - Time estimation for documentation tasks was underestimated.
 - Some team members required additional time to familiarize themselves with GitHub Projects and Wiki features.
-- UI mockups could have been reviewed earlier to allow more time for iteration.
 
 ---
 
@@ -31,7 +30,6 @@ This retrospective summarizes the outcomes of Sprint 1, identifies areas for imp
 
 ## Action Items for Next Sprint
 - Allocate more time for documentation and design-related tasks.
-- Schedule earlier review sessions with the product owner.
 - Prioritize accessibility considerations when implementing UI and user stories.
 - Refine backlog items to ensure they are achievable within the sprint timeframe.
 
