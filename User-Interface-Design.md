@@ -18,7 +18,7 @@ This section describes representative users of the system. The personas were des
 
 ### Tasks
 - Navigate pages using keyboard shortcuts
-- Submit forms and read notifications
+- Navigate and read notifications
 - Review text-based content
 
 ### Accessibility Considerations
@@ -74,28 +74,6 @@ This section describes representative users of the system. The personas were des
 - Avoid technical jargon
 - Short instructions and clear feedback
 
----
-
-## Persona 4: Sophie Chen – User with Temporary Hand Injury
-
-**Age:** 27  
-**Background:** Graduate student recovering from a wrist injury  
-**Technical proficiency:** High  
-**Limitation:** Limited mouse usage  
-
-### Goals
-- Use the system without precise mouse movements
-- Complete tasks efficiently using keyboard or touch input
-
-### Tasks
-- Navigate between pages
-- Fill out and submit forms
-- Review system responses
-
-### Accessibility Considerations
-- Full keyboard accessibility
-- Large clickable buttons
-- Avoid drag-and-drop as the only interaction method
 
 
 # Equity
