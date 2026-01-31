@@ -100,8 +100,7 @@ This section describes representative users of the system. The personas were des
 
 # Equity
 > Equity research here
-# Mockups
-> Mockups here
+
 
 # UI Mockups 
 
