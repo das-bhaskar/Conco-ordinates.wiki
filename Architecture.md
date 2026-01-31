@@ -58,138 +58,73 @@ The Strategy design pattern enhances the modularity and extensibility of the sys
 
 # External Libraries and Frameworks
 
-This section explores external libraries and frameworks that may be used in the project. Each option is evaluated based on usability, scalability, learning curve, and accessibility support.
+This section explores external libraries and frameworks that were investigated for the project. Each option is evaluated based on **usability, scalability, learning curve, and accessibility support**.
 
 ---
 
-## Frontend Frameworks
+### Frontend / UI Frameworks
 
-### React.js
+#### Android SDK (Jetpack)
 **Description:**  
-React is a JavaScript library for building user interfaces using reusable components.
+Jetpack is a collection of Android libraries that simplify UI development and ensure modern app architecture.
 
 **Pros:**
-- Component-based architecture improves code reuse
-- Large community and ecosystem
-- Excellent support for accessibility (ARIA, screen readers)
-- Works well with modern UI libraries (Material UI, Tailwind)
+- Provides reusable components and modern architecture patterns (ViewModel, LiveData, Navigation)
+- Strong community support
+- Built-in accessibility features (TalkBack support, content descriptions)
 
 **Cons:**
-- Steep learning curve for beginners
-- Requires additional libraries for routing and state management
-- JSX syntax may be confusing initially
+- Requires learning Android-specific patterns and APIs
+- Limited to Android ecosystem
 
 **Accessibility Notes:**
-- Strong ARIA support
-- Compatible with screen readers
-- Encourages semantic HTML
+- Supports semantic UI components
+- Provides tools for accessibility testing and screen reader compatibility
 
 ---
 
-### Angular
+#### Unity 
 **Description:**  
-Angular is a full-featured frontend framework developed by Google.
+Unity is a cross-platform game engine for creating 2D/3D interactive applications, which can be integrated with Android apps.
 
 **Pros:**
-- Built-in routing, forms, and HTTP support
-- Strong TypeScript integration
-- Clear project structure
+- Excellent for 3D visualization, maps, and AR features
+- Large library of plugins and assets
+- Supports cross-platform deployment
 
 **Cons:**
-- Very steep learning curve
-- Heavy framework for small projects
-- More boilerplate code
+- Steep learning curve for mobile integration
+- Increases app size
+- Might require bridging between Unity and native Android code
 
 **Accessibility Notes:**
-- Good built-in accessibility tools
-- Requires proper configuration for optimal results
+- Unity has accessibility plugins, but many accessibility features must be implemented manually
 
 ---
 
-## UI Component Libraries
+### Backend / Networking Libraries
 
-### Bootstrap
+#### Retrofit
 **Description:**  
-Bootstrap is a CSS framework for building responsive web interfaces quickly.
+A type-safe HTTP client for Android and Java, commonly used for REST APIs.
 
 **Pros:**
-- Easy to learn and use
-- Responsive by default
-- Large collection of prebuilt components
+- Simplifies API calls and parsing JSON
+- Large community and documentation
+- Supports asynchronous requests
 
 **Cons:**
-- Limited customization without overriding styles
-- Websites can look generic
-- Less modern than newer frameworks
+- Requires learning annotations and data models
 
 **Accessibility Notes:**
-- Many components are keyboard accessible
-- Requires care to ensure proper contrast ratios
+- Backend APIs should provide readable error messages that frontend can use for accessibility purposes
+
 
 ---
 
-### Tailwind CSS
-**Description:**  
-Tailwind is a utility-first CSS framework for building custom designs.
+### Diagramming & Documentation Tools
 
-**Pros:**
-- Highly customizable
-- Encourages consistent design
-- Smaller final CSS size
-
-**Cons:**
-- HTML can become cluttered with many classes
-- Requires design decisions upfront
-
-**Accessibility Notes:**
-- Makes it easy to enforce contrast and spacing
-- Developer is responsible for accessibility compliance
-
----
-
-## Backend Frameworks
-
-### Node.js with Express
-**Description:**  
-Express is a lightweight backend framework for building APIs using Node.js.
-
-**Pros:**
-- Simple and flexible
-- Large ecosystem of middleware
-- Fast development cycle
-
-**Cons:**
-- Less structured than full frameworks
-- Requires manual setup for security and validation
-
-**Accessibility Notes:**
-- Accessibility handled mainly at frontend
-- Can provide accessible error messages via APIs
-
----
-
-### ASP.NET Core
-**Description:**  
-ASP.NET Core is a backend framework developed by Microsoft.
-
-**Pros:**
-- High performance
-- Strong security features
-- Excellent tooling support
-
-**Cons:**
-- Steeper learning curve
-- Less flexible than lightweight frameworks
-
-**Accessibility Notes:**
-- Built-in support for accessibility standards
-- Good integration with accessible frontend frameworks
-
----
-
-## Diagramming & Documentation Tools
-
-### Draw.io
+#### Draw.io
 **Description:**  
 Tool for creating diagrams such as domain models and component diagrams.
 
@@ -200,30 +135,33 @@ Tool for creating diagrams such as domain models and component diagrams.
 
 **Cons:**
 - Manual updates required
-- Limited collaboration features
+- Limited real-time collaboration
 
----
-
-### Figma
+#### Figma
 **Description:**  
-Figma is a collaborative UI design and prototyping tool.
+Collaborative UI design and prototyping tool.
 
 **Pros:**
-- Real-time collaboration
+- Real-time collaboration and feedback
 - Easy to share mockups
-- Good accessibility testing features
+- Accessibility testing features for color contrast and layout
 
 **Cons:**
 - Requires internet access
-- Advanced features require paid plan
+- Some advanced features require a paid plan
 
 **Accessibility Notes:**
-- Supports color contrast checks
-- Useful for designing inclusive interfaces
+- Useful for designing inclusive interfaces and checking contrast ratios
 
 ---
 
-## Summary
+### Summary
+The selected libraries and frameworks were investigated based on:
+- Project requirements and platform (Android + optional Unity)
+- Team experience
+- Accessibility and inclusivity needs
 
-The selected libraries and frameworks will be chosen based on project requirements, team experience, and accessibility needs. Priority will be given to tools that support inclusive design, scalability, and maintainability.
-
+**Priority** will be given to tools that support:
+- Inclusive and accessible design  
+- Scalability and maintainability  
+- Smooth integration within Android Studio and potential Unity modules
