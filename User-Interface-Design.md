@@ -82,7 +82,7 @@ This section describes representative users of the system. The personas were des
 
 # UI Mockups 
 
-This page presents the UI mockups for the user stories planned for Sprint 2. The mockups were reviewed with the product owner, and feedback has been documented to guide implementation. Accessibility considerations were incorporated to ensure usability for a diverse set of users.
+This page presents the UI mockups for the user stories planned for Sprint 2. Accessibility considerations were incorporated to ensure usability for a diverse set of users.
 
 ---
 
@@ -99,7 +99,6 @@ The login screen allows users to authenticate using their credentials. The layou
 **Accessibility Considerations:**
 - High-contrast text and buttons
 - Keyboard-accessible input fields
-- Clear error messages displayed in text
 - Labels associated with all input fields
 
 
