@@ -28,10 +28,6 @@ This section describes representative users of the system. The personas were des
 
 
 
-**Background:** University student with partial vision loss  
-**Technical proficiency:** Medium  
-**Assistive tools:** Screen reader (NVDA), keyboard navigation  
-
 ## Persona 1: Alex Thompson – Visually Impaired User
 
 **Age:** 24  
