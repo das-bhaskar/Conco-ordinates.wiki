@@ -100,6 +100,32 @@ This section describes representative users of the system. The personas were des
 * Building identification: Mohamed would benefit from an app that clearly labels buildings and areas of interest, such as the Fine Arts department and exhibition spaces, so he doesn't feel lost trying to figure out the campus layout.
 
 
+## Persona 5: Yuki Tanaka 
+
+**Age:** 20
+
+**Technical proficiency:** Medium
+
+**Background:** Yuki is a 20-year-old exchange student from Japan studying Business Administration at Concordia University. She is spending one year in Montreal as part of her exchange program and is still adjusting to both the campus and the city. Yuki is excited about experiencing life in Canada but finds it overwhelming at times, especially due to the language barrier and unfamiliarity with the campus. English is not her first language, so she often struggles with understanding complex directions or instructions. She prefers straightforward, easy-to-use tools and values clear guidance to help her navigate the city and campus.  
+
+**Goals:** 
+* Navigate essential locations easily: Yuki needs an app that helps her find key places like restaurants, grocery stores, pharmacies, and other student resources nearby, without overwhelming her with unnecessary recommendations.
+* Clear campus-to-accommodation directions: Yuki wants an easy way to get from campus to her accommodation, with clear step-by-step guidance on walking, metro routes, and any other relevant transportation options.
+* Access important campus resources: She needs to easily locate student services, libraries, study areas, and other important facilities around campus.
+
+**Challenges:** 
+* Language barrier: English is not Yuki’s first language, which can sometimes make it difficult for her to understand directions or campus-related information, especially if there are technical terms involved.
+* Navigating a large city: Montreal is a big city, and Yuki is unfamiliar with where important places like grocery stores, restaurants, and pharmacies are located. She needs an app that helps her easily find what she’s looking for.
+* Campus and transportation navigation: As a first-time visitor to the city, Yuki is still adjusting to the campus layout and public transportation system. She finds it hard to figure out which metro station or bus to take to reach campus or her accommodation.
+
+**Needs:**
+* Highlighted essential locations: Yuki needs an app that highlights key places on the map, such as nearby grocery stores, pharmacies, and restaurants. The app should clearly mark these locations on the map, making it easy for her to identify what’s close by.
+* Clear metro and walking directions: The app should provide step-by-step guidance from her campus to her accommodation, including directions for both walking and metro routes. Clear instructions with visual aids like arrows or icons will help her navigate efficiently.
+* Campus resource visibility: Important student resources such as libraries, study spaces, student services, and dining options should be clearly marked on the campus map. Yuki needs easy access to these locations for her day-to-day needs.
+* Simple interface with basic features: Yuki needs a simple, user-friendly app that doesn’t overwhelm her with too many features. The app should focus on providing essential information without extra complexity.
+
+
+
 
 
 
