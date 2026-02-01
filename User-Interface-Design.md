@@ -82,7 +82,7 @@ This section describes representative users of the system. The personas were des
 
 **Technical proficiency:** Low
 
-**Background:** Mohamed is an 18-year-old first-year student at Concordia University, majoring in Fine Arts. Originally from a Middle Eastern background, he recently moved from the suburbs to Montreal to pursue his university studies. Mohamed is still adjusting to campus life and feels a bit overwhelmed by the size of the campus and all the new information. He is passionate about painting and sculpture, but being new to the campus, he is still trying to get familiar with the layout. Mohamed is not very tech-savvy and often struggles with navigating apps and online platforms. He prefers simple, easy-to-use tools and values personal interactions. 
+**Background:** Mohamed is an 18-year-old first-year student at Concordia University, majoring in Fine Arts. He recently moved from the suburbs to Montreal to pursue his university studies. Mohamed is still adjusting to campus life and feels a bit overwhelmed by the size of the campus and all the new information. He is passionate about painting and sculpture, but being new to the campus, he is still trying to get familiar with the layout. Mohamed is not very tech-savvy and often struggles with navigating apps and online platforms. He prefers simple, easy-to-use tools and values personal interactions. 
 
 **Goals:** 
 * Understand campus layout: Mohamed needs a straightforward way to navigate the campus, especially since he is unfamiliar with the layout and is still adjusting to the new environment.
