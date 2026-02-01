@@ -7,7 +7,9 @@ This section describes representative users of the system. The personas were des
 ## Persona 1: Ariana Leblanc 
 
 **Age:** 21
+
 **Technical proficiency:** High 
+
 **Background:** Alexis is a second-year biology student at Concordia University. She primarily attends classes at the SGW campus but also takes courses at the Loyola campus, requiring frequent movement between the two. Alexis is passionate about environmental biology and hopes to pursue research after graduation. She is an active member of the biology club and participates in various student-led environmental initiatives.  
 
 **Goals:** 
