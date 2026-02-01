@@ -52,11 +52,11 @@ This section describes representative users of the system. The personas were des
 * Metro stations and ticket distributors: Jordan would appreciate the ability to see metro stations and ticket distributors clearly marked on the map, so he knows where to access the metro and where he can purchase tickets when needed.
 
 
-## Persona 2: Sara Washington 
+## Persona 3: Sara Washington 
 
 **Age:** 23
 
-**Technical proficiency:** High 
+**Technical proficiency:** Medium 
 
 **Background:** Sophie is a fourth-year Business Administration student at Concordia University. She lives in the suburbs of Montreal and drives to the SGW campus every day. Sophie enjoys the flexibility of driving but finds the parking situation at the campus stressful and time-consuming. She’s currently working on her thesis and balancing an internship, which leaves her with limited time to spare for finding parking. 
 
@@ -74,6 +74,32 @@ This section describes representative users of the system. The personas were des
 * Parking-aware campus map: Sophie needs a map that clearly highlights which buildings on the SGW campus have parking available. This feature would help her identify the most convenient places to park before she arrives on campus.
 * Building-specific information: The app should provide clear markers or labels for each building that has parking, reducing the time Sophie spends figuring out where to park.
 * Efficient campus navigation: The map should also help Sophie navigate from the parking areas to her classes, ensuring that she can quickly get from the parking lot to the building with minimal walking time.
+
+
+## Persona 4: Mohamed El-Hassan
+
+**Age:** 18
+
+**Technical proficiency:** Low
+
+**Background:** Mohamed is an 18-year-old first-year student at Concordia University, majoring in Fine Arts. Originally from a Middle Eastern background, he recently moved from the suburbs to Montreal to pursue his university studies. Mohamed is still adjusting to campus life and feels a bit overwhelmed by the size of the campus and all the new information. He is passionate about painting and sculpture, but being new to the campus, he is still trying to get familiar with the layout. Mohamed is not very tech-savvy and often struggles with navigating apps and online platforms. He prefers simple, easy-to-use tools and values personal interactions. 
+
+**Goals:** 
+* Understand campus layout: Mohamed needs a straightforward way to navigate the campus, especially since he is unfamiliar with the layout and is still adjusting to the new environment.
+* Clear, simple navigation: He would benefit from a simple tool that clearly shows him where to go, especially for his art studios, classrooms, and exhibition spaces.
+* Reduce stress during the first few weeks: Mohamed aims to reduce the anxiety of getting lost, especially during the first few weeks, as he adjusts to university life.
+
+**Challenges:** 
+* Unfamiliar with technology: Mohamed is not very tech-savvy and often finds complex apps and interfaces confusing. He prefers solutions that are simple and don’t require much learning.
+* Unfamiliar campus: The large campus feels overwhelming, and Mohamed often finds it hard to figure out where art studios, classrooms, and exhibition spaces are located.
+* Time management: Mohamed’s busy schedule means he often has limited time between classes, and he needs to move efficiently across campus.
+
+**Needs:**
+* Simple campus map: Mohamed needs an easy-to-read, simple campus map that highlights the major buildings and provides clear directions to the most common destinations (e.g., art studios, exhibition halls, classrooms).
+* Step-by-step directions: The app should offer basic, easy-to-follow directions for getting from one building to another, with clear indicators of which way to go next.
+* Building identification: Mohamed would benefit from an app that clearly labels buildings and areas of interest, such as the Fine Arts department and exhibition spaces, so he doesn't feel lost trying to figure out the campus layout.
+
+
 
 
 
@@ -100,8 +126,7 @@ This section describes representative users of the system. The personas were des
 - Logical tab order
 - No reliance on color alone to convey information
 - Screen-reader-friendly error messages
-
----
+ ---
 
 ## Persona 2: Maria Gonzalez – Color-Blind User
 
