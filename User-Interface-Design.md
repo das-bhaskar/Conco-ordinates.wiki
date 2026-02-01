@@ -4,6 +4,34 @@ This section describes representative users of the system. The personas were des
 
 ---
 
+## Persona 1: Ariana Leblanc 
+
+**Age:** 21
+**Technical proficiency:** High 
+**Background:** Alexis is a second-year biology student at Concordia University. She primarily attends classes at the SGW campus but also takes courses at the Loyola campus, requiring frequent movement between the two. Alexis is passionate about environmental biology and hopes to pursue research after graduation. She is an active member of the biology club and participates in various student-led environmental initiatives.  
+
+**Goals:** 
+* Navigate efficiently between SGW and Loyola campuses: Alexis needs an easy way to switch between campuses and get accurate directions to her classes and study spots.
+* Access building information: She often needs to find specific labs or offices within buildings, especially for group work or faculty meetings.
+* Stay on top of class schedule: Alexis wants an app that will alert her to class times and provide directions to her next class, reducing the stress of navigating unfamiliar buildings and locations.
+
+**Challenges:** 
+* Navigating large campuses: Since the two campuses are large, Alexis often finds it difficult to navigate, especially when she has back-to-back classes in different buildings on opposite campuses.
+* Finding specific rooms: She sometimes struggles to locate specific rooms in unfamiliar buildings and wishes for a system that could help her find rooms quickly.
+* Time management: With a busy schedule of classes, lab work, and extracurricular activities, Alexis has limited time between classes and would benefit from faster, more efficient navigation.
+
+**Needs:**
+* Campus maps: An integrated map for both SGW and Loyola campuses that is easy to use and includes clear markers for buildings and rooms.
+* Navigation between campuses: A tool that provides walking, driving, or public transportation directions between campuses, as well as estimated times to reach destinations.
+* Class directions: Real-time directions to her next class based on her calendar and current location, reducing the stress of managing multiple locations.
+
+
+
+
+**Background:** University student with partial vision loss  
+**Technical proficiency:** Medium  
+**Assistive tools:** Screen reader (NVDA), keyboard navigation  
+
 ## Persona 1: Alex Thompson – Visually Impaired User
 
 **Age:** 24  
