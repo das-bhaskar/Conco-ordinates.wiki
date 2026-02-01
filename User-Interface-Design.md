@@ -28,6 +28,30 @@ This section describes representative users of the system. The personas were des
 * Class directions: Real-time directions to her next class based on her calendar and current location, reducing the stress of managing multiple locations.
 
 
+## Persona 2: Jordan Moreau 
+
+**Age:** 22
+
+**Technical proficiency:** High 
+
+**Background:** Jordan is a third-year mechanical engineering student at Concordia University. He lives in downtown Montreal and relies on the metro as his primary mode of transportation to the SGW campus. Jordan is passionate about his studies and enjoys participating in student clubs, especially the robotics club. His commute via the metro is efficient but requires him to navigate both the metro station and the campus to get to his classes.  
+
+**Goals:** 
+* Accurate campus navigation: Jordan needs a precise map that shows him how to navigate from the metro station exit to his classroom within the SGW campus, using both underground tunnels and outdoor pathways when necessary.
+* Clear wayfinding from metro to campus: The map should guide Jordan through the shortest, most efficient route from the metro station to his destination, minimizing confusion and time spent finding his way.
+* No detours or unnecessary routes: He seeks a straightforward and clear path from the metro to his class, especially since he has limited time between classes and doesn't want to waste time getting lost.
+
+**Challenges:** 
+* Navigating large spaces: The SGW campus is vast, and Jordan often finds it difficult to navigate between metro exits and classrooms, especially when the campus layout is unfamiliar.
+* Confusing indoor and outdoor pathways: Jordan needs a system that ensures he understands exactly how to go from the metro to the campus, whether through underground tunnels or walking outside. Misleading or unclear directions would waste his time and add unnecessary stress.
+* Limited time: With back-to-back classes, Jordan needs to make sure that his path from the metro to class is quick and efficient, avoiding any unnecessary detours or confusion.
+
+**Needs:**
+* Accurate campus maps: Jordan needs a campus map that clearly shows the path from the metro exit to his classes, including details of underground tunnels or outdoor pathways. The map should be easy to follow and minimize confusion.
+* Efficient wayfinding: The app should help him navigate quickly, showing only the most direct routes, whether indoors or outdoors.
+* Metro stations and ticket distributors: Jordan would appreciate the ability to see metro stations and ticket distributors clearly marked on the map, so he knows where to access the metro and where he can purchase tickets when needed.
+
+
 
 
 ## Persona 1: Alex Thompson – Visually Impaired User
