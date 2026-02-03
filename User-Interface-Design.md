@@ -4,7 +4,7 @@ This section describes representative users of the system. The personas were des
 
 ---
 
-## Persona 1: Ariana Leblanc 
+## Persona 1: Alexis Leblanc 
 
 **Age:** 21
 
@@ -125,80 +125,58 @@ This section describes representative users of the system. The personas were des
 * Simple interface with basic features: Yuki needs a simple, user-friendly app that doesn’t overwhelm her with too many features. The app should focus on providing essential information without extra complexity.
 
 
+## Persona 6: Alex Thompson
+
+**Age:** 24
+
+**Technical proficiency:** Medium
+
+**Background:** Alex is a 24-year-old university student pursuing a degree in Political Science at Concordia University. He has partial vision loss and relies on assistive tools like the NVDA screen reader and keyboard navigation to interact with digital content. Alex is tech-savvy and uses a combination of assistive technology and traditional tools to support his studies and personal life. While his vision impairment presents challenges, Alex is highly independent and expects the digital systems he interacts with to be fully accessible, allowing him to navigate seamlessly without needing to rely on visual cues.
+
+**Goals:** 
+* Efficient navigation: Alex needs to be able to navigate all system features using keyboard shortcuts and assistive tools, without having to rely on visual cues or mouse-based interaction.
+* Accessible content review: Alex wants to read and interact with text-based content easily, receiving the same level of information as sighted users.
+* Clear and accurate system feedback: He requires clear, audible feedback from the system, especially when it comes to errors or notifications, to ensure he can proceed with tasks without confusion.
+
+**Challenges:** 
+* Navigating without visual cues: As a visually impaired user, Alex often encounters systems that rely heavily on visual elements, which are not accessible to him.
+* Reading and interacting with notifications: Many systems present notifications or alerts in a way that is not screen-reader-friendly, causing Alex to miss important information.
+* Complex navigation systems: Systems that don’t follow a logical tab order or lack proper keyboard support make it difficult for Alex to navigate and complete tasks efficiently.
+
+**Needs:**
+* Keyboard accessibility: Alex needs systems that are fully accessible via keyboard navigation. The app or website must allow him to navigate through all features using keyboard shortcuts without relying on a mouse or visual aids.
+* Screen-reader-friendly interface: All elements of the app should be properly labeled using ARIA labels, ensuring that the screen reader can interpret and announce them correctly.
+* Logical tab order: The system should have a logical tab order for navigating through interactive elements (buttons, links, form fields) to ensure smooth, intuitive navigation.
+* Error and system feedback: The app should provide clear and concise error messages that are screen-reader-friendly, ensuring Alex understands when something goes wrong and what actions he needs to take to correct it.
+* No reliance on color: The system should avoid relying solely on color to convey information (e.g., red for errors), as Alex may not always be able to perceive color cues.
+* Content in text format: Alex prefers content that is in text format, avoiding images or graphics that cannot be interpreted by a screen reader.
 
 
+## Persona 7: Maria Gonzalez
 
+**Age:** 31
 
+**Technical proficiency:** High
 
-## Persona 1: Alex Thompson – Visually Impaired User
+**Background:** Maria is a 31-year-old office worker who manages multiple tasks across different projects, often juggling deadlines and team responsibilities. Her work requires her to frequently use digital systems for task tracking, managing emails, and reviewing reports. Maria has red-green color blindness, which makes it difficult for her to distinguish between certain colors, particularly red and green. While she is highly proficient with technology and uses digital tools to streamline her work, she often faces challenges when dealing with color-dependent interfaces that rely on color to convey important information (such as alerts, progress indicators, or status updates).
 
-**Age:** 24  
-**Background:** University student with partial vision loss  
-**Technical proficiency:** Medium  
-**Assistive tools:** Screen reader (NVDA), keyboard navigation  
+**Goals:** 
+* Quickly understand system feedback: Maria needs to quickly interpret system statuses (e.g., success, warning, error messages) without relying on colors that may be difficult for her to distinguish.
+* Avoid confusion from color-dependent systems: She wants to avoid confusion or missed information caused by systems that rely on red or green indicators, making sure feedback is clear in ways that are not color-dependent.
 
-### Goals
-- Access all system features without relying on visual cues
-- Navigate efficiently using a keyboard
-- Receive clear feedback from the system
+**Challenges:** 
+* Color-dependent feedback: Many systems use red/green indicators for errors and success statuses, which can cause confusion for Maria. She often struggles to interpret these messages, leading to mistakes or inefficiencies.
+* Lack of clear non-color cues: Maria sometimes finds herself confused by interfaces that use only colors to communicate vital information (e.g., red for errors, green for success), leaving her unsure of the system’s status.
+* Task tracking: Managing tasks efficiently is important for Maria, but if the system’s status indicators rely too heavily on color distinctions, it disrupts her workflow and slows her down.
 
-### Tasks
-- Navigate pages using keyboard shortcuts
-- Navigate and read notifications
-- Review text-based content
+**Needs:**
+* Non-color-dependent feedback: Maria requires systems that provide icons and text labels in addition to colors for status indicators, such as success, error, and warning messages. This will help her interpret the feedback without confusion.
+* High-contrast UI design: Maria benefits from high-contrast design elements that make the interface easier to read and navigate, such as dark text on light backgrounds or bold icons that stand out.
+* Alternative indicators: Systems should avoid relying on color alone to convey critical information. For example, instead of just using red to indicate an error, the system should also display an error message with an icon, such as a warning symbol, and the option to view further details in text form.
+* Text-based notifications: All critical system feedback should be text-based, ensuring that Maria receives the full context of the message, whether it’s an error, a successful task update, or a progress status.
+* Customizable color options: If color must be used, Maria would appreciate customizable color settings, allowing her to adjust color schemes to suit her specific visual preferences and needs.
 
-### Accessibility Considerations
-- Proper ARIA labels for all UI components
-- Logical tab order
-- No reliance on color alone to convey information
-- Screen-reader-friendly error messages
- ---
-
-## Persona 2: Maria Gonzalez – Color-Blind User
-
-**Age:** 31  
-**Background:** Office worker managing multiple tasks  
-**Technical proficiency:** High  
-**Disability:** Red–green color blindness  
-
-### Goals
-- Quickly understand system status and feedback
-- Avoid confusion caused by color-dependent interfaces
-
-### Tasks
-- Track task progress
-- Interpret success, warning, and error messages
-- Use dashboards and status indicators
-
-### Accessibility Considerations
-- Use icons and text labels in addition to colors
-- High-contrast UI design
-- Avoid red/green-only indicators
-
----
-
-## Persona 3: Ahmed Hassan – User with Limited Literacy
-
-**Age:** 42  
-**Background:** Gig worker with limited reading proficiency  
-**Technical proficiency:** Low  
-**Language proficiency:** Basic English  
-
-### Goals
-- Understand system actions with minimal reading
-- Complete tasks without complex instructions
-
-### Tasks
-- Follow step-by-step workflows
-- Submit simple requests
-- Understand confirmation and error messages
-
-### Accessibility Considerations
-- Simple and clear language
-- Use of icons and visual cues
-- Avoid technical jargon
-- Short instructions and clear feedback
-
+***
 
 
 # Equity
