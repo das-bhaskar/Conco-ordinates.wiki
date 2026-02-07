@@ -206,4 +206,9 @@ This page presents the UI mockups for the user stories planned for Sprint 2. Acc
 ---
 
 ## Mockups 
-<img width="1706" height="577" alt="image" src="https://github.com/user-attachments/assets/7ee878f9-0962-4a3f-9755-833883623eae" />
+<img width="247" height="491" alt="image" src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
+<img width="298" height="571" alt="image" src="https://github.com/user-attachments/assets/a75e286b-8fb9-4208-bff8-33ef21804c9d" />
+<img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/9dacb324-c565-4b7e-87a8-51d3fdd272d6" />
+<img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/abf0cad2-87ee-40c6-9b0c-7da1daa36fa1" />
+
+
