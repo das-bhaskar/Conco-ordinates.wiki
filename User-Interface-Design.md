@@ -125,16 +125,16 @@ This section describes representative users of the system. The personas were des
 * Simple interface with basic features: Yuki needs a simple, user-friendly app that doesn’t overwhelm her with too many features. The app should focus on providing essential information without extra complexity.
 
 
-## Persona 6: Alex Thompson
+## Persona 6: Dr. Alex Thompson
 
-**Age:** 24
+**Age:** 46
 
 **Technical proficiency:** Medium
 
-**Background:** Alex is a 24-year-old university student pursuing a degree in Political Science at Concordia University. He has partial vision loss and relies on assistive tools like the NVDA screen reader and keyboard navigation to interact with digital content. Alex is tech-savvy and uses a combination of assistive technology and traditional tools to support his studies and personal life. While his vision impairment presents challenges, Alex is highly independent and expects the digital systems he interacts with to be fully accessible, allowing him to navigate seamlessly without needing to rely on visual cues.
+**Background:** Dr. Alex Thompson is a mid-career professor at Concordia University. He has partial vision loss and relies on assistive technology, including the NVDA screen reader, keyboard-only navigation, and accessibility features built into his computer and browser. Alex regularly uses academic platforms such as learning management systems, grading portals, email, shared documents, and video-conferencing tools. Because his schedule is demanding and task-switching is constant, he expects digital systems to be fully accessible so he can teach, evaluate, and communicate efficiently without relying on visual cues.
 
 **Goals:** 
-* Efficient navigation: Alex needs to be able to navigate all system features using keyboard shortcuts and assistive tools, without having to rely on visual cues or mouse-based interaction.
+* Efficient navigation: Alex needs to be able to navigate all system features using keyboard shortcuts and assistive tools, without relying on visual cues or mouse-based interaction.
 * Accessible content review: Alex wants to read and interact with text-based content easily, receiving the same level of information as sighted users.
 * Clear and accurate system feedback: He requires clear, audible feedback from the system, especially when it comes to errors or notifications, to ensure he can proceed with tasks without confusion.
 
