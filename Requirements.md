@@ -5,7 +5,7 @@
 ## User Stories
 >Grouped into EPICs where both user stories and EPICs are labelled with appropriate IDs.
 
-https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3AUSER STORY
+https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3AUSER+STORY
 
 ### Epic 1 - Users can explore and navigate campus map
 
