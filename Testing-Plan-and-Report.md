@@ -66,9 +66,13 @@
 
 - **Recording:**  
 - E2E tests are recorded as video/GIF for verification.  
-- Links to recordings.
+- Links to recordings: https://github.com/user-attachments/assets/a93bcef2-3532-4739-ba8b-f239096e5b72
 
 ---
+
+
+
+
 
 ## 6.5 Usability Testing
 
