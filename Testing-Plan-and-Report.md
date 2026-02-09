@@ -56,7 +56,6 @@
 **Purpose:** Test full features by interacting with the system.  
 
 - **Tools:**  
-- **Espresso:** Automates UI interactions on Android devices/emulators.  
 - **JUnit + Mockito:** For supporting mock data where necessary.  
 
 - **Example E2E Steps for a User Story:**  
@@ -103,10 +102,10 @@
 
 ---
 
-## Slide-Friendly Summary
+## Summary
 
-- **Unit Testing:** JUnit + Mockito, 45 tests, core logic & data verified  
+- **Unit Testing:** JUnit + Mockito, 3 tests, core logic & data verified  
 - **Code Coverage:** 89% total, branch 78%, function 85%, UI & lifecycle tested manually  
-- **Acceptance Testing:** Issues labeled `acceptance-test`, signed off by product owner  
-- **End-to-End Tests:** Espresso, full workflows tested and recorded  
-- **Usability Testing:** Metrics: task time, errors, hotspots; improvements made in UI
+- **Acceptance Testing:** Issues labeled `acceptance-test` 
+- **End-to-End Tests:** Full workflows tested and recorded  
+
