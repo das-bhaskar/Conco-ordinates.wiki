@@ -42,15 +42,15 @@ Sprint 2 focuses on implementing core navigation features, including campus expl
 
 The following links provide visibility into bug tracking for Sprint 2:
 
-All bug issues (Sprint 2):
+### All bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+2”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aclosed)
 
-Closed bug issues (Sprint 2):
+### Closed bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+2”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aclosed)
 
-Open bug issues (Sprint 2):
+### Open bug issues (Sprint 2):
 https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aopen
 
 As development continues, these links will be updated automatically as bug reports are created and resolved.
