@@ -1,5 +1,3 @@
-# 8. Code Review Report
-
 Code reviews for the **Conco-ordinates** project are conducted using **GitHub Pull Requests (PRs)** to ensure code quality, correctness, and maintainability, as well as to promote knowledge sharing among team members.
 
 All implementation work is submitted through pull requests, and reviews are performed using GitHub’s built-in review tools, including inline comments on specific source code snippets.
