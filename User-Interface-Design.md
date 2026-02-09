@@ -58,6 +58,13 @@ This section describes representative users of the system. The personas were des
 * Efficient wayfinding: The app should help him navigate quickly, showing only the most direct routes, whether indoors or outdoors.
 * Metro stations and ticket distributors: Jordan would appreciate the ability to see metro stations and ticket distributors clearly marked on the map, so he knows where to access the metro and where he can purchase tickets when needed.
 
+<img
+  src="https://github.com/user-attachments/assets/1c05a4d7-c3d0-49f1-96b5-ed519846cf69"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
 
 ## Persona 3: Sara Washington 
 
@@ -81,6 +88,13 @@ This section describes representative users of the system. The personas were des
 * Parking-aware campus map: Sophie needs a map that clearly highlights which buildings on the SGW campus have parking available. This feature would help her identify the most convenient places to park before she arrives on campus.
 * Building-specific information: The app should provide clear markers or labels for each building that has parking, reducing the time Sophie spends figuring out where to park.
 * Efficient campus navigation: The map should also help Sophie navigate from the parking areas to her classes, ensuring that she can quickly get from the parking lot to the building with minimal walking time.
+
+<img
+  src="https://github.com/user-attachments/assets/7eedb188-cfa0-4839-83b9-814424be0d9c"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
 
 
 ## Persona 4: Mohamed El-Hassan
@@ -106,6 +120,13 @@ This section describes representative users of the system. The personas were des
 * Step-by-step directions: The app should offer basic, easy-to-follow directions for getting from one building to another, with clear indicators of which way to go next.
 * Building identification: Mohamed would benefit from an app that clearly labels buildings and areas of interest, such as the Fine Arts department and exhibition spaces, so he doesn't feel lost trying to figure out the campus layout.
 
+<img
+  src="https://github.com/user-attachments/assets/9c661319-9976-4f30-9467-c0764ec825c0"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
 
 ## Persona 5: Yuki Tanaka 
 
@@ -130,6 +151,13 @@ This section describes representative users of the system. The personas were des
 * Clear metro and walking directions: The app should provide step-by-step guidance from her campus to her accommodation, including directions for both walking and metro routes. Clear instructions with visual aids like arrows or icons will help her navigate efficiently.
 * Campus resource visibility: Important student resources such as libraries, study spaces, student services, and dining options should be clearly marked on the campus map. Yuki needs easy access to these locations for her day-to-day needs.
 * Simple interface with basic features: Yuki needs a simple, user-friendly app that doesn’t overwhelm her with too many features. The app should focus on providing essential information without extra complexity.
+
+<img
+  src="https://github.com/user-attachments/assets/3214063c-e1ba-4195-b1c6-f737cc223435"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
 
 
 ## Persona 6: Dr. Alex Thompson
@@ -158,6 +186,13 @@ This section describes representative users of the system. The personas were des
 * No reliance on color: The system should avoid relying solely on color to convey information (e.g., red for errors), as Alex may not always be able to perceive color cues.
 * Content in text format: Alex prefers content that is in text format, avoiding images or graphics that cannot be interpreted by a screen reader.
 
+<img
+  src="https://github.com/user-attachments/assets/94a619f9-cff1-4a2d-b71f-7756b99c552c"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
 
 ## Persona 7: Maria Gonzalez
 
@@ -182,6 +217,13 @@ This section describes representative users of the system. The personas were des
 * Alternative indicators: Systems should avoid relying on color alone to convey critical information. For example, instead of just using red to indicate an error, the system should also display an error message with an icon, such as a warning symbol, and the option to view further details in text form.
 * Text-based notifications: All critical system feedback should be text-based, ensuring that Maria receives the full context of the message, whether it’s an error, a successful task update, or a progress status.
 * Customizable color options: If color must be used, Maria would appreciate customizable color settings, allowing her to adjust color schemes to suit her specific visual preferences and needs.
+
+<img
+  src="https://github.com/user-attachments/assets/71060dac-5d8d-4a6b-ae51-08782be803b8"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
 
 ***
 
