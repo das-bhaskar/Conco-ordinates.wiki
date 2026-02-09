@@ -1,5 +1,3 @@
-# 10. Quality Measurements
-
 Quality measurements are recorded at the end of each sprint to evaluate and improve the overall quality of the **Conco-ordinates** codebase. The following metrics are tracked as required:
 - Size
 - Duplication
