@@ -40,13 +40,8 @@
 ## 6.3 Acceptance Testing
 
 - **Process:**  
-  - Each acceptance test is logged as a GitHub issue labeled `acceptance-test`.  
+  - Each acceptance test is mentioned in the user story.  
   - Issue contains clear **acceptance criteria**.  
-  - During demos, the product owner reviews criteria step by step.  
-  - PO signs off via comments or provides feedback for improvements.  
-
-- **Release Reporting:**  
-  - Closed acceptance tests for Sprint 2 can be accessed via:  
 
 
 ---
