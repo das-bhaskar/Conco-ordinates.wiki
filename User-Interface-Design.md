@@ -27,6 +27,9 @@ This section describes representative users of the system. The personas were des
 * Navigation between campuses: A tool that provides walking, driving, or public transportation directions between campuses, as well as estimated times to reach destinations.
 * Class directions: Real-time directions to her next class based on her calendar and current location, reducing the stress of managing multiple locations.
 
+<img width="2000" height="1545" alt="1" src="https://github.com/user-attachments/assets/6585aad4-07bf-4c3c-9279-5f4581297dfa" />
+rl)
+
 
 ## Persona 2: Jordan Moreau 
 
