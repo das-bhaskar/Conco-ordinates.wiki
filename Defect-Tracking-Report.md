@@ -38,7 +38,9 @@ These links confirm that the defect tracking infrastructure was in place and rea
 
 ## Sprint 2 Bug Reports
 
-Sprint 2 focuses on implementing core navigation features, including campus exploration, routing logic, and data integration. As implementation progresses, defects will be actively reported, tracked, and resolved using the same process.
+Sprint 2 focuses on implementing core navigation features, including campus exploration and data integration. As implementation progresses, defects will be actively reported, tracked, and resolved using the same process.
+
+During Sprint 2, no defects were identified.
 
 The following links provide visibility into bug tracking for Sprint 2:
 
