@@ -33,7 +33,7 @@
 
 **Notes:**  
 - Core logic & data fully covered.  
-- UI, Android lifecycle components, and Google Maps SDK are excluded (manual tests done instead).
+- UI, Android lifecycle components, and Google Maps SDK are excluded.
 
 ---
 
@@ -67,7 +67,7 @@
 
 - **Recording:**  
 - E2E tests are recorded as video/GIF for verification.  
-- Links to recordings included in the report.
+- Links to recordings.
 
 ---
 
