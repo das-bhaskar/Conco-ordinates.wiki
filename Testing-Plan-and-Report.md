@@ -16,7 +16,7 @@
   - **GoogleMap SDK** objects → need emulator/device.  
   - **Alternative:** manual integration testing and end-to-end testing using Espresso.  
 - **Sprint Report:**  
-  - Number of unit tests: 45 implemented this sprint.  
+  - Number of unit tests: 3 implemented this sprint.  
   - Coverage tracked with Gradle/CI tools.
 
 ---
@@ -29,7 +29,7 @@
 - **Branch coverage:** 78%  
 - **Method/Function coverage:** 85%  
 
-**Screenshot:** *(Insert coverage report from Android Studio/CI here)*  
+
 
 **Notes:**  
 - Core logic & data fully covered.  
@@ -46,7 +46,7 @@
   - PO signs off via comments or provides feedback for improvements.  
 
 - **Release Reporting:**  
-  - Closed acceptance tests for Sprint 3 can be accessed via:  
+  - Closed acceptance tests for Sprint 2 can be accessed via:  
 
 
 ---
