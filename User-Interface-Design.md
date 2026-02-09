@@ -254,11 +254,18 @@ This page presents the UI mockups for the user stories planned for Sprint 2. Acc
 
 ---
 
-## Mockups 
+## Mockups for Sprint 1
 <img width="247" height="491" alt="image" src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
 <img width="298" height="571" alt="image" src="https://github.com/user-attachments/assets/a75e286b-8fb9-4208-bff8-33ef21804c9d" />
 <img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/9dacb324-c565-4b7e-87a8-51d3fdd272d6" />
 <img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/abf0cad2-87ee-40c6-9b0c-7da1daa36fa1" />
 <img width="329" height="524" alt="image" src="https://github.com/user-attachments/assets/01efa38f-202c-4f27-8aa0-d0d960c27364" />
 
+## Mockups for Sprint 2
+<img width="251" height="479" alt="image" src="https://github.com/user-attachments/assets/a05b67e2-ea24-4daf-8bcc-c3e5aac1111a" />
+<img width="246" height="490" alt="image" src="https://github.com/user-attachments/assets/b0853558-7aee-47c2-a88e-8e42ccc76811" />
+<img width="240" height="479" alt="image" src="https://github.com/user-attachments/assets/59ab8603-56f0-4a0b-a62b-9082e4c90191" />
+<img width="253" height="469" alt="image" src="https://github.com/user-attachments/assets/8a3c45dc-8313-45da-b666-b05dda35752f" />
+<img width="247" height="479" alt="image" src="https://github.com/user-attachments/assets/8afef882-7c21-49c6-9399-be3e22305b0e" />
+<img width="250" height="465" alt="image" src="https://github.com/user-attachments/assets/a4d11d29-cd52-4a0c-94cf-f7e139633ff8" />
 
