@@ -14,7 +14,7 @@ The project focuses on delivering a scalable and user-friendly mobile solution t
 
 # Purpose and Motivation
 
-Concordia University’s campuses are large and geographically complex, making navigation difficult for students, faculty, and staff—particularly those who are new to the university, under time constraints, or have accessibility needs. Traveling between SGW and Loyola further increases the cognitive and logistical effort required to reach classrooms, offices, and campus services on time.
+Concordia University’s campuses are large and geographically complex, making navigation difficult for students, faculty, and staff particularly those who are new to the university, under time constraints, or have accessibility needs. Traveling between SGW and Loyola further increases the cognitive and logistical effort required to reach classrooms, offices, and campus services on time.
 
 The motivation behind this project is to address the limitations of traditional static maps and signage by providing a dynamic, mobile-based navigation system. Conco-ordinates aims to reduce navigation friction by offering real-time guidance, accessibility-aware routing, and contextual campus information, ultimately improving the daily campus experience for all users.
 
