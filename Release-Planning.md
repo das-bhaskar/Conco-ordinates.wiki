@@ -50,3 +50,19 @@ This retrospective summarizes the outcomes of Sprint 1, identifies areas for imp
 
 ## Conclusion
 Sprint 1 successfully established the foundation for the project. The team will apply the lessons learned to improve planning, communication, and accessibility considerations in Sprint 2.
+
+---
+
+# Sprint 2 Retrospective
+
+**Sprint Duration:** Sprint 2  
+**Participants:** Development Team  
+
+This retrospective summarizes the outcomes of Sprint 2 and identifies areas for improvement.
+
+---
+
+## What Went Well
+- The team successfully implemented the planned features for the sprint.
+- Team communication was consistent through regular meetings and online collaboration tools.
+
