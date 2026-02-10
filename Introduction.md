@@ -6,21 +6,24 @@
 
 # Project Overview
 
-**Conco-ordinates** is a campus navigation and guidance system designed to help Concordia University students navigate efficiently across the **SGW** and **Loyola** campuses. The system focuses on outdoor and indoor navigation, accessibility-aware routing, and schedule-based directions to classrooms. The goal of the project is to improve students’ day-to-day campus experience by reducing navigation friction and improving accessibility.
+**Conco-ordinates** is a campus navigation and guidance system designed to help Concordia University students navigate efficiently across the **SGW** and **Loyola** campuses. The application supports outdoor and indoor navigation, accessibility-aware routing, and schedule-based directions to classrooms. The goal of the project is to improve students’ day-to-day campus experience by reducing navigation friction and improving accessibility.
 
 ---
 
 # Purpose and Motivation
 
-The purpose of this project is to design and prototype a campus navigation application that assists students in finding buildings, classrooms, and points of interest across Concordia University’s campuses. Navigating large campuses—especially when moving between SGW and Loyola—can be challenging for new students, students with mobility constraints, or students under time pressure.
+Navigating large university campuses can be challenging, especially for new students, students with mobility constraints, or students under time pressure. The challenge is amplified when traveling between multiple campuses such as SGW and Loyola. Existing static maps and signage do not provide real-time guidance, accessibility considerations, or personalized navigation.
+
+The purpose of this project is to design and prototype a mobile campus navigation application that helps students find buildings, classrooms, and points of interest efficiently while accounting for accessibility needs and time constraints.
 
 ---
 
 # Targeted Users
 
-The system targets **Concordia University students** as its primary users and aims to provide:
-- Clear and accurate campus directions  
-- Accessibility-aware navigation routes  
-- Integration with academic schedules to guide students to classrooms efficiently  
+The primary target users of **Conco-ordinates** are **Concordia University students**, including:
 
-The project emphasizes thoughtful software design, **Agile development practices**, and **user-centered interface design** to ensure the application meets real student needs.
+- New and visiting students unfamiliar with campus layouts  
+- Students with accessibility or mobility requirements  
+- Students navigating between classes under tight schedules  
+
+The system is developed with a strong focus on usability, accessibility, and user-centered design to ensure it effectively meets the needs of its intended users.
