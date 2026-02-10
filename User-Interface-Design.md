@@ -72,7 +72,7 @@ This section describes representative users of the system. The personas were des
 
 **Technical proficiency:** Medium 
 
-**Background:** Sophie is a fourth-year Business Administration student at Concordia University. She lives in the suburbs of Montreal and drives to the SGW campus every day. Sophie enjoys the flexibility of driving but finds the parking situation at the campus stressful and time-consuming. She’s currently working on her thesis and balancing an internship, which leaves her with limited time to spare for finding parking. 
+**Background:** Sara is a fourth-year Business Administration student at Concordia University. She lives in the suburbs of Montreal and drives to the SGW campus every day. Sophie enjoys the flexibility of driving but finds the parking situation at the campus stressful and time-consuming. She’s currently working on her thesis and balancing an internship, which leaves her with limited time to spare for finding parking. 
 
 **Goals:** 
 * Find parking easily: Sophie needs a way to easily identify which campus buildings have parking so she can plan her route and parking strategy ahead of time.
