@@ -1,5 +1,3 @@
-# **Wiki Home**
-
 **Conco-ordinates**
 
 * Course: SOEN 390 – Software Engineering Team Design Project
