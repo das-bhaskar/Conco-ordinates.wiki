@@ -1,6 +1,6 @@
 ## Documentation
 
-- [[Home]]
+- [[Introduction]]
 - [[Requirements]]
 - [[Release Planning]]
 - [[Architecture]]
