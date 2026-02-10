@@ -75,19 +75,19 @@ This section describes representative users of the system. The personas were des
 **Background:** Sara is a fourth-year Business Administration student at Concordia University. She lives in the suburbs of Montreal and drives to the SGW campus every day. Sara enjoys the flexibility of driving but finds the parking situation at the campus stressful and time-consuming. She’s currently working on her thesis and balancing an internship, which leaves her with limited time to spare for finding parking. 
 
 **Goals:** 
-* Find parking easily: Sophie needs a way to easily identify which campus buildings have parking so she can plan her route and parking strategy ahead of time.
-* Navigate efficiently to buildings with parking: Once she knows which buildings offer parking, Sophie wants clear directions to those areas to minimize time spent looking for parking.
+* Find parking easily: Sara needs a way to easily identify which campus buildings have parking so she can plan her route and parking strategy ahead of time.
+* Navigate efficiently to buildings with parking: Once she knows which buildings offer parking, Sara wants clear directions to those areas to minimize time spent looking for parking.
 * Maximize time efficiency: She aims to spend less time searching for parking, which will allow her to focus on her academic responsibilities and avoid unnecessary stress.
 
 **Challenges:** 
-* Limited parking availability: The SGW campus has a limited number of parking spots, especially during peak hours, which means Sophie often has to waste time looking for a spot or park far from her building.
-* Time pressure: Sophie’s busy schedule leaves her with little extra time to search for parking, adding unnecessary stress to her day.
-* Confusing campus layout: Sophie often struggles to determine which buildings have parking, as the campus layout is large and not always easy to understand.
+* Limited parking availability: The SGW campus has a limited number of parking spots, especially during peak hours, which means Sara often has to waste time looking for a spot or park far from her building.
+* Time pressure: Sara’s busy schedule leaves her with little extra time to search for parking, adding unnecessary stress to her day.
+* Confusing campus layout: Sara often struggles to determine which buildings have parking, as the campus layout is large and not always easy to understand.
 
 **Needs:**
-* Parking-aware campus map: Sophie needs a map that clearly highlights which buildings on the SGW campus have parking available. This feature would help her identify the most convenient places to park before she arrives on campus.
-* Building-specific information: The app should provide clear markers or labels for each building that has parking, reducing the time Sophie spends figuring out where to park.
-* Efficient campus navigation: The map should also help Sophie navigate from the parking areas to her classes, ensuring that she can quickly get from the parking lot to the building with minimal walking time.
+* Parking-aware campus map: Sara needs a map that clearly highlights which buildings on the SGW campus have parking available. This feature would help her identify the most convenient places to park before she arrives on campus.
+* Building-specific information: The app should provide clear markers or labels for each building that has parking, reducing the time Sara spends figuring out where to park.
+* Efficient campus navigation: The map should also help Sara navigate from the parking areas to her classes, ensuring that she can quickly get from the parking lot to the building with minimal walking time.
 
 <img
   src="https://github.com/user-attachments/assets/7eedb188-cfa0-4839-83b9-814424be0d9c"
