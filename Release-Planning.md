@@ -66,3 +66,30 @@ This retrospective summarizes the outcomes of Sprint 2 and identifies areas for 
 - The team successfully implemented the planned features for the sprint.
 - Team communication was consistent through regular meetings and online collaboration tools.
 
+---
+
+## What Could Be Improved
+- Time estimation for setting up google cloud was underestimated.
+- Some team members required additional time to set up Android studio and the project.
+
+
+---
+
+## What We Learned
+- Early set up of the project accross the team significantly improve development efficiency.
+- Accessibility requirements need to be considered from the very beginning of the design process.
+- Breaking user stories into smaller tasks helps with better sprint planning.
+
+---
+
+## Action Items for Next Sprint
+- Allocate more time for documentation and design-related tasks.
+- Prioritize accessibility considerations when implementing UI and user stories.
+- Refine backlog items to ensure they are achievable within the sprint timeframe.
+
+---
+
+## Conclusion
+Sprint 1 successfully established the foundation for the project. The team will apply the lessons learned to improve planning, communication, and accessibility considerations in Sprint 2.
+
+---
