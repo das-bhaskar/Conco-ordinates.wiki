@@ -71,34 +71,6 @@
 
 ## 6.5 Usability Testing
 
-### 6.5.1 Metrics
-- **Time to complete a task:** How long users take to perform key actions.  
-- **User errors:** Number of misclicks or incorrect actions.  
-- **Engagement time / Interaction frequency:** How users explore the map features.  
-- **Hotspots:** Areas of the screen where users interact most.
-
-### 6.5.2 Tools
-- **Tool selected:** Lookback.io / Maze / Android Studio profiling + screen recording  
-- **Justification:** Provides session recording, heatmaps, and task analysis. Easy to link user behavior to design improvements.
-
-### 6.5.3 User Group Characteristics
-- **Sample users:** 5–10 people  
-- **Characteristics:**  
-- Age: 18–30  
-- Technical proficiency: basic smartphone & app usage  
-- Similar to target campus app users  
-
-### 6.5.4 Test Results
-- Reports include:  
-- Hotspots & engagement areas  
-- Misclicks & failed interactions  
-- Task completion time for core features (map switch, building pop-ups)  
-
-### 6.5.5 Analysis & Actions
-- Observed misclicks on campus toggle → improved button size & placement.  
-- Pop-up info sometimes obscured by map → adjusted overlay layout.  
-- Actions implemented in Release #3 → pull requests documented in GitHub.
-
 ---
 
 ## Summary
