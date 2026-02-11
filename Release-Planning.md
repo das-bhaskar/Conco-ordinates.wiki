@@ -69,27 +69,21 @@ This retrospective summarizes the outcomes of Sprint 2 and identifies areas for 
 ---
 
 ## What Could Be Improved
-- Time estimation for setting up google cloud was underestimated.
-- Some team members required additional time to set up Android studio and the project.
-
+- Completing the sprint requirements earlier than the deadline so we aren’t rushed towards the end.
+- Have all tasks assigned immediately at the start of the sprint, so that no important task is left out because there was not enough time to complete it.
 
 ---
 
 ## What We Learned
-- Early set up of the project accross the team significantly improve development efficiency.
-- Accessibility requirements need to be considered from the very beginning of the design process.
-- Breaking user stories into smaller tasks helps with better sprint planning.
+- Having the set up of the project done early accross the team would have significantly improve development efficiency.
+- It is better to plan to finish early and finish early than to plan to finish on time and finish late, because that make us push feature to the next sprint.
 
 ---
 
 ## Action Items for Next Sprint
-- Allocate more time for documentation and design-related tasks.
-- Prioritize accessibility considerations when implementing UI and user stories.
-- Refine backlog items to ensure they are achievable within the sprint timeframe.
+- Have real soft deadline to finish development early because we are likely to go passed it.
 
 ---
 
 ## Conclusion
-Sprint 1 successfully established the foundation for the project. The team will apply the lessons learned to improve planning, communication, and accessibility considerations in Sprint 2.
-
----
+Sprint 2 was just as good as sprint 1. The team will apply the lessons learned to improve work efficiency for sprint 3.
