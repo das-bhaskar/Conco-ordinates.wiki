@@ -1,64 +1,90 @@
-# Backlog
+# Product Backlog
 
->We use GitHub Projects for organizing the backlog of the project and Sprint planning.
+## Overview
 
-## User Stories
->Grouped into EPICs where both user stories and EPICs are labelled with appropriate IDs.
+This page documents the Product Backlog for Conco-ordinates.
 
+User stories are grouped into EPICs and each user story within the EPIC has an increment ID.
+
+All detailed descriptions and acceptance criteria are maintained as GitHub Issues labeled `user-story`.
+
+---
+
+# EPIC #1 – Explore the Campus Map
+
+**Description:** This epic covers all functionality related to exploring Concordia’s campus maps.
+
+| User Story ID | Title | GitHub Issue |
+|---------------|--------|--------------|
+| US-1.1 | View SGW campus map | #9 |
+| US-1.2 | View Loyola campus map | #28 |
+| US-1.3 | Model the shapes for campus buildings | #10 |
+| US-1.4 | Toggle Button to switch between both campuses | #11 |
+| US-1.5 | Show the current building | #12 |
+| US-1.6 | Display building information pop-up | #13 |
+
+---
+
+# EPIC #2 – Outdoor directions
+
+**Description:** This epic focuses on generating outdoor navigation routes between buildings on and across campuses
+
+| User Story ID | Title | GitHub Issue |
+|---------------|--------|--------------|
+| US-2.1 | Building Selection for Routing | #14 |
+| US-2.2 | Use current location as start | #15 |
+| US-2.3 | Show outdoor directions on map | #16 |
+| US-2.4 | Inter-Campus Navigation | #17 |
+| US-2.5 | Support multiple transportation methods | #33 |
+| US-2.6 | Support Concordia Shuttle Service | #37 |
+| US-2.7 | Determine Concordia Shuttle availability | #34 |
+| US-2.8 | Determine nearest shuttle stop | #36 |
+
+---
+
+# EPIC #3 – Smart Class Scheduling
+
+**Description:** This epic enables users to automatically generate directions to their next class by integrating with Google Calendar. 
+
+| User Story ID | Title | GitHub Issue |
+|---------------|--------|--------------|
+| US-3.1 | Google Calendar Integration | #48 |
+| US-3.2 | Multiple Calendar Support | #49 |
+| US-3.3 | Classroom location Extraction | #50 |
+| US-3.4 | Generate Directions to Next Class | #51 |
+
+---
+
+# EPIC #4 – Indoor Navigation
+
+**Description:** This epic addresses indoor navigation within campus buildings.
+
+| User Story ID | Title | GitHub Issue |
+|---------------|--------|--------------|
+| US-4.1 | Locate rooms on indoor maps | #18 |
+| US-4.2 | Show Shortest Indoor Path | #19 |
+| US-4.3 | Support Accessibility Routes | #20 |
+| US-4.4 | Highlight Indoor Points of Interest | #21 |
+| US-4.5 | Navigation Between Floors | #22 |
+| US-4.6 | Inter-Campus Navigation (indoor navigation) | #23 |
+| US-4.7 | Inter-Building Navigation | #27 |
+
+---
+
+# EPIC #5 – Outdoor Points of Interest
+
+**Description:** This epic enables users to discover and navigate to outdoor points of interest near the campus, such as restaurants and coffee shops.
+
+| User Story ID | Title | GitHub Issue |
+|---------------|--------|--------------|
+| US-5.1 | Locate outdoor point of interest | #24 |
+| US-5.2 | Directions to Outdoor POIs | #25 |
+
+---
+
+# Backlog Access
+
+All user stories are available via the GitHub Issues page using the `user-story` label:
 
 https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Auser-story
 
-### Epic 1 - Users can explore and navigate campus map
-
-#### [[US-01]](https://github.com/das-bhaskar/Conco-ordinates/issues/9): View both campus map
-> As a Student, I want the ability to access both the map of SGW and Loyola Campus so I can familiarize myself with both layout of the campuses.
-
-#### [[US-02]](https://github.com/das-bhaskar/Conco-ordinates/issues/10): See 3d building
-> As a Student who like 3d, when I am looking at the outdoor campus map, I want to see all building in 3d and the campus building distinguishable from the city building.
-
-#### [[US-03]](https://github.com/das-bhaskar/Conco-ordinates/issues/11): See one map at a time
-> As a student, I want to be able to look at SGW map and Loyola map one at a time.(with a button preferably)
-
-#### [[US-04]](https://github.com/das-bhaskar/Conco-ordinates/issues/12): See which building I am in
-> As a user, I want to be able to see the building I am currently located in.
-
-#### [[US-05]](https://github.com/das-bhaskar/Conco-ordinates/issues/13): Learn info about each building
-> As a user, I want to be able to somehow see more information about each building so that I know useful extra information about each building of Concordia.
-
-#### [[US-06]](https://github.com/das-bhaskar/Conco-ordinates/issues/14): Generate route between two building
-> As a user, I want to be able to two building and make a route so that I know how to get from building A to building B.
-
-#### [[US-07]](https://github.com/das-bhaskar/Conco-ordinates/issues/15): Make a route to building from my current position
-> As a user I want to be able to make a route to a certain building by using the current building I am in as the start, so I know how to get to the building I want to go from my position.
-
-#### [[US-08]](https://github.com/das-bhaskar/Conco-ordinates/issues/16): Generate route between two building on different campus
-> As a user, I want to be able to make a route between any building from Loyola to SGW and vice versa so it is more convenient to naviguate between two building between each campus.
-
-#### [[US-09]](https://github.com/das-bhaskar/Conco-ordinates/issues/17): Have Choice of transportations
-> As a user I want to be able to plan my route according to a preferred transportation mode (Walk, Car, Public transportation), so I have many choices of tranportation.
-
-#### [[US-10]](https://github.com/das-bhaskar/Conco-ordinates/issues/18): Be able to locate room (maybe modify this user story)
-> As a user, I want to a be able to locate rooms (start or destination points) in the Indoor maps for a specific floor so that I can plan route and locate my room.
-
-#### [[US-11]](https://github.com/das-bhaskar/Conco-ordinates/issues/19): Get direction on shortest path to get to room.
-> As a student, I want to be able to get direction on the shortest path to get to a certain room, so that I can save time and do my stuff.
-
-#### [[US-13]](https://github.com/das-bhaskar/Conco-ordinates/issues/21): See different indoor point of interest
-> As a student, I want to see when I am looking at an indoor map different point of interest like (washrooms, water fountains, stairs, elevators), so I know quickly where are located all those point of interest.
-
-#### [[US-14]](https://github.com/das-bhaskar/Conco-ordinates/issues/22): Get direction between room on different floor
-> As a student, I want to be able to get direction between rooms in different floor, so that I can conveniently plan my trip between room without constantly replanning route on each floor.
-
-#### [[US-15]](https://github.com/das-bhaskar/Conco-ordinates/issues/23): Get direction between rooms in different buildings
-> As a student, I want to be able to plan my trip from a room in SGW and loyola and vice versa (or from Building to Building in the same campus), so that I can move quickly between room not in the same building.
-
-#### [[US-16]](https://github.com/das-bhaskar/Conco-ordinates/issues/24): Locate outdoor point of interest
-> As a student, I want to locate the nearest outdoor Points of interest (restaurants, coffee shops, etc.) so that I can quickly know where to eat, to get coffe, etc.
-
-#### [[US-17]](https://github.com/das-bhaskar/Conco-ordinates/issues/25): Get direction on selected outdoor point of interest
-> As a student, I want to be able to know the directions of a selected outdoor point of interest, so that I know how to get there from my position or any other position.
-
-### Epic 3 - Users with disabilities are properly accommodated
-#### [[US-12]](https://github.com/das-bhaskar/Conco-ordinates/issues/20): Get direction for student with disabilities
-> As a student with disabilities, I want to be able to get direction on the path that I can physically with my disabillity, so that I can get to the room I want to go.
-### Epic 4 - Users can sign in with Concordia related accounts
