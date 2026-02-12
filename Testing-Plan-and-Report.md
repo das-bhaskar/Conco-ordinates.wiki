@@ -14,10 +14,7 @@
 - **Units not covered by unit tests:**  
   - `MapsActivity` & `MainActivity` → depend on Android OS lifecycle and UI thread.  
   - **GoogleMap SDK** objects → need emulator/device.  
-  - **Alternative:** manual integration testing and end-to-end testing using Espresso.  
-- **Sprint Report:**  
-  - Number of unit tests: 3 implemented this sprint.  
-  - Coverage tracked with Gradle/CI tools.
+  - **Alternative:** manual integration testing and end-to-end testing.  
 
 ---
 
@@ -77,6 +74,6 @@
 
 - **Unit Testing:** JUnit + Mockito, 3 tests, core logic & data verified  
 - **Code Coverage:** 89% total, branch 78%, function 85%, UI & lifecycle tested manually  
-- **Acceptance Testing:** Issues labeled `acceptance-test` 
+- **Acceptance Testing:** Clear acceptance criteria mentioned in user stories 
 - **End-to-End Tests:** Full workflows tested and recorded  
 
