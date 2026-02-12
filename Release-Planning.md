@@ -196,12 +196,19 @@ Sprint 2 successfully transitioned the project from planning to active feature d
 Sprint 2 demonstrated stronger coordination, clearer task ownership, and improved technical collaboration compared to Sprint 1.
 
 
-## Table
-| Story ID    | Planned Story Points| Status             |
-| --------    | -------             | ------             |
-| [US-0.1](https://github.com/das-bhaskar/Conco-ordinates/wiki/Requirements#us-01)      | 1                   | Done               |
-| [US-0.2](https://github.com/das-bhaskar/Conco-ordinates/wiki/Requirements#us-02)      | 999                 | Pushed To Sprint 2 |
-| Total      | 1000                 | 1 |
+## Sprint 2 User Stories Table
+
+| Story ID | User Story | Story Points | Status |
+|----------|------------|--------------|--------|
+| US-1.1 | View SGW campus map | 5 | Completed |
+| US-1.2 | View Loyola campus map | 5 | Completed |
+| US-1.3 | Model the shapes for campus buildings | 3 | Completed |
+| US-1.4 | Add a toggle button to switch between campuses | 3 | Completed |
+| US-1.5 | Show the building I am currently located in | 8 | Completed |
+| US-1.6 | Display additional building information through pop-up details | 5 | Pushed to Sprint 3 |
+
+---
+
 ## Sprint 0 Project Velocity: 1
 > 1/1000 USPs were completed and 999 pushed to next sprint.
 
