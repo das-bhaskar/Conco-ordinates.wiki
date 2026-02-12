@@ -204,14 +204,19 @@ Sprint 2 demonstrated stronger coordination, clearer task ownership, and improve
 | US-1.2 | View Loyola campus map | 5 | Completed |
 | US-1.3 | Model the shapes for campus buildings | 3 | Completed |
 | US-1.4 | Add a toggle button to switch between campuses | 3 | Completed |
-| US-1.5 | Show the building I am currently located in | 8 | Completed |
-| US-1.6 | Display additional building information through pop-up details | 5 | Pushed to Sprint 3 |
-| Total |  | 29 | 24 |
+| US-1.5 | Show the building I am currently located in | 5 | Completed |
+| US-1.6 | Display additional building information through pop-up details | 8 | Pushed to Sprint 3 |
+| Total |  | 29 | 21 |
 
 ---
 
-## Sprint 0 Project Velocity: 1
-> 1/1000 USPs were completed and 999 pushed to next sprint.
+### Sprint 2 Velocity
+
+**Total Completed Story Points: 21**
+
+The story " Display additional building information through pop-up details" (8 points) was pushed to Sprint 3 and is therefore not included in the velocity calculation.
+
+---
 
 ---
 
