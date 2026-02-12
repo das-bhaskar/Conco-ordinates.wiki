@@ -41,12 +41,15 @@ By the end of Sprint 1, the project had:
 
 Sprint 1 successfully established a strong planning and design foundation for the development phase.
 
+---
+
 ## Sprint Burndown Chart
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/a40562f6-a67f-4b0e-bd0e-8fc823cef0ac" />
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/07c646a8-f725-43d8-bb2a-f9e74132f713" />
 
+---
 
 # Sprint 1 Retrospective
 
@@ -124,6 +127,7 @@ Sprint 1 was primarily organizational, and the biggest challenge was coordinatin
 
 The retrospective helped us identify concrete improvements in communication, accountability, and time management. With clearer ownership and better deadline tracking, Sprint 2 is expected to be more execution-focused and efficient.
 
+---
 
 ## Table
 | Story ID    | Planned Story Points| Status             |
