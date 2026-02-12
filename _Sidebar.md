@@ -11,4 +11,3 @@
 - [[Refactoring Report]]
 - [[Quality Measurements]]
 - [[Professional Ethics and Accountability]]
-- [[Sprint 1 Retrospective]]
