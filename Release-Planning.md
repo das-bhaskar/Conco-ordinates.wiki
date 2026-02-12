@@ -48,6 +48,83 @@ Sprint 1 successfully established a strong planning and design foundation for th
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/07c646a8-f725-43d8-bb2a-f9e74132f713" />
 
 
+# Sprint 1 Retrospective
+
+Sprint 1 focused on laying the foundation of the project: organizing the repository, defining the backlog, designing initial artifacts, and aligning the team. As this was our first sprint working as a large group, much of the challenge revolved around coordination, communication, and decision-making.
+
+---
+
+## What Went Well
+
+- **Team Communication & Collaboration**  
+  Several members highlighted strong communication, good meeting planning, and overall team chemistry. Most team members were responsive and showed initiative.
+
+- **Organizational Setup**  
+  The GitHub repository, documentation structure, and backlog organization were successfully established. Planning documents and wiki organization were completed.
+
+- **Positive Work Environment**  
+  Meetings were generally friendly and collaborative, creating a comfortable space for discussion and idea-sharing.
+
+---
+
+## What Didn’t Go Well
+
+- **Deadline Management**  
+  Multiple members mentioned delays in completing tasks on time. Some sprint tasks were not finalized within the planned timeframe.
+
+- **API & Technical Decision Delays**  
+  Finalizing the tech stack and API decisions took longer than expected, which slowed progress in some areas.
+
+- **Role Adjustments Due to Late Joiners**  
+  Team formation changes and accommodating new members mid-sprint required shifting responsibilities and re-aligning tasks.
+
+- **Participation & Accountability Gaps**  
+  Not everyone consistently updated tasks or fully participated during work sessions. Some meetings lacked full engagement.
+
+- **Clarity of Task Ownership**  
+  In some cases, tasks were not immediately assigned to a specific person, which led to ambiguity in responsibility.
+
+---
+
+## What We Can Improve
+
+- **Clear Task Assignment**  
+  Every task should immediately have a designated owner to improve accountability.
+
+- **Stronger Deadline Discipline**  
+  Break larger tasks into smaller subtasks and monitor progress mid-sprint to prevent last-minute rushes.
+
+- **Better Project Board Updates**  
+  Ensure GitHub Project tasks are updated consistently so progress is transparent to everyone.
+
+- **Improve Time Management During Work Sessions**  
+  Reduce distractions and maintain focus during scheduled group work time.
+
+- **Encourage Full Participation**  
+  Make sure everyone has a defined role and something concrete to work on each sprint.
+
+- **Faster Technical Decision-Making**  
+  Set decision deadlines for tech stack and API discussions to avoid blocking progress.
+
+---
+
+## Action Plan for Sprint 2
+
+- Continue daily scrums (standing up to keep them concise).
+- Assign clear ownership to every backlog item.
+- Introduce a mid-sprint checkpoint to monitor progress.
+- Enforce consistent task board updates.
+- Improve accountability and reduce micromanagement by balancing autonomy with responsibility.
+
+---
+
+## Overall Reflection
+
+Sprint 1 was primarily organizational, and the biggest challenge was coordinating a large team while managing deadlines and onboarding new members. Despite these challenges, we successfully established a structured foundation for the project.
+
+The retrospective helped us identify concrete improvements in communication, accountability, and time management. With clearer ownership and better deadline tracking, Sprint 2 is expected to be more execution-focused and efficient.
+
+
 ## Table
 | Story ID    | Planned Story Points| Status             |
 | --------    | -------             | ------             |
