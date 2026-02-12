@@ -206,6 +206,7 @@ Sprint 2 demonstrated stronger coordination, clearer task ownership, and improve
 | US-1.4 | Add a toggle button to switch between campuses | 3 | Completed |
 | US-1.5 | Show the building I am currently located in | 8 | Completed |
 | US-1.6 | Display additional building information through pop-up details | 5 | Pushed to Sprint 3 |
+| Total |  | 29 | 24 |
 
 ---
 
