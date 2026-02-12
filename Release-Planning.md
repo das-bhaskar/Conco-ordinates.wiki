@@ -41,9 +41,10 @@ By the end of Sprint 1, the project had:
 
 Sprint 1 successfully established a strong planning and design foundation for the development phase.
 
-## Sprint 0 Burndown Chart
+## Sprint Burndown Chart
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/a40562f6-a67f-4b0e-bd0e-8fc823cef0ac" />
+
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/07c646a8-f725-43d8-bb2a-f9e74132f713" />
 
 
