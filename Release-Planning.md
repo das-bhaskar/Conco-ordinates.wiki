@@ -45,7 +45,7 @@ Sprint 1 successfully established a strong planning and design foundation for th
 ---
 
 
-## Sprint Burndown Chart
+## Sprint 1 Burndown Chart
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/a40562f6-a67f-4b0e-bd0e-8fc823cef0ac" />
 
@@ -217,6 +217,11 @@ Sprint 2 demonstrated stronger coordination, clearer task ownership, and improve
 The story " Display additional building information through pop-up details" (8 points) was pushed to Sprint 3 and is therefore not included in the velocity calculation.
 
 ---
+
+## Sprint 2 Burndown Chart
+<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
+
+<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/ff5010cc-d65f-472e-815c-d4bb89b3a79f" />
 
 ---
 
