@@ -41,7 +41,9 @@ By the end of Sprint 1, the project had:
 
 Sprint 1 successfully established a strong planning and design foundation for the development phase.
 
+
 ---
+
 
 ## Sprint Burndown Chart
 
@@ -49,13 +51,15 @@ Sprint 1 successfully established a strong planning and design foundation for th
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/07c646a8-f725-43d8-bb2a-f9e74132f713" />
 
+
 ---
+
 
 # Sprint 1 Retrospective
 
 Sprint 1 focused on laying the foundation of the project: organizing the repository, defining the backlog, designing initial artifacts, and aligning the team. As this was our first sprint working as a large group, much of the challenge revolved around coordination, communication, and decision-making.
 
----
+
 
 ## What Went Well
 
@@ -68,7 +72,6 @@ Sprint 1 focused on laying the foundation of the project: organizing the reposit
 - **Positive Work Environment**  
   Meetings were generally friendly and collaborative, creating a comfortable space for discussion and idea-sharing.
 
----
 
 ## What Didn’t Go Well
 
@@ -87,7 +90,6 @@ Sprint 1 focused on laying the foundation of the project: organizing the reposit
 - **Clarity of Task Ownership**  
   In some cases, tasks were not immediately assigned to a specific person, which led to ambiguity in responsibility.
 
----
 
 ## What We Can Improve
 
@@ -109,7 +111,6 @@ Sprint 1 focused on laying the foundation of the project: organizing the reposit
 - **Faster Technical Decision-Making**  
   Set decision deadlines for tech stack and API discussions to avoid blocking progress.
 
----
 
 ## Action Plan for Sprint 2
 
@@ -119,7 +120,6 @@ Sprint 1 focused on laying the foundation of the project: organizing the reposit
 - Enforce consistent task board updates.
 - Improve accountability and reduce micromanagement by balancing autonomy with responsibility.
 
----
 
 ## Overall Reflection
 
