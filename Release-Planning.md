@@ -219,43 +219,73 @@ The story " Display additional building information through pop-up details" (8 p
 ---
 
 ## Sprint 2 Burndown Chart
-<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/ff5010cc-d65f-472e-815c-d4bb89b3a79f" />
+
+<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
 
 ---
 
 # Sprint 2 Retrospective
 
-**Sprint Duration:** Sprint 2  
-**Participants:** Development Team  
+Sprint 2 focused on implementing core features of the application and preparing Release 1. Compared to Sprint 1, this sprint was more execution-oriented and required stronger coordination, technical decision-making, and time management.
 
-This retrospective summarizes the outcomes of Sprint 2 and identifies areas for improvement.
-
----
 
 ## What Went Well
-- The team successfully implemented the planned features for the sprint.
-- Team communication was consistent through regular meetings and online collaboration tools.
 
----
+- **Feature Implementation**
+  The planned features were successfully implemented, and most user stories were completed within the sprint. Development progressed efficiently once the technical setup was stable.
 
-## What Could Be Improved
-- Completing the sprint requirements earlier than the deadline so we aren’t rushed towards the end.
-- Have all tasks assigned immediately at the start of the sprint, so that no important task is left out because there was not enough time to complete it.
+- **Wiki Documentation**
+  The wiki was well documented, and project documentation was maintained clearly throughout the sprint.
 
----
+- **Presentation Preparation**
+  Slides were completed as planned and prepared for the release presentation.
 
-## What We Learned
-- Having the set up of the project done early accross the team would have significantly improve development efficiency.
-- It is better to plan to finish early and finish early than to plan to finish on time and finish late, because that make us push feature to the next sprint.
+- **Team Collaboration**
+  Despite some challenges, the team collaborated effectively and delivered the majority of planned work.
 
----
 
-## Action Items for Next Sprint
-- Have real soft deadline to finish development early because we are likely to go passed it.
+## What Didn’t Go Well
 
----
+- **Initial Setup Challenges**
+  Some team members experienced delays setting up Android Studio and configuring the development environment, which slowed early sprint progress.
 
-## Conclusion
-Sprint 2 was just as good as sprint 1. The team will apply the lessons learned to improve work efficiency for sprint 3.
+- **SonarQube Configuration Issues**
+  Setting up and running SonarQube introduced unexpected complications that required additional troubleshooting time.
+
+- **Time Management & Deadline Pressure**
+  Some tasks and documentation were completed close to the deadline, causing unnecessary pressure near the end of the sprint.
+
+- **Sprint Completion Timing**
+  The team was slightly behind schedule on certain items because after the feedback from the PO for Sprint 1 a lot of things needed to be re-done, resulting in last-minute effort to finalize deliverables.
+
+
+## What We Can Improve
+
+- **Better Early Sprint Planning**
+  Tasks should be broken down more clearly at the beginning of the sprint to avoid rushing toward the end.
+
+- **Earlier Completion of Core Tasks**
+  Aim to complete major implementation work before the final days of the sprint to leave buffer time for testing and refinement.
+
+- **Environment Setup Support**
+  Create a short setup guide or onboarding checklist to prevent delays when configuring development tools.
+
+- **Stronger Mid-Sprint Checkpoints**
+  Introduce a progress review halfway through the sprint to identify risks early.
+
+
+## Action Items for Sprint 3
+
+- Finalize remaining pushed user story early in the sprint.
+- Improve estimation accuracy for technical tasks.
+- Allocate dedicated time for testing and quality assurance before deadlines.
+- Maintain consistent task board updates to track progress transparently.
+
+
+## Overall Reflection
+
+Sprint 2 marked the team’s transition into active feature development. While most planned features were successfully delivered, the sprint highlighted areas for improvement in time management, technical setup preparation, and quality assurance processes.
+
+The team demonstrated growth compared to Sprint 1, especially in implementation and documentation. With better pacing and earlier risk detection, Sprint 3 is expected to run more smoothly and efficiently.
