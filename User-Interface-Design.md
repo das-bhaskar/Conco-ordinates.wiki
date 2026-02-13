@@ -248,11 +248,11 @@ Ensuring that our software is accessible to as many people as possible is a key 
 - Design workflows that are simple and intuitive, reducing barriers to entry.
 
 
+---
+
+
 # UI Mockups 
 
-This page presents the UI mockups for the user stories planned for Sprint 2. Accessibility considerations were incorporated to ensure usability for a diverse set of users.
-
----
 
 ## Mockups for Sprint 1
 <img width="247" height="491" alt="image" src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
