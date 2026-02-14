@@ -1,9 +1,8 @@
 ## Tools Used
-- Android Emulator (screen recording)
-- Think-Aloud Protocol
+- Maze
 
 ## Testing Procedure
-Usability testing was conducted by running the application on the Android Emulator. Users were asked to perform tasks while verbalizing their thoughts (think-aloud protocol). Screen recordings were used to observe interaction flow and points of confusion.
+in construction
 
 ## Observations
 In construction, still need to do the test
