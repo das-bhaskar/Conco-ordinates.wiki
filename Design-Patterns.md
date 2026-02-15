@@ -1,4 +1,5 @@
-# Potential design patterns that could be useful for our project, with justification: 
+# Potential Useful Design Patterns
+
 
 ## Strategy pattern: 
 
