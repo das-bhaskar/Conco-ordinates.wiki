@@ -4,6 +4,7 @@
 - [[Requirements]]
 - [[Release Planning]]
 - [[Architecture]]
+- [[Design Patterns]]
 - [[User Interface Design]]
 - [[Testing Plan and Report]]
 - [[Defect Tracking Report]]
