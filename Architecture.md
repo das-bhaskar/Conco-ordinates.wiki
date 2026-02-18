@@ -167,13 +167,3 @@ Collaborative UI design and prototyping tool.
 
 ### Summary
 Different tools and libraries were considered as they all offer different functionalities that can be useful for cetain parts of the entire project. For the scope of this project, Jetpack is a strong candidate, it would help us with the important requirements such as UI components, network operations, and data management. Draw.io and Figma are both excellent tools for designing the diagrams needed for the success of the project such as the component diagram, the domain model, class diagram, etc. Further evaluation of the integration complexity and performance of these libraries will guide the final decision-making process.  
-
-The selected libraries and frameworks were investigated based on:
-- Project requirements and platform (Android + optional Unity)
-- Team experience
-- Accessibility and inclusivity needs
-
-**Priority** will be given to tools that support:
-- Inclusive and accessible design  
-- Scalability and maintainability  
-- Smooth integration within Android Studio and potential Unity modules
