@@ -94,6 +94,9 @@ Android SDK is a set of libraries that helps in the creation of an android appli
 **Description:**  
 Unity is a tool used for creating 3D games and simulations and can also be used for creating interactive applications. 
 
+**Key features that library can help with**  
+* Complex navigation logic for indoor and outdoor directions
+
 **Pros:**
 * Excellent 3D environments, can be useful for rendering 3D views of buildings and navigation paths. 
 * Good scalability. Unity lets users scale their projects across different platforms, which can come in handy if we decide to expand beyond Android. 
@@ -110,16 +113,19 @@ Unity is a tool used for creating 3D games and simulations and can also be used 
 ### Backend / Networking Libraries
 
 #### Retrofit
+
 **Description:**  
-A type-safe HTTP client for Android and Java, commonly used for REST APIs.
+HTTP client for Android and Java that helps prevent errors by ensuring with the correct type of data, basically simplifying the developpement and integration of APIs. 
+
+**Key features that library can help with**  
+* API integration (Google, Concordia) 
 
 **Pros:**
-- Simplifies API calls and parsing JSON
-- Large community and documentation
-- Supports asynchronous requests
+* Makes the integration of external APIs less complex by simplifying the process of making HTTP requests.
+* The library abstracts most of the complexity of HTTP networking, makes the interface very easy to use. 
 
 **Cons:**
-- Requires learning annotations and data models
+* Focuses solely on networking, does not provide any extra features such as UI components.
 
 **Accessibility Notes:**
 - Backend APIs should provide readable error messages that frontend can use for accessibility purposes
@@ -134,25 +140,24 @@ A type-safe HTTP client for Android and Java, commonly used for REST APIs.
 Tool for creating diagrams such as domain models and component diagrams.
 
 **Pros:**
-- Free and easy to use
-- Integrates with GitHub
-- Supports UML diagrams
+* Free of cost
+* Simple and intuative to use, allows for users to create multiple types of diagrams and documentation that can be useful to the project. 
+* Draw.io is cloud based, allowing collabration between team members
+* Allows for easy export to our developpement environment, useful for documentation. 
 
 **Cons:**
-- Manual updates required
-- Limited real-time collaboration
+* Does not provide any type of automation or being able to link certain diagrams with code, meaning that diagrams need to be manually updated when the porject evolves. 
 
 #### Figma
 **Description:**  
 Collaborative UI design and prototyping tool.
 
 **Pros:**
-- Real-time collaboration and feedback
-- Easy to share mockups
-- Accessibility testing features for color contrast and layout
+* Provides more advanced collboration tools than draw.io, allows for teams members to work at the same time on designs. 
+* Cloud-based, allowing accessibility from all devices. 
+* Provides tools for usability testing, helping us get feeback on our UI prototypes, allowing us to review our prototypes and make the necessary modifications. 
 
 **Cons:**
-- Requires internet access
 - Some advanced features require a paid plan
 
 **Accessibility Notes:**
@@ -161,6 +166,7 @@ Collaborative UI design and prototyping tool.
 ---
 
 ### Summary
+Different tools and libraries were considered as they all offer different functionalities that can be useful for cetain parts of the entire project. 
 The selected libraries and frameworks were investigated based on:
 - Project requirements and platform (Android + optional Unity)
 - Team experience
