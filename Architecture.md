@@ -64,7 +64,7 @@ This section explores external libraries and frameworks that were investigated f
 
 ### Frontend / UI Frameworks
 
-### #### Android SDK (Jetpack)
+#### Android SDK (Jetpack)
 
 **Description:**  
 Android SDK is a set of libraries that helps in the creation of an android application by handling things such as maps, user interface and background tasks. 
@@ -89,7 +89,7 @@ Android SDK is a set of libraries that helps in the creation of an android appli
 
 ---
 
-### #### Unity 
+#### Unity 
 
 **Description:**  
 Unity is a tool used for creating 3D games and simulations and can also be used for creating interactive applications. 
@@ -166,7 +166,8 @@ Collaborative UI design and prototyping tool.
 ---
 
 ### Summary
-Different tools and libraries were considered as they all offer different functionalities that can be useful for cetain parts of the entire project. 
+Different tools and libraries were considered as they all offer different functionalities that can be useful for cetain parts of the entire project. For the scope of this project, Jetpack is a strong candidate, it would help us with the important requirements such as UI components, network operations, and data management. Draw.io and Figma are both excellent tools for designing the diagrams needed for the success of the project such as the component diagram, the domain model, class diagram, etc. Further evaluation of the integration complexity and performance of these libraries will guide the final decision-making process.  
+
 The selected libraries and frameworks were investigated based on:
 - Project requirements and platform (Android + optional Unity)
 - Team experience
