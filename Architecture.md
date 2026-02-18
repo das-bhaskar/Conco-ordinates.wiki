@@ -66,16 +66,21 @@ This section explores external libraries and frameworks that were investigated f
 
 #### Android SDK (Jetpack)
 **Description:**  
-Jetpack is a collection of Android libraries that simplify UI development and ensure modern app architecture.
+Android SDK is a set of libraries that helps in the creation of an android application by handling things such as maps, user interface and background tasks. 
+
+**Key features that library can help with**  
+* Support for both SGW and Loyola Campus maps 
+* Toggle button
+* Pop-up info 
+* Google API for outdoor directions 
 
 **Pros:**
-- Provides reusable components and modern architecture patterns (ViewModel, LiveData, Navigation)
-- Strong community support
-- Built-in accessibility features (TalkBack support, content descriptions)
+* Developped by Google, easy integration with android and reliable, components like Navigation, Room and WorkManager can help us save time on certain tasks such as UI navigation, background tasks, etc. 
+* Jetpack is updated regularly, helps compability with latest Android features, allowing out app to evolve continuously 
+* Libraries come with simple and well documented APIs, will simplify the integration process of the app
 
 **Cons:**
-- Requires learning Android-specific patterns and APIs
-- Limited to Android ecosystem
+* Certain libraries can have a learning curve if not familiar with it, for example JetPack Compose 
 
 **Accessibility Notes:**
 - Supports semantic UI components
@@ -85,17 +90,15 @@ Jetpack is a collection of Android libraries that simplify UI development and en
 
 #### Unity 
 **Description:**  
-Unity is a cross-platform game engine for creating 2D/3D interactive applications, which can be integrated with Android apps.
+Unity is a tool used for creating 3D games and simulations and can also be used for creating interactive applications. 
 
 **Pros:**
-- Excellent for 3D visualization, maps, and AR features
-- Large library of plugins and assets
-- Supports cross-platform deployment
+* Excellent 3D environments, can be useful for rendering 3D views of buildings and navigation paths. 
+* Good scalability. Unity lets users scale their projects across different platforms, which can come in handy if we decide to expand beyond Android. 
 
 **Cons:**
-- Steep learning curve for mobile integration
-- Increases app size
-- Might require bridging between Unity and native Android code
+* Unity's 3D modeling capabilities can be seen as "overkill" for this project's required navigation system. 
+* The implementation of Unity in a project that only requires basic map handling would add complexity and slow down the developpement process of certain features
 
 **Accessibility Notes:**
 - Unity has accessibility plugins, but many accessibility features must be implemented manually
