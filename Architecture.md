@@ -65,6 +65,7 @@ This section explores external libraries and frameworks that were investigated f
 ### Frontend / UI Frameworks
 
 #### Android SDK (Jetpack)
+
 **Description:**  
 Android SDK is a set of libraries that helps in the creation of an android application by handling things such as maps, user interface and background tasks. 
 
@@ -89,6 +90,7 @@ Android SDK is a set of libraries that helps in the creation of an android appli
 ---
 
 #### Unity 
+
 **Description:**  
 Unity is a tool used for creating 3D games and simulations and can also be used for creating interactive applications. 
 
