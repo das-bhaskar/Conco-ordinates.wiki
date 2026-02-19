@@ -57,7 +57,7 @@ The Strategy pattern supports accessibility by allowing the system to provide di
 The Strategy design pattern enhances the modularity and extensibility of the system while supporting future growth and accessibility requirements. Its use in this project aligns with best practices in object-oriented design and contributes to a clean and maintainable architecture.
 
 # External Libraries and Frameworks
----
+
 This section documents the external libraries and frameworks that were assessed and/or selected to implement the Conco-ordinates system. Each technology is assessed for architectural fit, scalability, learning curve, performance, and accessibility support.
 ---
 
