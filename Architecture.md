@@ -58,112 +58,156 @@ The Strategy design pattern enhances the modularity and extensibility of the sys
 
 # External Libraries and Frameworks
 
-This section explores external libraries and frameworks that were investigated for the project. Each option is evaluated based on **usability, scalability, learning curve, and accessibility support**.
+This section documents the external libraries and frameworks that were assessed and/or selected to implement the Conco-ordinates system. Each technology is assessed for architectural fit, scalability, learning curve, performance, and accessibility support.
+---
+
+## Frontend / Mobile Platform
+
+### Android SDK (Jetpack)
+
+**Expected Role in the System Architecture:**
+The primary mobile platform and framework for the mobile (Presentation Layer) client, including UI, navigation flows, background processing, etc.
+
+**Key Capabilities for This Project:**
+
+* Interactive maps and navigation UI
+* Navigation of UI from search to directions to favorites
+* Integration of outdoor routing via Google Maps APIs
+* Background processing support (location updates, caching)
+
+**Advantages:**
+
+* Supported by Google with an expectation of longevity
+* Jetpack components (Navigation, View Model, Room, WorkManager) encourage/force good architectural separation
+* Superior speed and extensive integration with Android tools and APIs
+* Excellent documentation
+
+**Disadvantages:**
+
+* Some components are new and introduce a learning curve (e.g., Jetpack Compose)
+* Android-specific solution does not allow for rapid cross-platform use
+* Need to manage lifecycles carefully to avoid memory issues and inconsistencies
+
+**Accessibility Considerations:**
+
+* Native support for TalkBack (screen readers) and correct semantic UI component roles
+* Native tools to assess UI contrast, touch targets, and keyboard focus order
+* Accessibility-friendly navigation patterns for keyboard and assistive devices
 
 ---
 
-### Frontend / UI Frameworks
+### Unity
 
-#### Android SDK (Jetpack)
+**Role in the System Architecture:**
 
-**Description:**  
-Android SDK is a set of libraries that helps in the creation of an android application by handling things such as maps, user interface and background tasks. 
+Potentially the mobile platform used for 3D indoor navigation.
 
-**Key features that library can help with**  
-* Support for both SGW and Loyola Campus maps 
-* Toggle button
-* Pop-up info 
-* Google API for outdoor directions 
+**Relevant Features for This Use Case:**
 
-**Pros:**
-* Developped by Google, easy integration with android and reliable, components like Navigation, Room and WorkManager can help us save time on certain tasks such as UI navigation, background tasks, etc. 
-* Jetpack is updated regularly, helps compability with latest Android features, allowing out app to evolve continuously 
-* Libraries come with simple and well documented APIs, will simplify the integration process of the app
+* 3D building rendering capabilities
+* Cross-platform capabilities (e.g., Android, iPhone, desktop)
+* Supports AR/VR navigation features in the future
 
-**Cons:**
-* Certain libraries can have a learning curve if not familiar with it, for example JetPack Compose 
+**Advantages:**
 
-**Accessibility Notes:**
-- Supports semantic UI components
-- Provides tools for accessibility testing and screen reader compatibility
+* Extensive immersive rendering features
+* Well-suited for future AR/VR mobile systems
+* Cross-platform system development capabilities
 
----
+**Disadvantages:**
 
-#### Unity 
+* Overkill for a campus navigation aid application
+* Adds significant complexity and performance demand to the mobile platform
+* Lengthens development time considerably
+* Does not apply existing mobile UI accessibility support solutions
 
-**Description:**  
-Unity is a tool used for creating 3D games and simulations and can also be used for creating interactive applications. 
+Accessibility Considerations:
 
-**Key features that library can help with**  
-* Complex navigation logic for indoor and outdoor directions
+* Limited screen reader support; plugins are needed for basic functionality
+* Requires significant custom coding to facilitate screen reader accessibility
 
-**Pros:**
-* Excellent 3D environments, can be useful for rendering 3D views of buildings and navigation paths. 
-* Good scalability. Unity lets users scale their projects across different platforms, which can come in handy if we decide to expand beyond Android. 
+**Determination:**
 
-**Cons:**
-* Unity's 3D modeling capabilities can be seen as "overkill" for this project's required navigation system. 
-* The implementation of Unity in a project that only requires basic map handling would add complexity and slow down the developpement process of certain features
-
-**Accessibility Notes:**
-- Unity has accessibility plugins, but many accessibility features must be implemented manually
+The program was assessed but was rejected due to scope, emphasis on accessibility, and development time constraints.
 
 ---
 
-### Backend / Networking Libraries
+## Backend / Networking
 
-#### Retrofit
+### Retrofit (An Android Networking Library)
 
-**Description:**  
-HTTP client for Android and Java that helps prevent errors by ensuring with the correct type of data, basically simplifying the developpement and integration of APIs. 
+Expected Role in the System Architecture:
+The library that handles networking for the mobile (Application Layer) client, interfacing with backend REST APIs.
 
-**Key features that library can help with**  
-* API integration (Google, Concordia) 
+**Relevant Features for This Use Case:**
 
-**Pros:**
-* Makes the integration of external APIs less complex by simplifying the process of making HTTP requests.
-* The library abstracts most of the complexity of HTTP networking, makes the interface very easy to use. 
+* Client communication with backend services and third-party map services
+* Typed requests/responses to minimize data transfer errors
+* Integration of various HTTP endpoint(s)
 
-**Cons:**
-* Focuses solely on networking, does not provide any extra features such as UI components.
+**Advantages:**
 
-**Accessibility Notes:**
-- Backend APIs should provide readable error messages that frontend can use for accessibility purposes
+* Easy-to-use abstraction of HTTP requests/responses
+* Reduces the repetitive processes of setting up networking code
+* Integrates seamlessly with JSON serializers and other Android arch components
+* Makes maintainable API access code
 
+## Disadvantages:
 
----
+* Network operation only; other capabilities must rely on other libraries (e.g., caching, retries)
+* Error handling should be purposeful to improve user experience
 
-### Diagramming & Documentation Tools
-
-#### Draw.io
-**Description:**  
-Tool for creating diagrams such as domain models and component diagrams.
-
-**Pros:**
-* Free of cost
-* Simple and intuative to use, allows for users to create multiple types of diagrams and documentation that can be useful to the project. 
-* Draw.io is cloud based, allowing collabration between team members
-* Allows for easy export to our developpement environment, useful for documentation. 
-
-**Cons:**
-* Does not provide any type of automation or being able to link certain diagrams with code, meaning that diagrams need to be manually updated when the porject evolves. 
-
-#### Figma
-**Description:**  
-Collaborative UI design and prototyping tool.
-
-**Pros:**
-* Provides more advanced collboration tools than draw.io, allows for teams members to work at the same time on designs. 
-* Cloud-based, allowing accessibility from all devices. 
-* Provides tools for usability testing, helping us get feeback on our UI prototypes, allowing us to review our prototypes and make the necessary modifications. 
-
-**Cons:**
-- Some advanced features require a paid plan
-
-**Accessibility Notes:**
-- Useful for designing inclusive interfaces and checking contrast ratios
+**Accessibility Considerations:**
+* None directly; however, a well-defined API facilitates meaningful error handling displays to users in the UI
 
 ---
 
-### Summary
-Different tools and libraries were considered as they all offer different functionalities that can be useful for cetain parts of the entire project. For the scope of this project, Jetpack is a strong candidate, it would help us with the important requirements such as UI components, network operations, and data management. Draw.io and Figma are both excellent tools for designing the diagrams needed for the success of the project such as the component diagram, the domain model, class diagram, etc. Further evaluation of the integration complexity and performance of these libraries will guide the final decision-making process.  
+## Documentation, Design & Collaboration Tools
+
+### Draw.io
+
+**Role in the Architecture Process:**
+Tool used to create domain models, component diagrams, ER diagrams, etc.
+
+**Advantages:**
+
+* Free to use
+* Can be quickly iterated upon
+* Cloud-based; a great collaboration tool for teams
+* Easy exportation into reports
+
+**Disadvantages:**
+
+* No automatic synchronization with codebase  
+* Diagrams must be manually maintained as the system evolves
+
+---
+
+### Figma
+
+**Role in the Design Process:**
+
+Used for sketching initial mockups and interaction workflows for usability testing
+
+**Advantages:**
+
+* Enables real-time collaboration amongst multiple stakeholders
+* Usability testing with actual users improves design accuracy
+* Helps finalize previously agreed-upon UI components
+* Allows early identification of UI component consistency issues
+
+**Disadvantages:**
+
+* Advanced collaboration features require fund allocation
+* Not directly linked to any artifact being implemented
+
+**Accessibility Considerations:**
+
+* Contains built-in contrast checking; tooling for detecting design flaws (e.g., consistent viewport dimension distribution, etc.)
+* Can identify potential accessibility flaws before coding begins
+
+## Summary and Architectural Fit
+
+The tools fit into the multi-tiered architecture of the implementation of this system, layered application-client architecture. Android Jetpack offers an excellent mobile application base that assures accessibility and maintainability, while Retrofit provides maintainable REST API access code. Figma and Draw.io encourage disciplined use of a design/architecture documentation process, making sure artifacts are iterated on correctly.
+
+The assessment processes ensured proper architectural fit, development speed considerations, accessibility-supportive features, and manageable maintenance needs, all ensuring that this technology would fit the current needs of the project while being extendable and scalable.
