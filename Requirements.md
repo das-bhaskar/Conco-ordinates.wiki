@@ -88,3 +88,18 @@ All user stories are available via the GitHub Issues page using the `user-story`
 
 https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Auser-story
 
+---
+## Requirements Decision: Requirement 4 Selected over Requirement 3
+
+After reviewing the project scope, technical feasibility, and alignment with user needs, the team decided to proceed with **Requirement 4** instead of **Requirement 3**.
+
+### Rationale
+- Requirement 4 provides greater value to users by directly supporting the core navigation use cases of the system.
+- The implementation of Requirement 4 aligns better with the current architecture and available development resources.
+- Requirement 3 was deprioritized due to its higher complexity relative to its impact on primary user workflows.
+
+### Impact
+- Sprint planning and feature implementation from Sprint 3 onward focus on Requirement 4.
+- UI mockups and backend services were adjusted to reflect this decision.
+- Requirement 3 may be reconsidered in a future iteration if time and resources permit.
+
