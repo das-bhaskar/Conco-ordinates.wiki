@@ -1,7 +1,15 @@
+### Usability testing
+
+For the usability testing, we are going to use tools such as google form, Task scenarios (“find a building”, “switch campus”) and 
+
+Observation / screen recording to conduct the usability testing. 
+
+Surveys (
+
 
 ### Usability Testing Survey
 
-The usability testing survey was conducted using Google Forms.
+The usability testing survey is going to be conducted using Google Forms.
 
 A preview of the google form is show below for documentation purpose:
 
