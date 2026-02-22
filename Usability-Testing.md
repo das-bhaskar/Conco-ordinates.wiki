@@ -3,10 +3,6 @@
 
 The usability testing survey was conducted using Google Forms.
 
-👉 **Survey link:**  
-https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=dialog
-
-
 A preview of the google form is show below for documentation purpose:
 
 
@@ -21,7 +17,7 @@ A preview of the google form is show below for documentation purpose:
 
 <img width="272" height="287" alt="Screenshot 2026-02-22 122109" src="https://github.com/user-attachments/assets/c1b6aee0-da3b-462d-8612-51973fbfdc07" />
 
-Click the link if you want to see al the survey question: 
+Click the link if you want to see all the survey's question: 
 https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=dialog
 
 
