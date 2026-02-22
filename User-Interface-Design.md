@@ -477,6 +477,9 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <p align="center">
   <img width="203" height="433" alt="Scheduled Event Details View"
        src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
+
+<img width="203" height="433" alt="Schedule with Event Details View"
+       src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -497,17 +500,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <hr/>
 
-<h3 align="center">Schedule with Event Details View</h3>
-<p align="center">
-  <img width="203" height="433" alt="Schedule with Event Details View"
-       src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  This interface combines a calendar-based schedule with an embedded detail panel for the currently selected event. It enables browsing of time slots while presenting contextual information for the active selection. The page manages synchronized UI state between the calendar component and the detail panel, and retrieves event data from backend scheduling services.
-</div>
 
-<hr/>
 
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
