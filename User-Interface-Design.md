@@ -437,18 +437,6 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <hr/>
 
-<h3 align="center">Administrative Home Page</h3>
-<p align="center">
-  <img width="203" height="434" alt="Administrative Home Page"
-       src="https://github.com/user-attachments/assets/eb4b0069-651e-4012-be29-c11342300f0b" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  This screen serves as the main landing page for administrative users. It provides high-level navigation to operational features such as scheduling and calendar views. From a technical perspective, this page initializes the administrative UI context and routes users to protected frontend views backed by secured backend services.
-</div>
-
-<hr/>
-
 <h3 align="center">Schedule Management Page</h3>
 <p align="center">
   <img width="204" height="433" alt="Schedule Management Page"
@@ -469,18 +457,6 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   This page presents a high-level calendar overview of scheduled items across a selected date range. Users can visually inspect time slots and navigate between dates. From a technical standpoint, the interface manages calendar state and synchronizes date navigation with backend scheduling endpoints.
-</div>
-
-<hr/>
-
-<h3 align="center">Monthly Calendar View</h3>
-<p align="center">
-  <img width="200" height="433" alt="Monthly Calendar View"
-       src="https://github.com/user-attachments/assets/dad6c8ed-8c93-44f0-8d2d-a477848f98af" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  This interface provides a month-based calendar view that allows navigation across dates and selection of specific days. It manages calendar state and handles date navigation events, synchronizing selected dates with backend scheduling or query endpoints to support time-scoped operations.
 </div>
 
 <hr/>
