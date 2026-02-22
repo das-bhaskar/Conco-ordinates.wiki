@@ -474,14 +474,18 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <hr/>
 
 <h3 align="center">Scheduled Event Details View</h3>
-<p align="center">
+
+<div align="center" style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
+
   <img width="203" height="433" alt="Scheduled Event Details View"
        src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
 
-<img width="203" height="433" alt="Schedule with Event Details View"
+  <img width="203" height="433" alt="Schedule with Event Details View"
        src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
+
+</div>
+
+<div align="center" style="max-width: 650px; margin: 12px auto 0;">
   <b>Description:</b><br/>
   This view displays detailed information for a selected scheduled entry within the calendar interface. It presents contextual metadata such as title, time range, and location in a detail overlay. The component binds UI state to the selected calendar entity and retrieves event-specific data from backend scheduling services.
 </div>
