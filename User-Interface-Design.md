@@ -409,8 +409,109 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 </div>
 
 <hr/>
-
+---
 <h3 align="center">Sprint 2 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
   The Sprint 2 mockups extend the core user flow by introducing personalization, filtering mechanisms, and user-generated content. These interfaces demonstrate more complex frontend state management and authenticated client-server interactions, building on the foundational navigation and data retrieval patterns established in Sprint 1.
 </div>
+
+---
+
+<h2 align="center">Sprint 3 – UI Mockups</h2>
+
+<h3 align="center">Page Types</h3>
+<p align="center">
+Admin Dashboard · Location Management Page · User Management Page · Analytics / Statistics Page · Reports Page · System Settings Page · Moderation Page
+</p>
+
+<hr/>
+
+<h3 align="center">Admin Dashboard</h3>
+<p align="center">
+  <img width="203" height="431" alt="Admin Dashboard"
+       src="https://github.com/user-attachments/assets/98914733-33ed-4811-a342-709a10ba379e" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The Admin Dashboard provides a centralized overview of system operations and administrative actions. It aggregates key management functions and serves as the entry point for privileged users. Technically, this page consumes secured backend endpoints and acts as the control layer for administrative workflows.
+</div>
+
+<hr/>
+
+<h3 align="center">Location Management Page</h3>
+<p align="center">
+  <img width="203" height="434" alt="Location Management"
+       src="https://github.com/user-attachments/assets/eb4b0069-651e-4012-be29-c11342300f0b" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  This interface allows administrators to create, update, and delete location entities. It supports full CRUD operations and communicates with backend services responsible for location persistence. The page represents the data administration layer of the system.
+</div>
+
+<hr/>
+
+<h3 align="center">User Management Page</h3>
+<p align="center">
+  <img width="204" height="433" alt="User Management"
+       src="https://github.com/user-attachments/assets/c8da295c-d902-40db-9099-c676cf4b7e5b" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The User Management Page enables administrators to view and manage user accounts, roles, and permissions. It interacts with authentication and authorization services and enforces role-based access control at the UI level.
+</div>
+
+<hr/>
+
+<h3 align="center">Analytics / Statistics Page</h3>
+<p align="center">
+  <img width="201" height="432" alt="Analytics"
+       src="https://github.com/user-attachments/assets/5499449e-b216-4de5-ad38-8375068220af" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  This page presents aggregated system metrics and usage statistics through visual components. Data is retrieved from backend analytics endpoints and transformed for presentation, supporting monitoring and data-driven decision making.
+</div>
+
+<hr/>
+
+<h3 align="center">Reports Page</h3>
+<p align="center">
+  <img width="203" height="433" alt="Reports"
+       src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The Reports Page allows administrators to generate and review structured system reports. It integrates with backend reporting services and supports exporting or viewing summarized operational data.
+</div>
+
+<hr/>
+
+<h3 align="center">System Settings Page</h3>
+<p align="center">
+  <img width="200" height="433" alt="System Settings"
+       src="https://github.com/user-attachments/assets/dad6c8ed-8c93-44f0-8d2d-a477848f98af" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  This page provides configuration options for application-level and system-level parameters. It communicates with configuration endpoints and manages both persisted settings and client-side preferences.
+</div>
+
+<hr/>
+
+<h3 align="center">Moderation Page</h3>
+<p align="center">
+  <img width="203" height="433" alt="Moderation"
+       src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The Moderation Page supports reviewing and managing user-generated content such as reviews or reports. It interacts with backend moderation services and enforces content governance and quality control policies.
+</div>
+
+<hr/>
+
+<h3 align="center">Sprint 3 – UI Summary</h3>
+<div align="center" style="max-width: 700px; margin: 0 auto;">
+  The Sprint 3 mockups focus on administrative, monitoring, and system management functionality. These interfaces introduce advanced control features such as user management, content moderation, analytics, and configuration management. From an architectural perspective, this sprint completes the UI scope by covering operational oversight and governance concerns, building on the user-facing features implemented in the previous sprints.
+</div>
+
