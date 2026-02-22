@@ -492,19 +492,27 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <hr/>
 
-<h3 align="center">Monthly Calendar View</h3>
-<p align="center">
-  <img width="200" height="433" alt="Monthly Calendar View"
-       src="https://github.com/user-attachments/assets/dad6c8ed-8c93-44f0-8d2d-a477848f98af" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
+<h3 align="center">Scheduled Event Details View</h3>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img width="203" height="433" alt="Scheduled Event Details View"
+           src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
+    </td>
+    <td align="center" style="padding-left: 24px;">
+      <img width="203" height="433" alt="Schedule with Event Details View"
+           src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
+    </td>
+  </tr>
+</table>
+
+<div align="center" style="max-width: 650px; margin: 12px auto 0;">
   <b>Description:</b><br/>
-  This interface provides a month-based calendar view that allows navigation across dates and selection of specific days. It manages calendar state and handles date navigation events, synchronizing selected dates with backend scheduling or query endpoints to support time-scoped operations.
+  This view displays detailed information for a selected scheduled entry within the calendar interface. It presents contextual metadata such as title, time range, and location in a detail overlay. The component binds UI state to the selected calendar entity and retrieves event-specific data from backend scheduling services.
 </div>
 
 <hr/>
-
-
 
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
