@@ -254,12 +254,62 @@ Ensuring that our software is accessible to as many people as possible is a key 
 # UI Mockups 
 
 
-## Mockups for Sprint 1
-<img width="247" height="491" alt="image" src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
-<img width="298" height="571" alt="image" src="https://github.com/user-attachments/assets/a75e286b-8fb9-4208-bff8-33ef21804c9d" />
-<img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/9dacb324-c565-4b7e-87a8-51d3fdd272d6" />
-<img width="260" height="486" alt="image" src="https://github.com/user-attachments/assets/abf0cad2-87ee-40c6-9b0c-7da1daa36fa1" />
-<img width="329" height="524" alt="image" src="https://github.com/user-attachments/assets/01efa38f-202c-4f27-8aa0-d0d960c27364" />
+## Sprint 1 – UI Mockups
+
+### Page Types
+- Home / Landing Page  
+- Map View Page  
+- Location Details Page  
+- Search Results Page  
+- Navigation / Menu Page  
+
+---
+
+### Home / Landing Page
+<img width="247" height="491" alt="Home Page" src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
+
+**Description:**  
+This screen represents the main entry point of the application. It provides access to the core features of the system such as navigation to the map, search functionality, and main user actions. The layout is designed to reduce user friction by presenting primary actions prominently. From a technical perspective, this page acts as the initial frontend route and is responsible for initializing application state and basic UI components.
+
+---
+
+### Map View Page
+<img width="298" height="571" alt="Map View" src="https://github.com/user-attachments/assets/a75e286b-8fb9-4208-bff8-33ef21804c9d" />
+
+**Description:**  
+The Map View Page visualizes geographic data using an interactive map component. Locations are displayed as markers that are dynamically populated from backend services through API calls. This interface allows users to explore the city spatially, zoom in/out, and select locations. Technically, this page represents the main geospatial visualization layer of the system and acts as a bridge between frontend UI components and backend location services.
+
+---
+
+### Location Details Page
+<img width="260" height="486" alt="Location Details" src="https://github.com/user-attachments/assets/9dacb324-c565-4b7e-87a8-51d3fdd272d6" />
+
+**Description:**  
+This page displays detailed information about a selected location, such as name, category, and descriptive attributes. The content of this page is dynamically rendered based on the selected map marker or search result. From a system perspective, this page consumes backend endpoints to retrieve detailed location data and presents it in a structured and readable format, supporting the user’s decision-making process.
+
+---
+
+### Search Results Page
+<img width="260" height="486" alt="Search Results" src="https://github.com/user-attachments/assets/abf0cad2-87ee-40c6-9b0c-7da1daa36fa1" />
+
+**Description:**  
+The Search Results Page presents a list of locations based on user queries and applied filters. This screen introduces client-side filtering and result rendering logic. Technically, it interacts with backend search endpoints and handles response parsing, pagination, and basic UI state updates. This page is essential for enabling efficient navigation through potentially large datasets.
+
+---
+
+### Navigation / Menu Page
+<img width="329" height="524" alt="Navigation Menu" src="https://github.com/user-attachments/assets/01efa38f-202c-4f27-8aa0-d0d960c27364" />
+
+**Description:**  
+This page provides global navigation across the main features of the application. It allows users to move between different functional areas such as home, map view, favorites, and profile-related sections. From an architectural standpoint, this component supports consistent routing and layout management across the frontend and plays a key role in maintaining a coherent user experience.
+
+---
+
+### Sprint 1 – UI Summary
+
+The Sprint 1 mockups define the foundational user interface of the system and establish the primary navigation and interaction flows. These screens cover the core user journey, including application entry, map-based exploration, location discovery, and information viewing. From a technical perspective, this sprint focuses on validating the main frontend routes, UI components, and basic client-server interactions before introducing advanced features and user-specific functionality in later sprints.
+
+---
 
 ## Mockups for Sprint 2
 <img width="251" height="479" alt="image" src="https://github.com/user-attachments/assets/a05b67e2-ea24-4daf-8bcc-c3e5aac1111a" />
