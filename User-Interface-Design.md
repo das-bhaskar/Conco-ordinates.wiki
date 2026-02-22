@@ -258,19 +258,18 @@ Ensuring that our software is accessible to as many people as possible is a key 
 
 <h3 align="center">Page Types</h3>
 <p align="center">
-Home / Landing Page · Map View Page · Location Details Page · Search Results Page · Navigation / Menu Page
-</p>
+Default Map Page · Map View Page · Location Details Page · Search Results Page · Navigation Menu </p>
 
 <hr/>
 
-<h3 align="center">Home / Landing Page</h3>
+<h3 align="center">Default Map Page</h3>
 <p align="center">
   <img width="247" height="491" alt="Home Page"
        src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This screen represents the main entry point of the application. It provides access to the core features of the system such as navigation to the map, search functionality, and main user actions. The layout is designed to reduce user friction by presenting primary actions prominently. From a technical perspective, this page acts as the initial frontend route and is responsible for initializing application state and basic UI components.
+  The main functions of the application are location and performing actions, and these considerations are prioritized for the main page. From a technical standpoint, this is also the initial route of the frontend, and provides the basic components and UI of the application.
 </div>
 
 <hr/>
@@ -282,7 +281,7 @@ Home / Landing Page · Map View Page · Location Details Page · Search Results 
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The Map View visualizes geographic data using interactive map components. Locations are rendered as markers retrieved from backend API endpoints. This page represents the primary geospatial interaction layer and enables spatial exploration through user interactions such as zooming and selecting markers.
+  This screen includes a map where you can access geospatial data for the app. Points of interest and locations relevant to the application are presented using data sent from the back end. The user can click on these markers on the map, zoom in and out, and pan around to see data for the specific location they clicked on.
 </div>
 
 <hr/>
@@ -294,7 +293,7 @@ Home / Landing Page · Map View Page · Location Details Page · Search Results 
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This page displays detailed information about a selected location. Content is dynamically fetched based on user interaction with the map or search results. The page consumes backend services responsible for location retrieval and presents structured data to support user decision-making.
+On this screen, you can see details about the selected place, including building information, services, and metadata. This information is populated depending on your selection on the map or from the search results. From the developer’s perspective, this page is where data is pulled from APIs, and the structured data is shown to allow the user to make their selection.
 </div>
 
 <hr/>
@@ -306,19 +305,19 @@ Home / Landing Page · Map View Page · Location Details Page · Search Results 
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The Search Results Page presents filtered location data based on user queries and applied constraints. It integrates frontend filtering logic with backend search endpoints and supports efficient browsing of large datasets.
+ This screen displays location search results according to the user query and any filters applied to the listing.  Results are retrieved from underlying search services and displayed in a structured and browseable format.  The user can select a result to display on the map or navigate to the location detail page.
 </div>
 
 <hr/>
 
-<h3 align="center">Navigation / Menu Page</h3>
+<h3 align="center">Navigation Menu</h3>
 <p align="center">
   <img width="329" height="524" alt="Navigation Menu"
        src="https://github.com/user-attachments/assets/01efa38f-202c-4f27-8aa0-d0d960c27364" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This interface provides global navigation across the main functional areas of the system. It supports consistent routing between pages and contributes to maintaining a coherent information architecture across the frontend.
+  This is the global nav that gives you access to app level functionality. This enables you to quickly access all the critical pages and pieces of functionality from any view within the interface, maintaining a universal and logical navigation structure within the app. This section, from an implementation standpoint, deals with client side routing and allows for maintaining a consistent information architecture throughout the front end.
 </div>
 
 <hr/>
@@ -398,6 +397,17 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <hr/>
 
+<h3 align="center">Settings Page</h3>
+<p align="center">
+  <img width="250" height="465" alt="Settings"
+       src="https://github.com/user-attachments/assets/a4d11d29-cd52-4a0c-94cf-f7e139633ff8" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The Settings Page provides controls for configuring application preferences and user-specific options. It interacts with configuration endpoints and local client state, enabling persistence of preferences across sessions.
+</div>
+
+<hr/>
 ---
 <h3 align="center">Sprint 2 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
