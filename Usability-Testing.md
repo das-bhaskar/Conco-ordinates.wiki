@@ -7,7 +7,7 @@ The usability testing survey was conducted using Google Forms.
 https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=dialog
 
 
-Here is a preview of the google form:
+A preview of the google form is show below for documentation purpose:
 
 
 
