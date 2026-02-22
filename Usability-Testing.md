@@ -21,6 +21,8 @@ Here is a preview of the google form:
 
 <img width="272" height="287" alt="Screenshot 2026-02-22 122109" src="https://github.com/user-attachments/assets/c1b6aee0-da3b-462d-8612-51973fbfdc07" />
 
+Click the link if you want to see al the survey question: 
+https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=dialog
 
 
 ## Testing Procedure
