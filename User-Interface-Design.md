@@ -420,7 +420,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Page Types</h3>
 <p align="center">
-Administrative Map Overview · Administrative Home Page · Schedule Management Page · Calendar Overview Page · Scheduled Event Details View · Monthly Calendar View · Schedule with Event Details View
+Administrative Map Overview · Administrative Home Page · Schedule Management Page · Calendar Overview Page · Monthly Calendar View · Event Details Views
 </p>
 
 <hr/>
@@ -444,7 +444,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This screen serves as the main landing page for administrative users. It provides high-level navigation to management and monitoring features such as scheduling, calendar views, and operational tools. From a technical perspective, this page initializes the administrative UI context and routes users to protected frontend views backed by secured backend services.
+  This screen serves as the main landing page for administrative users. It provides high-level navigation to operational features such as scheduling and calendar views. From a technical perspective, this page initializes the administrative UI context and routes users to protected frontend views backed by secured backend services.
 </div>
 
 <hr/>
@@ -456,7 +456,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows privileged users to navigate time ranges and manage availability or events. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
+  This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows users to navigate time ranges and inspect scheduled entries. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
 </div>
 
 <hr/>
@@ -473,26 +473,19 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <hr/>
 
-<h3 align="center">Scheduled Event Details View</h3>
-
-<div align="center" style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
-
-  <img width="203" height="433" alt="Scheduled Event Details View"
-       src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
-
-  <img width="203" height="433" alt="Schedule with Event Details View"
-       src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
-
-</div>
-
-<div align="center" style="max-width: 650px; margin: 12px auto 0;">
+<h3 align="center">Monthly Calendar View</h3>
+<p align="center">
+  <img width="200" height="433" alt="Monthly Calendar View"
+       src="https://github.com/user-attachments/assets/dad6c8ed-8c93-44f0-8d2d-a477848f98af" />
+</p>
+<div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This view displays detailed information for a selected scheduled entry within the calendar interface. It presents contextual metadata such as title, time range, and location in a detail overlay. The component binds UI state to the selected calendar entity and retrieves event-specific data from backend scheduling services.
+  This interface provides a month-based calendar view that allows navigation across dates and selection of specific days. It manages calendar state and handles date navigation events, synchronizing selected dates with backend scheduling or query endpoints to support time-scoped operations.
 </div>
 
 <hr/>
 
-<h3 align="center">Scheduled Event Details View</h3>
+<h3 align="center">Event Details Views</h3>
 
 <table align="center">
   <tr>
@@ -509,12 +502,12 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <div align="center" style="max-width: 650px; margin: 12px auto 0;">
   <b>Description:</b><br/>
-  This view displays detailed information for a selected scheduled entry within the calendar interface. It presents contextual metadata such as title, time range, and location in a detail overlay. The component binds UI state to the selected calendar entity and retrieves event-specific data from backend scheduling services.
+  These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
 </div>
 
 <hr/>
 
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
-  The Sprint 3 mockups focus on operational and administrative workflows centered around scheduling, calendar navigation, and spatial oversight. These interfaces introduce advanced time-based coordination features and privileged views that extend the core user-facing functionality. From an architectural perspective, Sprint 3 completes the UI scope by addressing administrative navigation, temporal state management, and operational monitoring on top of secured backend services.
+  The Sprint 3 mockups focus on operational workflows centered around scheduling and calendar navigation, supported by an administrative map overview. These interfaces introduce time-based coordination features and privileged views that extend the core user-facing experience. Architecturally, Sprint 3 emphasizes temporal state management, protected routing, and secure integration with backend scheduling services.
 </div>
