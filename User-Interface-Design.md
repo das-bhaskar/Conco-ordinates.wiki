@@ -420,97 +420,96 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Page Types</h3>
 <p align="center">
-Admin Dashboard · Location Management Page · User Management Page · Analytics / Statistics Page · Reports Page · System Settings Page · Moderation Page
+Administrative Map Overview · Administrative Home Page · Schedule Management Page · Calendar Overview Page · Scheduled Event Details View · Monthly Calendar View · Schedule with Event Details View
 </p>
 
 <hr/>
 
-<h3 align="center">Admin Dashboard</h3>
+<h3 align="center">Administrative Map Overview</h3>
 <p align="center">
-  <img width="203" height="431" alt="Admin Dashboard"
+  <img width="203" height="431" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/98914733-33ed-4811-a342-709a10ba379e" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The Admin Dashboard provides a centralized overview of system operations and administrative actions. It aggregates key management functions and serves as the entry point for privileged users. Technically, this page consumes secured backend endpoints and acts as the control layer for administrative workflows.
+  This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
 </div>
 
 <hr/>
 
-<h3 align="center">Location Management Page</h3>
+<h3 align="center">Administrative Home Page</h3>
 <p align="center">
-  <img width="203" height="434" alt="Location Management"
+  <img width="203" height="434" alt="Administrative Home Page"
        src="https://github.com/user-attachments/assets/eb4b0069-651e-4012-be29-c11342300f0b" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This interface allows administrators to create, update, and delete location entities. It supports full CRUD operations and communicates with backend services responsible for location persistence. The page represents the data administration layer of the system.
+  This screen serves as the main landing page for administrative users. It provides high-level navigation to management and monitoring features such as scheduling, calendar views, and operational tools. From a technical perspective, this page initializes the administrative UI context and routes users to protected frontend views backed by secured backend services.
 </div>
 
 <hr/>
 
-<h3 align="center">User Management Page</h3>
+<h3 align="center">Schedule Management Page</h3>
 <p align="center">
-  <img width="204" height="433" alt="User Management"
+  <img width="204" height="433" alt="Schedule Management Page"
        src="https://github.com/user-attachments/assets/c8da295c-d902-40db-9099-c676cf4b7e5b" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The User Management Page enables administrators to view and manage user accounts, roles, and permissions. It interacts with authentication and authorization services and enforces role-based access control at the UI level.
+  This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows privileged users to navigate time ranges and manage availability or events. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
 </div>
 
 <hr/>
 
-<h3 align="center">Analytics / Statistics Page</h3>
+<h3 align="center">Calendar Overview Page</h3>
 <p align="center">
-  <img width="201" height="432" alt="Analytics"
+  <img width="201" height="432" alt="Calendar Overview Page"
        src="https://github.com/user-attachments/assets/5499449e-b216-4de5-ad38-8375068220af" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This page presents aggregated system metrics and usage statistics through visual components. Data is retrieved from backend analytics endpoints and transformed for presentation, supporting monitoring and data-driven decision making.
+  This page presents a high-level calendar overview of scheduled items across a selected date range. Users can visually inspect time slots and navigate between dates. From a technical standpoint, the interface manages calendar state and synchronizes date navigation with backend scheduling endpoints.
 </div>
 
 <hr/>
 
-<h3 align="center">Reports Page</h3>
+<h3 align="center">Scheduled Event Details View</h3>
 <p align="center">
-  <img width="203" height="433" alt="Reports"
+  <img width="203" height="433" alt="Scheduled Event Details View"
        src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The Reports Page allows administrators to generate and review structured system reports. It integrates with backend reporting services and supports exporting or viewing summarized operational data.
+  This view displays detailed information for a selected scheduled entry within the calendar interface. It presents contextual metadata such as title, time range, and location in a detail overlay. The component binds UI state to the selected calendar entity and retrieves event-specific data from backend scheduling services.
 </div>
 
 <hr/>
 
-<h3 align="center">System Settings Page</h3>
+<h3 align="center">Monthly Calendar View</h3>
 <p align="center">
-  <img width="200" height="433" alt="System Settings"
+  <img width="200" height="433" alt="Monthly Calendar View"
        src="https://github.com/user-attachments/assets/dad6c8ed-8c93-44f0-8d2d-a477848f98af" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This page provides configuration options for application-level and system-level parameters. It communicates with configuration endpoints and manages both persisted settings and client-side preferences.
+  This interface provides a month-based calendar view that allows navigation across dates and selection of specific days. It manages calendar state and handles date navigation events, synchronizing selected dates with backend scheduling or query endpoints to support time-scoped operations.
 </div>
 
 <hr/>
 
-<h3 align="center">Moderation Page</h3>
+<h3 align="center">Schedule with Event Details View</h3>
 <p align="center">
-  <img width="203" height="433" alt="Moderation"
+  <img width="203" height="433" alt="Schedule with Event Details View"
        src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The Moderation Page supports reviewing and managing user-generated content such as reviews or reports. It interacts with backend moderation services and enforces content governance and quality control policies.
+  This interface combines a calendar-based schedule with an embedded detail panel for the currently selected event. It enables browsing of time slots while presenting contextual information for the active selection. The page manages synchronized UI state between the calendar component and the detail panel, and retrieves event data from backend scheduling services.
 </div>
 
 <hr/>
 
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
-  The Sprint 3 mockups focus on administrative, monitoring, and system management functionality. These interfaces introduce advanced control features such as user management, content moderation, analytics, and configuration management. From an architectural perspective, this sprint completes the UI scope by covering operational oversight and governance concerns, building on the user-facing features implemented in the previous sprints.
+  The Sprint 3 mockups focus on operational and administrative workflows centered around scheduling, calendar navigation, and spatial oversight. These interfaces introduce advanced time-based coordination features and privileged views that extend the core user-facing functionality. From an architectural perspective, Sprint 3 completes the UI scope by addressing administrative navigation, temporal state management, and operational monitoring on top of secured backend services.
 </div>
-
