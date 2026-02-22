@@ -22,7 +22,11 @@ https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_l
 
 
 ## Testing Procedure
-in construction
+The way we are going to conduct our usability testing is first we are gonna ask the users to perform tasks in our app while recording their screen. The question asked will be question such as "Please switch campus", "Please point me a university building on the map", "Please, Create a route between your location and this campus building." 
+
+While they perform their tasks, XXXXX application will collect analytic to add more data about their performance.
+
+After finishing completing all the tasks, we'll ask them to complete a Usability Testing Survey that will give us insight on their user experience.
 
 ## Observations
 In construction, still need to do the test
