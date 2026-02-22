@@ -398,17 +398,6 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <hr/>
 
-<h3 align="center">Settings Page</h3>
-<p align="center">
-  <img width="250" height="465" alt="Settings"
-       src="https://github.com/user-attachments/assets/a4d11d29-cd52-4a0c-94cf-f7e139633ff8" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  The Settings Page provides controls for configuring application preferences and user-specific options. It interacts with configuration endpoints and local client state, enabling persistence of preferences across sessions.
-</div>
-
-<hr/>
 ---
 <h3 align="center">Sprint 2 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
