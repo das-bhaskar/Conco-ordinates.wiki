@@ -25,8 +25,7 @@ During this sprint, we performed structural refactoring to improve architecture,
 **Catalog Reference:** https://refactoring.guru/extract-class  
 
 **Commit:**  
-`[Refactoring] Extract MapViewModel from MapsActivity`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
