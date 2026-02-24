@@ -63,8 +63,7 @@ By extracting a ViewModel:
 **Catalog Reference:** https://refactoring.guru/move-method  
 
 **Commit:**  
-`[Refactoring] Move campus detection logic to CampusRepo`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
@@ -95,8 +94,7 @@ Benefits:
 **Catalog Reference:** https://refactoring.guru/smells/large-class  
 
 **Commit:**  
-`[Refactoring] Introduce MVVM architecture`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
@@ -129,8 +127,7 @@ The MVVM structure:
 **Refactoring Type:** Replace Implementation  
 
 **Commit:**  
-`[Refactoring] Migrate XML UI to Jetpack Compose`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
@@ -160,8 +157,7 @@ Jetpack Compose provides:
 **Refactoring Type:** Introduce Repository  
 
 **Commit:**  
-`[Refactoring] Introduce CampusRepo`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
@@ -193,8 +189,7 @@ Now:
 **Catalog Reference:** https://refactoring.guru/encapsulate-field  
 
 **Commit:**  
-`[Refactoring] Encapsulate ViewModel state`  
-https://github.com/das-bhaskar/Conco-ordinates/commit/<commit-hash>
+
 
 ### Description
 
