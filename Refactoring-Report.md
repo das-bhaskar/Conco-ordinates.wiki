@@ -1,6 +1,6 @@
 # Sprint 3 Refactoring Report
 
-[cite_start]As part of our architectural evolution, we moved from a "God Activity" model to a reactive MVVM (Model-View-ViewModel) architecture[cite: 5, 6]. [cite_start]This refactor focused on decoupling geography from the UI and ensuring the project remains testable and scalable[cite: 27, 28].
+As part of our architectural evolution, we moved from a "God Activity" model to a reactive MVVM (Model-View-ViewModel) architecture[cite: 5, 6]. [cite_start]This refactor focused on decoupling geography from the UI and ensuring the project remains testable and scalable[cite: 27, 28].
 
 ## Refactoring Activity Table
 
