@@ -49,7 +49,7 @@ The following tools are selected for usability testing:
 
 ---
 
- User Group Characteristics / Load Characteristics
+### User Group Characteristics / Load Characteristics
 
 The usability testing will be conducted with users who have characteristics similar to the intended end-users of the application.
 
@@ -62,7 +62,7 @@ Although test users may not exactly represent all end-users, their characteristi
 
 ---
 
- Test Results
+### Test Results
 
 At the current stage, usability testing has not yet been conducted.
 
@@ -76,7 +76,7 @@ In **Release #3**, these results will be documented and compared against updated
 
 ---
 
- Analysis and Actions
+### Analysis and Actions
 
 Usability testing is currently under construction and will be performed in a later phase of the project.
 
