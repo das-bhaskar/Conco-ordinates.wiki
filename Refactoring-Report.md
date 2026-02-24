@@ -6,7 +6,7 @@ As part of our architectural evolution, we moved from a "God Activity" model to 
 
 | Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
 | :--- | :--- | :--- |
-| **Move Method** | [Link to MapsActivity] | Transferred coordinate math and building detection logic from the Activity to `MapViewModel` and `CampusRepo` to resolve the "bloated" Activity issue. |
+| **Move Method** | [a5274808bfdc950b2ffa0a26da530df0d2704a81] | Transferred coordinate math and building detection logic from the Activity to `MapViewModel` and `CampusRepo` to resolve the "bloated" Activity issue. |
 | **Extract Class** | [Link to MapViewModel] | Created the ViewModel to act as a lifecycle-aware "command center," protecting calculations from resets during screen rotations. |
 | **Replace Data Value with Object** | [Link to campuses.json] | Swapped hard-coded points for a centralized Polygon-based JSON system, allowing building shapes to be managed without touching Kotlin code. |
 | **Separate Domain from Presentation** | [Link to CampusMap.kt] |Replaced imperative XML layouts with Declarative Jetpack Compose, ensuring the UI has zero logic and only reflects the ViewModel state. |
