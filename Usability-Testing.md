@@ -1,46 +1,89 @@
-### Usability testing
+## Usability Testing
 
-For the usability testing, we are going to use tools such as google form, Task scenarios (“find a building”, “switch campus”) and 
+Usability testing is conducted to evaluate how effectively users can interact with the application and complete core navigation and map-related tasks. The objective is to identify usability issues, assess user satisfaction, and gather feedback to guide future UI improvements.
 
-Observation / screen recording to conduct the usability testing. 
+---
 
-Surveys (
+### Metrics
 
+The following metrics will be used to evaluate usability:
 
-### Usability Testing Survey
+- **Task completion rate**  
+  Measures whether users are able to successfully complete assigned tasks such as switching campuses or finding a building.
 
-The usability testing survey is going to be conducted using Google Forms.
+- **Time to complete a task**  
+  Measures how long it takes users to complete each task, indicating efficiency and ease of use.
 
-A preview of the google form is show below for documentation purpose:
+- **User errors and mis-clicks**  
+  Identifies incorrect actions, navigation mistakes, or failed attempts during task execution.
 
+- **User satisfaction score**  
+  Collected through post-test survey questions to evaluate perceived ease of use and overall experience.
 
+- **Qualitative feedback**  
+  Open-ended survey responses and observations used to identify usability pain points and improvement opportunities.
 
-<img width="283" height="221" alt="Screenshot 2026-02-22 121732" align="left"  src="https://github.com/user-attachments/assets/2757e854-811e-4d4b-95f3-4ce97beec1ee" />
+---
 
+### Tools
 
-<img width="277" height="238" alt="Screenshot 2026-02-22 121926" align="left" src="https://github.com/user-attachments/assets/8c581536-e264-468a-903f-7590f344e018" />
+The following tools are selected for usability testing:
 
+- **Google Forms**  
+  Used to design and distribute the usability testing survey. Google Forms was chosen due to its ease of use, accessibility, and ability to collect both quantitative and qualitative feedback efficiently. Here is the link to the Google Forms: https://forms.gle/JM3BnzzqG3S4jyym6
 
-<img width="272" height="279" alt="Screenshot 2026-02-22 122022" src="https://github.com/user-attachments/assets/88f66cc1-1018-4e84-8ac9-d63447978781" />
+- **Task scenarios**  
+  Predefined tasks such as *“switch campus”*, *“find a university building”*, and *“create a route between two locations”* are used to evaluate real user interaction with the app.
 
-<img width="272" height="287" alt="Screenshot 2026-02-22 122109" src="https://github.com/user-attachments/assets/c1b6aee0-da3b-462d-8612-51973fbfdc07" />
+- **Screen recording and observation**  
+  Screen recording allows direct observation of user behavior during task execution, helping identify navigation issues, confusion points, and interaction errors.
 
-Click the link if you want to see all the survey's question: 
-https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=dialog
+- **Firebase Analytics**  
+  Firebase Analytics will be used as the primary in-app analytics tool to track user interactions and navigation behavior. It allows the collection of event-based data such as screen views, button clicks, feature usage, and task progression (e.g., campus switching, building selection, route creation). Firebase Analytics was selected due to its seamless integration with native Android applications, real-time event tracking, and free-tier availability, making it suitable for an academic project.
 
+- **Firebase Crashlytics**  
+  Firebase Crashlytics will be used to monitor application stability by detecting crashes and runtime errors that may occur during usability testing. Identifying crashes and performance issues helps distinguish usability problems from technical failures that could negatively impact user experience.
 
-## Testing Procedure
-The way we are going to conduct our usability testing is first we are gonna ask the users to perform tasks in our app while recording their screen. The question asked will be question such as "Please switch campus", "Please point me a university building on the map", "Please, Create a route between your location and this campus building." 
+- **Potential additional analytics tools (optional)**  
+  Depending on project scope and feasibility, additional analytics tools such as heatmap or user behavior tracking solutions may be considered to further analyze interaction patterns. These tools would be used only if they are compatible with native Android applications and align with project constraints.
 
-While they perform their tasks, XXXXX analytics tools integrated into the application will be used to collect additional data related to user interaction and task performance.
+---
 
-After completing all the tasks, we'll ask them to complete a Usability Testing Survey that will give us insight on their user experience and give us feedback on how we can improve the application.
+ User Group Characteristics / Load Characteristics
 
-## Observations
-In construction, still need to do the test
+The usability testing will be conducted with users who have characteristics similar to the intended end-users of the application.
 
-## Improvements Identified
+- **Age range:** 18–30  
+- **Gender:** Mixed  
+- **Technical expertise:** Basic to intermediate smartphone usage  
+- **Profile:** University students familiar with campus navigation and mobile applications  
 
-In construction, still need to do the test
+Although test users may not exactly represent all end-users, their characteristics closely match the target audience, making the results representative and relevant.
 
+---
 
+ Test Results
+
+At the current stage, usability testing has not yet been conducted.
+
+In a future release, the selected tools will generate results such as:
+- Task completion times
+- Error rates and mis-clicks
+- Engagement metrics
+- User satisfaction survey results
+
+In **Release #3**, these results will be documented and compared against updated UI versions after improvements have been implemented.
+
+---
+
+ Analysis and Actions
+
+Usability testing is currently under construction and will be performed in a later phase of the project.
+
+Once the test results are available, the data will be analyzed to:
+- Identify recurring usability issues
+- Detect navigation and interaction bottlenecks
+- Evaluate user satisfaction and perceived ease of use
+
+Based on the analysis, specific UI improvements will be proposed and implemented.  
+In **Release #3**, pull requests corresponding to these UI improvements will be included, along with a comparison between pre- and post-improvement usability results.
