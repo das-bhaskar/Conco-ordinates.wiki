@@ -350,4 +350,29 @@ The team demonstrated growth compared to Sprint 1, especially in implementation 
   **Mitigation:** Enforce PR reviews and CI testing before merging.
 
 ## Sprint 3 Retrospective
+
+## Sprint Retrospective Summary
+
+### ✅ What Went Well
+- Improved team communication through more frequent meetings.
+- Refactoring improved code readability and maintainability.
+- Previously blocked tasks were successfully resolved.
+- Better coordination between frontend and backend development.
+- Code reviews helped improve overall code quality.
+
+### 🔧 What We Will Improve
+- Start tasks earlier in the sprint to avoid last-minute pressure.
+- Improve communication of progress and blockers.
+- Make meetings more concise and focused.
+- Break down tasks more clearly at the start of the sprint.
+- Avoid large pull requests to simplify reviews.
+
+### 📌 Action Items for Next Sprint
+- Post daily progress updates in the team channel (done, next, blockers).
+- Break large tasks into smaller, clearly defined tickets.
+- Split large pull requests into smaller, focused PRs.
+- Define clear deadlines and task owners during sprint planning.
+- Keep stand-up meetings short and focused (10–15 minutes).
+- Begin implementation earlier in the sprint timeline.
+
 https://easyretro.io/publicboard/FWfuNkWtbwh6m2bNOal8PdgPmJG3/ba911561-fbc3-4793-82aa-9e18975139b2
