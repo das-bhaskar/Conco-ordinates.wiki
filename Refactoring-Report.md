@@ -202,3 +202,8 @@ Changed mutable state from:
 
 ```kotlin
 var currentCampus = ...
+
+to
+
+private var _currentCampus = mutableStateOf(...)
+val currentCampus: State<Campus> get() = _currentCampus
