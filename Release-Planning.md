@@ -349,5 +349,5 @@ The team demonstrated growth compared to Sprint 1, especially in implementation 
 - **Risk:** Integration issues between new and existing components  
   **Mitigation:** Enforce PR reviews and CI testing before merging.
 
-### Sprint 3 Retrospective
+## Sprint 3 Retrospective
 https://easyretro.io/publicboard/FWfuNkWtbwh6m2bNOal8PdgPmJG3/ba911561-fbc3-4793-82aa-9e18975139b2
