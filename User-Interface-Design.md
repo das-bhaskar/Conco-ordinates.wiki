@@ -264,25 +264,18 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 ## Screen 1 – Default Map Page
 
-**Default Map Page** – This is the landing screen of the application. It provides the user with an initial campus map view and the primary entry points to search, location selection, and navigation to details.
+**Default Map Page** – This view serves as the landing screen of the application. It allows users to explore the campus map, search for locations, and begin navigation workflows.
 
 **Personas:**  
-Alexis Leblanc (Frequent campus mover), Jordan Moreau (Metro commuter), Sara Washington (Driver looking for parking), Mohamed El-Hassan (Low technical proficiency), Yuki Tanaka (Language barrier), Dr. Alex Thompson (Screen reader user), Maria Gonzalez (Color-blind user) can all access this screen immediately upon launching the application.
+Alexis Leblanc (Frequent campus mover), Jordan Moreau (Metro commuter), Sara Washington (Driver looking for parking), Mohamed El-Hassan (Low technical proficiency), Yuki Tanaka (Language barrier), Dr. Alex Thompson (Screen reader user), Maria Gonzalez (Color-blind user) all access this screen immediately upon launching the application.
 
 <p align="center">
-  <img width="247" height="491" alt="Default Map Page"
-       src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
+  <img width="300" alt="Default Map Page (Annotated)"
+       src="PASTE-YOUR-ANNOTATED-IMAGE-URL-HERE" />
 </p>
 
-### Key UI Elements (Callouts)
-- **Map canvas:** Displays the campus map and supports pan/zoom for exploration.
-- **Search entry:** Allows users to search for buildings, services, and points of interest.
-- **Location markers (POIs):** Points of interest are shown using markers that can be selected to view details.
-- **User location indicator (if enabled):** Shows the user’s current position to support wayfinding.
-- **Navigation/menu access:** Provides access to global pages (e.g., favorites/profile/settings) and app-level actions.
-
 **Update:**  
-N/A (initial Sprint 1 screen).
+N/A (Initial Sprint 1 screen).
 
 <hr/>
 
