@@ -262,15 +262,27 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <hr/>
 
-<h3 align="center">Default Map Page</h3>
+## Screen 1 – Default Map Page
+
+**Default Map Page** – This is the landing screen of the application. It provides the user with an initial campus map view and the primary entry points to search, location selection, and navigation to details.
+
+**Personas:**  
+Alexis Leblanc (Frequent campus mover), Jordan Moreau (Metro commuter), Sara Washington (Driver looking for parking), Mohamed El-Hassan (Low technical proficiency), Yuki Tanaka (Language barrier), Dr. Alex Thompson (Screen reader user), Maria Gonzalez (Color-blind user) can all access this screen immediately upon launching the application.
+
 <p align="center">
-  <img width="247" height="491" alt="Home Page"
+  <img width="247" height="491" alt="Default Map Page"
        src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
 </p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  The main functions of the application are location and performing actions, and these considerations are prioritized for the main page. From a technical standpoint, this is also the initial route of the frontend, and provides the basic components and UI of the application.
-</div>
+
+### Key UI Elements (Callouts)
+- **Map canvas:** Displays the campus map and supports pan/zoom for exploration.
+- **Search entry:** Allows users to search for buildings, services, and points of interest.
+- **Location markers (POIs):** Points of interest are shown using markers that can be selected to view details.
+- **User location indicator (if enabled):** Shows the user’s current position to support wayfinding.
+- **Navigation/menu access:** Provides access to global pages (e.g., favorites/profile/settings) and app-level actions.
+
+**Update:**  
+N/A (initial Sprint 1 screen).
 
 <hr/>
 
