@@ -262,20 +262,15 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <hr/>
 
-## Screen 1 – Default Map Page
-
-**Default Map Page** – This view serves as the landing screen of the application. It allows users to explore the campus map, search for locations, and begin navigation workflows.
-
-**Personas:**  
-Alexis Leblanc (Frequent campus mover), Jordan Moreau (Metro commuter), Sara Washington (Driver looking for parking), Mohamed El-Hassan (Low technical proficiency), Yuki Tanaka (Language barrier), Dr. Alex Thompson (Screen reader user), Maria Gonzalez (Color-blind user) all access this screen immediately upon launching the application.
-
+<h3 align="center">Default Map Page</h3>
 <p align="center">
-  <img width="300" alt="Default Map Page (Annotated)"
-       src="PASTE-YOUR-ANNOTATED-IMAGE-URL-HERE" />
+  <img width="247" height="491" alt="Home Page"
+       src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
 </p>
-
-**Update:**  
-N/A (Initial Sprint 1 screen).
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+  <b>Description:</b><br/>
+  The main functions of the application are location and performing actions, and these considerations are prioritized for the main page. From a technical standpoint, this is also the initial route of the frontend, and provides the basic components and UI of the application.
+</div>
 
 <hr/>
 
