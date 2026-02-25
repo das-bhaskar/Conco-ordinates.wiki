@@ -269,7 +269,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  The main functions of the application are location and performing actions, and these considerations are prioritized for the main page. From a technical standpoint, this is also the initial route of the frontend, and provides the basic components and UI of the application.
+  This screen serves as the main entry point of the application, providing users with immediate access to the campus map and their current location. It prioritizes core navigation and discovery features, allowing users to quickly orient themselves and begin exploring nearby points of interest. From a system perspective, this page initializes the primary UI components and map services used throughout the application.
 </div>
 
 <hr/>
@@ -281,7 +281,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This screen includes a map where you can access geospatial data for the app. Points of interest and locations relevant to the application are presented using data sent from the back end. The user can click on these markers on the map, zoom in and out, and pan around to see data for the specific location they clicked on.
+  This view presents an interactive campus map that allows users to explore buildings and surrounding areas using pan and zoom gestures. Relevant points of interest are displayed based on data retrieved from backend services. Users can select markers on the map to view additional context about specific locations and transition to detailed views for further interaction.
 </div>
 
 <hr/>
@@ -293,7 +293,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-On this screen, you can see details about the selected place, including building information, services, and metadata. This information is populated depending on your selection on the map or from the search results. From the developer’s perspective, this page is where data is pulled from APIs, and the structured data is shown to allow the user to make their selection.
+  This screen displays detailed information about a selected location, including building details, available services, and relevant metadata. The content shown is dynamically populated based on the user’s selection from the map or search results. This view supports informed decision-making by providing contextual information needed to choose or navigate to a destination.
 </div>
 
 <hr/>
@@ -305,7 +305,7 @@ On this screen, you can see details about the selected place, including building
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
- This screen displays location search results according to the user query and any filters applied to the listing.  Results are retrieved from underlying search services and displayed in a structured and browseable format.  The user can select a result to display on the map or navigate to the location detail page.
+  This view displays a list of locations and services that match the user’s search query and any applied filters. Results are presented in a clear, browsable format to help users quickly identify relevant destinations. Selecting a result highlights the corresponding location on the map and allows users to navigate to the detailed location view.
 </div>
 
 <hr/>
@@ -317,14 +317,14 @@ On this screen, you can see details about the selected place, including building
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
-  This is the global nav that gives you access to app level functionality. This enables you to quickly access all the critical pages and pieces of functionality from any view within the interface, maintaining a universal and logical navigation structure within the app. This section, from an implementation standpoint, deals with client side routing and allows for maintaining a consistent information architecture throughout the front end.
+  This global navigation menu provides consistent access to the main features of the application from any screen. It allows users to quickly move between core views such as the map, search, saved locations, and settings. The menu ensures a coherent navigation structure and supports efficient movement across the application’s primary user flows.
 </div>
 
 <hr/>
 
 <h3 align="center">Sprint 1 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
-  The Sprint 1 mockups define the core user interaction flow of the system, including application entry, map-based exploration, location discovery, and basic information presentation. These interfaces validate the main frontend routes, UI component structure, and initial client-server communication patterns prior to introducing advanced features in subsequent sprints.
+  The Sprint 1 mockups define the foundational user interaction flow of the system, including application entry, map-based exploration, location discovery, and contextual information display. These interfaces validate the core frontend navigation structure and interaction patterns that will be extended with more advanced features in later sprints.
 </div>
 ---
 
