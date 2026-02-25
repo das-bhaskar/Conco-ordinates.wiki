@@ -11,6 +11,19 @@
 <img width="360" height="137" alt="image" src="https://github.com/user-attachments/assets/76898942-a56f-41a0-8d31-7212e8582c81" />
 
 # Class Diagram
+
+To follow the object-oriented design principle of *depending on abstractions*, the class diagram is split into sub-diagrams based on packages/components.  
+Each layer depends on interfaces, enabling extension with minimal coupling.
+
+### Sub-Diagram A — Domain + Routing Model
+<img width="751" height="531" alt="Screenshot 2026-02-24 at 8 46 46 PM" src="https://github.com/user-attachments/assets/4a6e190f-b843-4d3f-aeef-3e67f9fe1aa9" />
+
+### Sub-Diagram B — Application Services (Abstraction-driven)
+
+<img width="1321" height="220" alt="Screenshot 2026-02-24 at 8 59 10 PM" src="https://github.com/user-attachments/assets/4e7bd53b-e00d-44bd-898e-f3b1e2099585" />
+
+### Sub-Diagram C — Repositories + Integrations (Infrastructure)
+(PlantUML attached / image embedded here)
 <img width="1532" height="1172" alt="image" src="https://github.com/user-attachments/assets/002b49c2-7a6e-4dfb-80ea-60421ad71dfe" />
 
 # Design Patterns
