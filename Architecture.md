@@ -22,9 +22,17 @@ Each layer depends on interfaces, enabling extension with minimal coupling.
 
 <img width="1321" height="220" alt="Screenshot 2026-02-24 at 8 59 10 PM" src="https://github.com/user-attachments/assets/4e7bd53b-e00d-44bd-898e-f3b1e2099585" />
 
-### Sub-Diagram C — Repositories + Integrations (Infrastructure)
-(PlantUML attached / image embedded here)
-<img width="1532" height="1172" alt="image" src="https://github.com/user-attachments/assets/002b49c2-7a6e-4dfb-80ea-60421ad71dfe" />
+### Sub-Diagram C — Infrastructure (Repositories + Providers) Implements Abstractions
+
+Because the infrastructure layer contains many elements, we present it as two focused sub-diagrams:
+<img width="1324" height="131" alt="Screenshot 2026-02-24 at 9 15 39 PM" src="https://github.com/user-attachments/assets/e8eb5bc1-1c21-4ab4-9a13-29deac8921c7" />
+
+<img width="1323" height="209" alt="Screenshot 2026-02-24 at 9 20 54 PM" src="https://github.com/user-attachments/assets/aeb4a052-9107-4567-b6f8-814c27cac0e5" />
+
+
+- **C1:** Repository implementations and how they implement service abstractions.
+- **C2:** External integrations/providers hidden behind interfaces to reduce coupling and support extension.
+
 
 # Design Patterns
 ## Strategy Design Pattern
