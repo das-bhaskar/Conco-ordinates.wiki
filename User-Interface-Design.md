@@ -339,6 +339,8 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Search Results Page</h3>
 <p align="center">
+
+
   <img width="251" height="479" alt="Search Results"
        src="https://github.com/user-attachments/assets/a05b67e2-ea24-4daf-8bcc-c3e5aac1111a" />
 </p>
@@ -363,7 +365,9 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Favorites Page</h3>
 <p align="center">
-  <img width="240" height="479" alt="Favorites"
+  <img width="24
+<img width="786" height="590" alt="Screenshot 2026-02-26 at 12 44 37 AM" src="https://github.com/user-attachments/assets/e32f047f-ab4b-4625-a5f5-ee40b360cf06" />
+0" height="479" alt="Favorites"
        src="https://github.com/user-attachments/assets/59ab8603-56f0-4a0b-a62b-9082e4c90191" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
