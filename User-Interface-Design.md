@@ -292,7 +292,8 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 <h3 align="center">Location Details Page</h3>
 <p align="center">
   <img width="260" height="486" alt="Location Details"
-       src="https://github.com/user-attachments/assets/9dacb324-c565-4b7e-87a8-51d3fdd272d6" />
+<img width="756" height="511" 
+       src="https://github.com/user-attachments/assets/31e1e3f6-1fcd-4bfa-b6c0-0610e600191f" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -304,7 +305,8 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 <h3 align="center">Search Results Page</h3>
 <p align="center">
   <img width="260" height="486" alt="Search Results"
-       src="https://github.com/user-attachments/assets/abf0cad2-87ee-40c6-9b0c-7da1daa36fa1" />
+<img width="804" height="581"
+       src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -316,7 +318,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 <h3 align="center">Navigation Menu</h3>
 <p align="center">
   <img width="329" height="524" alt="Navigation Menu"
-       src="https://github.com/user-attachments/assets/01efa38f-202c-4f27-8aa0-d0d960c27364" />
+       src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
