@@ -265,7 +265,8 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 <h3 align="center">Default Map Page</h3>
 <p align="center">
   <img width="247" height="491" alt="Home Page"
-       src="https://github.com/user-attachments/assets/c00bd8fe-d800-4719-9e19-ad13f11038e9" />
+<img width="723" height="504" 
+       src="https://github.com/user-attachments/assets/a0338298-303b-474e-bf68-364dc61d081d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
