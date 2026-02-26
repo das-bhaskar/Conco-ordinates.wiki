@@ -264,8 +264,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Default Map Page</h3>
 <p align="center">
-  <img width="247" height="491" alt="Home Page"
-<img width="723" height="504" 
+  <img width="260" height="520" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/a0338298-303b-474e-bf68-364dc61d081d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -277,10 +276,8 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Map View Page</h3>
 <p align="center">
-  <img width="298" height="571" alt="Map View"
-<img width="744" height="618"
- src="https://github.com/user-attachments/assets/756c5368-d588-4ae1-bf1c-eec3a7c9883c" />
-
+  <img width="260" height="520" style="object-fit: contain;"
+       src="https://github.com/user-attachments/assets/756c5368-d588-4ae1-bf1c-eec3a7c9883c" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -291,8 +288,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Location Details Page</h3>
 <p align="center">
-  <img width="260" height="486" alt="Location Details"
-<img width="756" height="511" 
+  <img width="260" height="520" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/31e1e3f6-1fcd-4bfa-b6c0-0610e600191f" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -304,8 +300,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Search Results Page</h3>
 <p align="center">
-  <img width="260" height="486" alt="Search Results"
-<img width="804" height="581"
+  <img width="260" height="520" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -317,7 +312,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Navigation Menu</h3>
 <p align="center">
-  <img width="329" height="524" alt="Navigation Menu"
+  <img width="260" height="520" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
