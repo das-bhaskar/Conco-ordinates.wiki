@@ -1,0 +1,233 @@
+# Personas
+
+## Purpose
+This section describes representative users of the system. The personas were designed to reflect diverse user needs, including accessibility considerations for people with disabilities, limited literacy, and marginalized backgrounds.
+
+---
+
+## Persona 1: Alexis Leblanc 
+
+**Age:** 21
+
+**Technical proficiency:** High 
+
+**Background:** Alexis is a second-year biology student at Concordia University. She primarily attends classes at the SGW campus but also takes courses at the Loyola campus, requiring frequent movement between the two. Alexis is passionate about environmental biology and hopes to pursue research after graduation. She is an active member of the biology club and participates in various student-led environmental initiatives.  
+
+**Goals:** 
+* Navigate efficiently between SGW and Loyola campuses: Alexis needs an easy way to switch between campuses and get accurate directions to her classes and study spots.
+* Access building information: She often needs to find specific labs or offices within buildings, especially for group work or faculty meetings.
+* Stay on top of class schedule: Alexis wants an app that will alert her to class times and provide directions to her next class, reducing the stress of navigating unfamiliar buildings and locations.
+
+**Challenges:** 
+* Navigating large campuses: Since the two campuses are large, Alexis often finds it difficult to navigate, especially when she has back-to-back classes in different buildings on opposite campuses.
+* Finding specific rooms: She sometimes struggles to locate specific rooms in unfamiliar buildings and wishes for a system that could help her find rooms quickly.
+* Time management: With a busy schedule of classes, lab work, and extracurricular activities, Alexis has limited time between classes and would benefit from faster, more efficient navigation.
+
+**Needs:**
+* Campus maps: An integrated map for both SGW and Loyola campuses that is easy to use and includes clear markers for buildings and rooms.
+* Navigation between campuses: A tool that provides walking, driving, or public transportation directions between campuses, as well as estimated times to reach destinations.
+* Class directions: Real-time directions to her next class based on her calendar and current location, reducing the stress of managing multiple locations.
+
+<img
+  src="https://github.com/user-attachments/assets/6585aad4-07bf-4c3c-9279-5f4581297dfa"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 2: Jordan Moreau 
+
+**Age:** 22
+
+**Technical proficiency:** High 
+
+**Background:** Jordan is a third-year mechanical engineering student at Concordia University. He lives in downtown Montreal and relies on the metro as his primary mode of transportation to the SGW campus. Jordan is passionate about his studies and enjoys participating in student clubs, especially the robotics club. His commute via the metro is efficient but requires him to navigate both the metro station and the campus to get to his classes.  
+
+**Goals:** 
+* Accurate campus navigation: Jordan needs a precise map that shows him how to navigate from the metro station exit to his classroom within the SGW campus, using both underground tunnels and outdoor pathways when necessary.
+* Clear wayfinding from metro to campus: The map should guide Jordan through the shortest, most efficient route from the metro station to his destination, minimizing confusion and time spent finding his way.
+* No detours or unnecessary routes: He seeks a straightforward and clear path from the metro to his class, especially since he has limited time between classes and doesn't want to waste time getting lost.
+
+**Challenges:** 
+* Navigating large spaces: The SGW campus is vast, and Jordan often finds it difficult to navigate between metro exits and classrooms, especially when the campus layout is unfamiliar.
+* Confusing indoor and outdoor pathways: Jordan needs a system that ensures he understands exactly how to go from the metro to the campus, whether through underground tunnels or walking outside. Misleading or unclear directions would waste his time and add unnecessary stress.
+* Limited time: With back-to-back classes, Jordan needs to make sure that his path from the metro to class is quick and efficient, avoiding any unnecessary detours or confusion.
+
+**Needs:**
+* Accurate campus maps: Jordan needs a campus map that clearly shows the path from the metro exit to his classes, including details of underground tunnels or outdoor pathways. The map should be easy to follow and minimize confusion.
+* Efficient wayfinding: The app should help him navigate quickly, showing only the most direct routes, whether indoors or outdoors.
+* Metro stations and ticket distributors: Jordan would appreciate the ability to see metro stations and ticket distributors clearly marked on the map, so he knows where to access the metro and where he can purchase tickets when needed.
+
+<img
+  src="https://github.com/user-attachments/assets/1c05a4d7-c3d0-49f1-96b5-ed519846cf69"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 3: Sara Washington 
+
+**Age:** 23
+
+**Technical proficiency:** Medium 
+
+**Background:** Sara is a fourth-year Business Administration student at Concordia University. She lives in the suburbs of Montreal and drives to the SGW campus every day. Sara enjoys the flexibility of driving but finds the parking situation at the campus stressful and time-consuming. She’s currently working on her thesis and balancing an internship, which leaves her with limited time to spare for finding parking. 
+
+**Goals:** 
+* Find parking easily: Sara needs a way to easily identify which campus buildings have parking so she can plan her route and parking strategy ahead of time.
+* Navigate efficiently to buildings with parking: Once she knows which buildings offer parking, Sara wants clear directions to those areas to minimize time spent looking for parking.
+* Maximize time efficiency: She aims to spend less time searching for parking, which will allow her to focus on her academic responsibilities and avoid unnecessary stress.
+
+**Challenges:** 
+* Limited parking availability: The SGW campus has a limited number of parking spots, especially during peak hours, which means Sara often has to waste time looking for a spot or park far from her building.
+* Time pressure: Sara’s busy schedule leaves her with little extra time to search for parking, adding unnecessary stress to her day.
+* Confusing campus layout: Sara often struggles to determine which buildings have parking, as the campus layout is large and not always easy to understand.
+
+**Needs:**
+* Parking-aware campus map: Sara needs a map that clearly highlights which buildings on the SGW campus have parking available. This feature would help her identify the most convenient places to park before she arrives on campus.
+* Building-specific information: The app should provide clear markers or labels for each building that has parking, reducing the time Sara spends figuring out where to park.
+* Efficient campus navigation: The map should also help Sara navigate from the parking areas to her classes, ensuring that she can quickly get from the parking lot to the building with minimal walking time.
+
+<img
+  src="https://github.com/user-attachments/assets/7eedb188-cfa0-4839-83b9-814424be0d9c"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 4: Mohamed El-Hassan
+
+**Age:** 18
+
+**Technical proficiency:** Low
+
+**Background:** Mohamed is an 18-year-old first-year student at Concordia University, majoring in Fine Arts. He recently moved from the suburbs to Montreal to pursue his university studies. Mohamed is still adjusting to campus life and feels a bit overwhelmed by the size of the campus and all the new information. He is passionate about painting and sculpture, but being new to the campus, he is still trying to get familiar with the layout. Mohamed is not very tech-savvy and often struggles with navigating apps and online platforms. He prefers simple, easy-to-use tools and values personal interactions. 
+
+**Goals:** 
+* Understand campus layout: Mohamed needs a straightforward way to navigate the campus, especially since he is unfamiliar with the layout and is still adjusting to the new environment.
+* Clear, simple navigation: He would benefit from a simple tool that clearly shows him where to go, especially for his art studios, classrooms, and exhibition spaces.
+* Reduce stress during the first few weeks: Mohamed aims to reduce the anxiety of getting lost, especially during the first few weeks, as he adjusts to university life.
+
+**Challenges:** 
+* Unfamiliar with technology: Mohamed is not very tech-savvy and often finds complex apps and interfaces confusing. He prefers solutions that are simple and don’t require much learning.
+* Unfamiliar campus: The large campus feels overwhelming, and Mohamed often finds it hard to figure out where art studios, classrooms, and exhibition spaces are located.
+* Time management: Mohamed’s busy schedule means he often has limited time between classes, and he needs to move efficiently across campus.
+
+**Needs:**
+* Simple campus map: Mohamed needs an easy-to-read, simple campus map that highlights the major buildings and provides clear directions to the most common destinations (e.g., art studios, exhibition halls, classrooms).
+* Step-by-step directions: The app should offer basic, easy-to-follow directions for getting from one building to another, with clear indicators of which way to go next.
+* Building identification: Mohamed would benefit from an app that clearly labels buildings and areas of interest, such as the Fine Arts department and exhibition spaces, so he doesn't feel lost trying to figure out the campus layout.
+
+<img
+  src="https://github.com/user-attachments/assets/9c661319-9976-4f30-9467-c0764ec825c0"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 5: Yuki Tanaka 
+
+**Age:** 20
+
+**Technical proficiency:** Medium
+
+**Background:** Yuki is a 20-year-old exchange student from Japan studying Business Administration at Concordia University. She is spending one year in Montreal as part of her exchange program and is still adjusting to both the campus and the city. Yuki is excited about experiencing life in Canada but finds it overwhelming at times, especially due to the language barrier and unfamiliarity with the campus. English is not her first language, so she often struggles with understanding complex directions or instructions. She prefers straightforward, easy-to-use tools and values clear guidance to help her navigate the city and campus.  
+
+**Goals:** 
+* Navigate essential locations easily: Yuki needs an app that helps her find key places like restaurants, grocery stores, pharmacies, and other student resources nearby, without overwhelming her with unnecessary recommendations.
+* Clear campus-to-accommodation directions: Yuki wants an easy way to get from campus to her accommodation, with clear step-by-step guidance on walking, metro routes, and any other relevant transportation options.
+* Access important campus resources: She needs to easily locate student services, libraries, study areas, and other important facilities around campus.
+
+**Challenges:** 
+* Language barrier: English is not Yuki’s first language, which can sometimes make it difficult for her to understand directions or campus-related information, especially if there are technical terms involved.
+* Navigating a large city: Montreal is a big city, and Yuki is unfamiliar with where important places like grocery stores, restaurants, and pharmacies are located. She needs an app that helps her easily find what she’s looking for.
+* Campus and transportation navigation: As a first-time visitor to the city, Yuki is still adjusting to the campus layout and public transportation system. She finds it hard to figure out which metro station or bus to take to reach campus or her accommodation.
+
+**Needs:**
+* Highlighted essential locations: Yuki needs an app that highlights key places on the map, such as nearby grocery stores, pharmacies, and restaurants. The app should clearly mark these locations on the map, making it easy for her to identify what’s close by.
+* Clear metro and walking directions: The app should provide step-by-step guidance from her campus to her accommodation, including directions for both walking and metro routes. Clear instructions with visual aids like arrows or icons will help her navigate efficiently.
+* Campus resource visibility: Important student resources such as libraries, study spaces, student services, and dining options should be clearly marked on the campus map. Yuki needs easy access to these locations for her day-to-day needs.
+* Simple interface with basic features: Yuki needs a simple, user-friendly app that doesn’t overwhelm her with too many features. The app should focus on providing essential information without extra complexity.
+
+<img
+  src="https://github.com/user-attachments/assets/3214063c-e1ba-4195-b1c6-f737cc223435"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 6: Dr. Alex Thompson
+
+**Age:** 46
+
+**Technical proficiency:** Medium
+
+**Background:** Dr. Alex Thompson is a mid-career professor at Concordia University. He has partial vision loss and relies on assistive technology, including the NVDA screen reader, keyboard-only navigation, and accessibility features built into his computer and browser. Alex regularly uses academic platforms such as learning management systems, grading portals, email, shared documents, and video-conferencing tools. Because his schedule is demanding and task-switching is constant, he expects digital systems to be fully accessible so he can teach, evaluate, and communicate efficiently without relying on visual cues.
+
+**Goals:** 
+* Efficient navigation: Alex needs to be able to navigate all system features using keyboard shortcuts and assistive tools, without relying on visual cues or mouse-based interaction.
+* Accessible content review: Alex wants to read and interact with text-based content easily, receiving the same level of information as sighted users.
+* Clear and accurate system feedback: He requires clear, audible feedback from the system, especially when it comes to errors or notifications, to ensure he can proceed with tasks without confusion.
+
+**Challenges:** 
+* Navigating without visual cues: As a visually impaired user, Alex often encounters systems that rely heavily on visual elements, which are not accessible to him.
+* Reading and interacting with notifications: Many systems present notifications or alerts in a way that is not screen-reader-friendly, causing Alex to miss important information.
+* Complex navigation systems: Systems that don’t follow a logical tab order or lack proper keyboard support make it difficult for Alex to navigate and complete tasks efficiently.
+
+**Needs:**
+* Keyboard accessibility: Alex needs systems that are fully accessible via keyboard navigation. The app or website must allow him to navigate through all features using keyboard shortcuts without relying on a mouse or visual aids.
+* Screen-reader-friendly interface: All elements of the app should be properly labeled using ARIA labels, ensuring that the screen reader can interpret and announce them correctly.
+* Logical tab order: The system should have a logical tab order for navigating through interactive elements (buttons, links, form fields) to ensure smooth, intuitive navigation.
+* Error and system feedback: The app should provide clear and concise error messages that are screen-reader-friendly, ensuring Alex understands when something goes wrong and what actions he needs to take to correct it.
+* No reliance on color: The system should avoid relying solely on color to convey information (e.g., red for errors), as Alex may not always be able to perceive color cues.
+* Content in text format: Alex prefers content that is in text format, avoiding images or graphics that cannot be interpreted by a screen reader.
+
+<img
+  src="https://github.com/user-attachments/assets/94a619f9-cff1-4a2d-b71f-7756b99c552c"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
+
+---
+
+## Persona 7: Maria Gonzalez
+
+**Age:** 31
+
+**Technical proficiency:** High
+
+**Background:** Maria is a 31-year-old office worker who manages multiple tasks across different projects, often juggling deadlines and team responsibilities. Her work requires her to frequently use digital systems for task tracking, managing emails, and reviewing reports. Maria has red-green color blindness, which makes it difficult for her to distinguish between certain colors, particularly red and green. While she is highly proficient with technology and uses digital tools to streamline her work, she often faces challenges when dealing with color-dependent interfaces that rely on color to convey important information (such as alerts, progress indicators, or status updates).
+
+**Goals:** 
+* Quickly understand system feedback: Maria needs to quickly interpret system statuses (e.g., success, warning, error messages) without relying on colors that may be difficult for her to distinguish.
+* Avoid confusion from color-dependent systems: She wants to avoid confusion or missed information caused by systems that rely on red or green indicators, making sure feedback is clear in ways that are not color-dependent.
+
+**Challenges:** 
+* Color-dependent feedback: Many systems use red/green indicators for errors and success statuses, which can cause confusion for Maria. She often struggles to interpret these messages, leading to mistakes or inefficiencies.
+* Lack of clear non-color cues: Maria sometimes finds herself confused by interfaces that use only colors to communicate vital information (e.g., red for errors, green for success), leaving her unsure of the system’s status.
+* Task tracking: Managing tasks efficiently is important for Maria, but if the system’s status indicators rely too heavily on color distinctions, it disrupts her workflow and slows her down.
+
+**Needs:**
+* Non-color-dependent feedback: Maria requires systems that provide icons and text labels in addition to colors for status indicators, such as success, error, and warning messages. This will help her interpret the feedback without confusion.
+* High-contrast UI design: Maria benefits from high-contrast design elements that make the interface easier to read and navigate, such as dark text on light backgrounds or bold icons that stand out.
+* Alternative indicators: Systems should avoid relying on color alone to convey critical information. For example, instead of just using red to indicate an error, the system should also display an error message with an icon, such as a warning symbol, and the option to view further details in text form.
+* Text-based notifications: All critical system feedback should be text-based, ensuring that Maria receives the full context of the message, whether it’s an error, a successful task update, or a progress status.
+* Customizable color options: If color must be used, Maria would appreciate customizable color settings, allowing her to adjust color schemes to suit her specific visual preferences and needs.
+
+<img
+  src="https://github.com/user-attachments/assets/71060dac-5d8d-44b4-a6b9-8e51-08782be803b8"
+  alt="Persona template"
+  width="900"
+  style="max-width: 100%; height: auto; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);"
+/>
