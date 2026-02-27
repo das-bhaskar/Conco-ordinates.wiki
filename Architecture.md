@@ -233,3 +233,16 @@ Used for sketching initial mockups and interaction workflows for usability testi
 The tools fit into the multi-tiered architecture of the implementation of this system, layered application-client architecture. Android Jetpack offers an excellent mobile application base that assures accessibility and maintainability, while Retrofit provides maintainable REST API access code. Figma and Draw.io encourage disciplined use of a design/architecture documentation process, making sure artifacts are iterated on correctly.
 
 The assessment processes ensured proper architectural fit, development speed considerations, accessibility-supportive features, and manageable maintenance needs, all ensuring that this technology would fit the current needs of the project while being extendable and scalable.
+
+
+> ⚠️ This page has been reorganized.
+>
+> Please start here: [[Architecture Overview]]
+>
+> Related pages:
+> - [[Domain Model]]
+> - [[Component Diagram]]
+> - [[ER Diagram]]
+> - [[Class Diagram]]
+> - [[Design Patterns]]
+> - [[External Libraries & Frameworks]]
