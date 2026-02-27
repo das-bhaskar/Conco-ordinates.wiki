@@ -1,3 +1,6 @@
+printf "> ⚠️ This page has been reorganized.\n>\n> Please start here: [[UI Design Overview]]\n>\n> Related pages:\n> - [[Personas]]\n> - [[Equity & Accessibility]]\n> - [[Sprint 1 – Mockups & UI Annotations]]\n\n---\n\n" | cat - User-Interface-Design.md > temp && mv temp User-Interface-Design.md
+
+
 # Personas
 
 This section describes representative users of the system. The personas were designed to reflect diverse user needs, including accessibility considerations for people with disabilities, limited literacy, and marginalized backgrounds.

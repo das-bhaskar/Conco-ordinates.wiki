@@ -1,3 +1,5 @@
+printf "> ⚠️ This page has been reorganized.\n>\n> Please start here: [[Sprint 3–4 – Testing Report]]\n>\n> Related pages:\n> - [[Sprint 5–6 – E2E Tests]]\n> - [[Usability Testing Report]]\n\n---\n\n" | cat - Testing-Plan-and-Report.md > temp && mv temp Testing-Plan-and-Report.md
+
 # 6. Testing Plan and Report
 
 ---

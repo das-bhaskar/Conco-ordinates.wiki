@@ -1,3 +1,5 @@
+printf "> ⚠️ This page has been reorganized.\n>\n> Please start here: [[Requirements (Backlog & User Stories)]]\n\n---\n\n" | cat - Requirements.md > temp && mv temp Requirements.md
+
 # Product Backlog
 
 ## Overview

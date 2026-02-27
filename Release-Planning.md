@@ -1,3 +1,5 @@
+printf "> ⚠️ This page has been reorganized.\n>\n> Please start here: [[Release 1 Overview]]\n>\n> Related pages:\n> - [[Release 2 Overview]]\n> - [[Release 3 Overview]]\n\n---\n\n" | cat - Release-Planning.md > temp && mv temp Release-Planning.md
+
 # Sprint 1 Summary (Jan 12 – Jan 25)
 
 ## Overview
