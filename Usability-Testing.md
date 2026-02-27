@@ -48,6 +48,19 @@ The following tools are selected for usability testing:
   Depending on project scope and feasibility, additional analytics tools such as heatmap or user behavior tracking solutions may be considered to further analyze interaction patterns. These tools would be used only if they are compatible with native Android applications and align with project constraints.
 
 ---
+### Alternative tools
+
+Before selecting our usability testing tools, we conducted research on several professional usability testing platforms, including Lookback, Maze,  and other remote testing solutions commonly used in industry.
+
+Lookback offers moderated remote testing and session recording; however, its free tier provides a very limited number of sessions, and its paid plans (starting at approximately $299 USD per month) exceed the budget constraints of this academic project.
+
+Maze is primarily designed for prototype-based testing (e.g., Figma) and structured user flows. Since our project involves a native Android application developed in Android Studio rather than a static prototype, Maze does not fully support testing real in-app interactions and runtime behavior.
+
+
+Based on these limitations, we selected a combination of moderated screen recording sessions, structured task scenarios, Google Forms surveys, and Firebase Analytics. This approach provides sufficient quantitative and qualitative data while remaining technically compatible and cost-effective for our project scope.
+
+
+---
 
 ### User Group Characteristics / Load Characteristics
 
