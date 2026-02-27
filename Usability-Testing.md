@@ -66,7 +66,7 @@ Based on these limitations, we selected a combination of moderated screen record
 
 The usability testing will be conducted with users who have characteristics similar to the intended end-users of the application.
 
-- **Age range:** 18–30  
+- **Age range:** 18–60 (yes old people go to university)  
 - **Gender:** Mixed  
 - **Technical expertise:** Basic to intermediate smartphone usage  
 - **Profile:** University students familiar with campus navigation and mobile applications  
