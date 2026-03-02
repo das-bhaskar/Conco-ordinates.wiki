@@ -38,7 +38,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <h3 align="center">Calendar Overview Page</h3>
 <p align="center">
   <img width="201" height="432" alt="Calendar Overview Page"
-       src="https://github.com/user-attachments/assets/5499449e-b216-4de5-ad38-8375068220af" />
+       src="https://github.com/user-attachments/assets/d32e6306-c60d-4cae-9e04-5f8126c4629f" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -53,14 +53,12 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
   <tr>
     <td align="center">
       <img width="203" height="433" alt="Scheduled Event Details View"
-           src="https://github.com/user-attachments/assets/94f78436-9d25-498b-a6a3-d4f9dc97b045" />
-    </td>
-    <td align="center" style="padding-left: 24px;">
-      <img width="203" height="433" alt="Schedule with Event Details View"
-           src="https://github.com/user-attachments/assets/c78112e9-e99a-4558-9a8e-6783cfc860a0" />
+           src="https://github.com/user-attachments/assets/1270948c-48db-42e7-965f-56413d507c35" />
+
+
     </td>
   </tr>
-</table>
+/>table>
 
 <div align="center" style="max-width: 650px; margin: 12px auto 0;">
   <b>Description:</b><br/>
