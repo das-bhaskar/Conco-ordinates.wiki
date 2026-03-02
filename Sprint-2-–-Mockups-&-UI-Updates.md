@@ -38,14 +38,8 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Favorites Page</h3>
 
 <p align="center">
-  <img width="600" height="550" alt="Favorites"
-       src="https://github.com/user-attachments/assets/59ab8603-56f0-4a0b-a62b-9082e4c90191" />
+<img width="943" height="685" alt="Screenshot 2026-03-02 at 12 08 34 AM" src="https://github.com/user-attachments/assets/89d3db9b-7d59-4913-bf52-ac0234e08f79" />
 </p>
-<p align="center">
-  <img width="600" height="550" alt="Favorites (Alt View)"
-       src="https://github.com/user-attachments/assets/e32f047f-ab4b-4625-a5f5-ee40b360cf06" />
-</p>
-
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   The Favorites Page displays user-saved locations persisted in the backend. It introduces user-specific data handling and authenticated API interactions. This page enables quick access to frequently used entities and demonstrates personalization features within the frontend architecture.
@@ -56,9 +50,10 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">User Profile Page</h3>
 <p align="center">
   <img width="253" height="469" alt="User Profile"
-       src="https://github.com/user-attachments/assets/8a3c45dc-8313-45da-b666-b05dda35752f" />
+       src="https://github.com/user-attachments/assets/36bf33f1-4e0d-416d-848a-c31750a24cfd" />
+
+
 </p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   The User Profile Page presents user-related information and preferences. It integrates frontend components with backend user services and authentication mechanisms, enabling profile management and personalization of the user experience.
 </div>
@@ -68,9 +63,8 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Reviews / Ratings Page</h3>
 <p align="center">
   <img width="247" height="479" alt="Reviews and Ratings"
-       src="https://github.com/user-attachments/assets/8afef882-7c21-49c6-9399-be3e22305b0e" />
+       src="https://github.com/user-attachments/assets/1e14b3f3-c595-4ba9-9633-3e0705c0cc7e" />
 </p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   This page allows users to view and submit feedback in the form of ratings and reviews for locations. It interacts with backend endpoints responsible for review management and introduces user-generated content into the system workflow.
 </div>
