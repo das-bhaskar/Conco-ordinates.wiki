@@ -1,6 +1,5 @@
 # External Libraries and Frameworks
 
-This section documents the external libraries and frameworks that were assessed and/or selected to implement the Conco-ordinates system. Each technology is assessed for architectural fit, scalability, learning curve, performance, and accessibility support.
 ---
 
 ## Frontend / Mobile Platform
