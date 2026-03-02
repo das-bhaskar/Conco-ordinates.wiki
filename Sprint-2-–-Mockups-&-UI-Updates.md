@@ -15,7 +15,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Search Results Page</h3>
 <p align="center">
   <img width="251" height="479" alt="Search Results"
-       src="https://github.com/user-attachments/assets/a05b67e2-ea24-4daf-8bcc-c3e5aac1111a" />
+       src="https://github.com/user-attachments/assets/8777612e-b24e-4f4c-b2d9-2d167a5a46be" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
@@ -27,9 +27,8 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Filters / Categories Page</h3>
 <p align="center">
   <img width="246" height="490" alt="Filters and Categories"
-       src="https://github.com/user-attachments/assets/b0853558-7aee-47c2-a88e-8e42ccc76811" />
+       src="https://github.com/user-attachments/assets/5aac0ea8-3ebb-4873-b960-b802ce7dc0c3" />
 </p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   This interface allows users to refine search results using categorical and attribute-based filters. Filter parameters are translated into query constraints sent to backend services. The page introduces client-side state management to synchronize filter selections with displayed results.
 </div>
