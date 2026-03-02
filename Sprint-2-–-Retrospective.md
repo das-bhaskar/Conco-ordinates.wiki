@@ -1,5 +1,3 @@
-# Sprint 2 Retrospective
-
 Sprint 2 focused on implementing core features of the application and preparing Release 1. Compared to Sprint 1, this sprint was more execution-oriented and required stronger coordination, technical decision-making, and time management.
 
 
