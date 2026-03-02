@@ -1,24 +1,57 @@
-# Sprint 3 – Summary
+# Sprint 3 (Feb 9 – Feb 22)
 
-## Sprint Goal
-Sprint 3 focused on extending the system with administrative and scheduling capabilities. The objective was to introduce calendar-based workflows, privileged views, and operational coordination features that build on the foundational navigation system developed in Release 1.
+### Objectives
+- Implement the planned user stories selected for Sprint 3.
+- Improve code quality through systematic refactoring based on PR feedback.
+- Increase test coverage and stabilize existing features.
+- Prepare UI mockups for the user stories planned in Sprint 4.
 
-## Features Implemented
-- Administrative Map Overview
-- Schedule Management Page
-- Calendar Overview Page
-- Event Details Views
-- Time-based navigation and coordination logic
-- Protected/privileged routing for administrative workflows
+### Scope
+- Core feature implementation as defined in the Sprint 3 backlog.
+- Minor improvements and refinements to existing features based on user and product owner feedback.
+- Technical debt reduction through refactoring.
 
-## Technical Enhancements
-- Integration of calendar-based state management
-- Backend synchronization for scheduling data
-- Extended map overlays for administrative visualization
-- Improved separation between user-facing and administrative features
+### Planned User Stories
 
-## Quality Metrics
-- Continued unit testing using JUnit and Mockito
-- Core logic coverage maintained above project threshold
-- Manual testing for Android lifecycle-dependent components
-- Stability monitoring prepared for Firebase Crashlytics integration
+| Story ID | User Story | Story Points | Status |
+|----------|------------|--------------|--------|
+| US-1.1 | |  |  |
+| US-1.2 | |  |  |
+| US-1.3 |  | |  |
+| US-1.4 | |  | |
+| US-1.5 |  | |  |
+| US-1.6 |  |  |  |
+| Total |  |  |  |
+
+## Sprint 3 Burndown Chart
+
+<img width="1688" height="1351" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
+
+---
+
+### Implementation
+- All features implemented via Pull Requests.
+- Each Pull Request includes:
+  - Clear description of the change
+  - Reference to the user story or issue it addresses
+  - Assignment of at least one reviewer
+- Refactoring efforts documented through commit messages and PR discussions.
+
+### Testing Strategy
+- Unit tests written for newly implemented functionalities.
+- Existing tests updated where necessary to prevent regressions.
+- CI pipelines executed on all Pull Requests.
+- Manual system testing performed for features under development.
+
+### Deliverables
+- Completed implementation of Sprint 3 user stories.
+- Updated and extended test suite.
+- Refactoring commits and PRs documented.
+- UI mockups prepared for Sprint 4 user stories.
+- Bug reports created for any regressions identified during testing.
+
+### Risks and Mitigations
+- **Risk:** Feature scope exceeds sprint capacity  
+  **Mitigation:** Prioritize core user stories and defer non-critical enhancements.  
+- **Risk:** Integration issues between new and existing components  
+  **Mitigation:** Enforce PR reviews and CI testing before merging.
