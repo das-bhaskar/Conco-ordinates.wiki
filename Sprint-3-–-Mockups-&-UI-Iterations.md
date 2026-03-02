@@ -15,9 +15,8 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <h3 align="center">Administrative Map Overview</h3>
 <p align="center">
   <img width="203" height="431" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/98914733-33ed-4811-a342-709a10ba379e" />
+       src="https://github.com/user-attachments/assets/dd667a30-8983-4251-8039-abcbfbd3ad77" />
 </p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
   This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
 </div>
@@ -27,7 +26,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <h3 align="center">Schedule Management Page</h3>
 <p align="center">
   <img width="204" height="433" alt="Schedule Management Page"
-       src="https://github.com/user-attachments/assets/c8da295c-d902-40db-9099-c676cf4b7e5b" />
+       src="https://github.com/user-attachments/assets/7ee1de08-e866-4bd7-a327-0123c1a82de7" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
