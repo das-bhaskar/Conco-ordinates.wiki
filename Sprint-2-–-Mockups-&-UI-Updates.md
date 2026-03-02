@@ -14,7 +14,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Search Results Page</h3>
 <p align="center">
-  <img width="251" height="479" alt="Search Results"
+  <img width="600" height="550" alt="Search Results"
        src="https://github.com/user-attachments/assets/8777612e-b24e-4f4c-b2d9-2d167a5a46be" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -26,7 +26,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Filters / Categories Page</h3>
 <p align="center">
-  <img width="246" height="490" alt="Filters and Categories"
+  <img width="650" height="550" alt="Filters and Categories"
        src="https://github.com/user-attachments/assets/5aac0ea8-3ebb-4873-b960-b802ce7dc0c3" />
 </p>
   <b>Description:</b><br/>
@@ -38,11 +38,11 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Favorites Page</h3>
 
 <p align="center">
-  <img width="251" height="479" alt="Favorites"
+  <img width="600" height="550" alt="Favorites"
        src="https://github.com/user-attachments/assets/59ab8603-56f0-4a0b-a62b-9082e4c90191" />
 </p>
 <p align="center">
-  <img width="786" height="590" alt="Favorites (Alt View)"
+  <img width="600" height="550" alt="Favorites (Alt View)"
        src="https://github.com/user-attachments/assets/e32f047f-ab4b-4625-a5f5-ee40b360cf06" />
 </p>
 
