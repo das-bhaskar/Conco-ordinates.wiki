@@ -74,7 +74,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 <h3 align="center">Settings Page</h3>
 <p align="center">
   <img width="250" height="465" alt="Settings"
-       src="https://github.com/user-attachments/assets/a4d11d29-cd52-4a0c-94cf-f7e139633ff8" />
+       src="https://github.com/user-attachments/assets/3f73cd48-7f26-4708-a828-c0010085e917" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
