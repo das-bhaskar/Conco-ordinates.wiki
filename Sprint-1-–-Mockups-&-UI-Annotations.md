@@ -13,7 +13,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Default Map Page</h3>
 <p align="center">
-  <img width="260" height="520" style="object-fit: contain;"
+  <img width="600" height="550" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/a0338298-303b-474e-bf68-364dc61d081d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -25,7 +25,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Map View Page</h3>
 <p align="center">
-  <img width="260" height="520" style="object-fit: contain;"
+  <img width="600" height="550" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/756c5368-d588-4ae1-bf1c-eec3a7c9883c" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -37,7 +37,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Location Details Page</h3>
 <p align="center">
-  <img width="260" height="520" style="object-fit: contain;"
+  <img width="600" height="550" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/31e1e3f6-1fcd-4bfa-b6c0-0610e600191f" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -49,7 +49,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Search Results Page</h3>
 <p align="center">
-  <img width="260" height="520" style="object-fit: contain;"
+  <img width="600" height="550" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -61,7 +61,7 @@ Default Map Page · Map View Page · Location Details Page · Search Results Pag
 
 <h3 align="center">Navigation Menu</h3>
 <p align="center">
-  <img width="260" height="520" style="object-fit: contain;"
+  <img width="600" height="550" style="object-fit: contain;"
        src="https://github.com/user-attachments/assets/7c3f3a06-16b4-49f2-bbf7-dc23ea1a810d" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
