@@ -49,7 +49,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">User Profile Page</h3>
 <p align="center">
-  <img width="253" height="469" alt="User Profile"
+  <img wwidth="600" height="550" alt="User Profile"
        src="https://github.com/user-attachments/assets/36bf33f1-4e0d-416d-848a-c31750a24cfd" />
 
 
@@ -62,7 +62,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Reviews / Ratings Page</h3>
 <p align="center">
-  <img width="247" height="479" alt="Reviews and Ratings"
+  <img width="650" height="550" alt="Reviews and Ratings"
        src="https://github.com/user-attachments/assets/1e14b3f3-c595-4ba9-9633-3e0705c0cc7e" />
 </p>
   <b>Description:</b><br/>
@@ -73,7 +73,7 @@ Search Results Page · Filters / Categories Page · Favorites Page · User Profi
 
 <h3 align="center">Settings Page</h3>
 <p align="center">
-  <img width="250" height="465" alt="Settings"
+  <img width="650" height="550" alt="Settings"
        src="https://github.com/user-attachments/assets/3f73cd48-7f26-4708-a828-c0010085e917" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
