@@ -14,7 +14,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <h3 align="center">Administrative Map Overview</h3>
 <p align="center">
-  <img width="203" height="431" alt="Administrative Map Overview"
+  <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/dd667a30-8983-4251-8039-abcbfbd3ad77" />
 </p>
   <b>Description:</b><br/>
@@ -25,7 +25,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <h3 align="center">Schedule Management Page</h3>
 <p align="center">
-  <img width="204" height="433" alt="Schedule Management Page"
+  <img width="600" height="550" alt="Schedule Management Page"
        src="https://github.com/user-attachments/assets/7ee1de08-e866-4bd7-a327-0123c1a82de7" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -37,7 +37,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <h3 align="center">Calendar Overview Page</h3>
 <p align="center">
-  <img width="201" height="432" alt="Calendar Overview Page"
+  <img width="600" height="550" alt="Calendar Overview Page"
        src="https://github.com/user-attachments/assets/d32e6306-c60d-4cae-9e04-5f8126c4629f" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
@@ -49,7 +49,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 
 <h3 align="center">Event Details Views</h3>
 <p align="center">
-  <img width="201" height="432" alt="Calendar Overview Page"
+  <img width="700" height="600" alt="Calendar Overview Page"
        src="https://github.com/user-attachments/assets/1270948c-48db-42e7-965f-56413d507c35" />
 </p>
 <div align="center" style="max-width: 650px; margin: 12px auto 0;">
