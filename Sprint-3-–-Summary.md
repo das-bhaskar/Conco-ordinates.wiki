@@ -11,17 +11,20 @@
 - Minor improvements and refinements to existing features based on user and product owner feedback.
 - Technical debt reduction through refactoring.
 
-### Planned User Stories
+---
 
-| Story ID | User Story | Story Points | Status |
-|----------|------------|--------------|--------|
-| US-1.1 | |  |  |
-| US-1.2 | |  |  |
-| US-1.3 |  | |  |
-| US-1.4 | |  | |
-| US-1.5 |  | |  |
-| US-1.6 |  |  |  |
-| Total |  |  |  |
+## 🔗 Traceability (User Story → Issue → PR)
+
+| User Story | GitHub Issue | Pull Request(s) | Notes |
+|------------|--------------|----------------|-------|
+| [US-2.1 – Administrative Dashboard](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Admin UI & map overview |
+| [US-2.2 – Schedule Management](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Calendar scheduling |
+| [US-2.3 – Calendar Overview](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Month / overview UI |
+| [US-2.4 – Event Details View](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Show event metadata |
+| [Refactor – Scheduling Logic](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Code cleanup & architecture |
+| [Testing & CI Improvements](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Coverage updates / CI |
+
+---
 
 ## Sprint 3 Burndown Chart
 
