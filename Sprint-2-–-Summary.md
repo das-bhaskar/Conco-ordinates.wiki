@@ -94,6 +94,24 @@ The story " Display additional building information through pop-up details" (8 p
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
 
 ---
+
+## 🔗 Traceability (Backlog → Issues → PRs)
+
+Sprint 2 focused on user stories US-1.1 through US-1.6 and backend integration. The following table links each story to its implementation evidence.
+
+| User Story | GitHub Issue | Pull Request(s) | Status | Notes |
+|-------------|--------------|----------------|--------|--------|
+| US-1.1 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Campus switching |
+| US-1.2 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Marker selection |
+| US-1.3 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Location search |
+| US-1.4 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Marker visualization |
+| US-1.5 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Search results list |
+| US-1.6 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Partial / Completed | Building information |
+
+Each PR references its related issue, ensuring alignment between backlog planning and delivered implementation.
+
+---
+
 ## Action Items for Sprint 3
 
 - Finalize remaining pushed user story early in the sprint.
