@@ -99,14 +99,18 @@ The story " Display additional building information through pop-up details" (8 p
 
 Sprint 2 focused on user stories US-1.1 through US-1.6 and backend integration. The following table links each story to its implementation evidence.
 
-| User Story | GitHub Issue | Pull Request(s) | Status | Notes |
-|-------------|--------------|----------------|--------|--------|
-| US-1.1 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Campus switching |
-| US-1.2 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Marker selection |
-| US-1.3 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Location search |
-| US-1.4 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Marker visualization |
-| US-1.5 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Completed | Search results list |
-| US-1.6 | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Partial / Completed | Building information |
+---
+
+## 🔗 Traceability (User Story → Issue → PR)
+
+| User Story | GitHub Issue | Pull Request(s) | Notes |
+|------------|--------------|----------------|-------|
+| [US-1.1 – Switch Between Campuses](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Campus switching implementation |
+| [US-1.2 – Select Map Marker](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Marker selection behavior |
+| [US-1.3 – Search Locations](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Search query & results list |
+| [US-1.4 – Display Marker Details](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Show location details |
+| [US-1.5 – Search Results Page](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | UI for search results |
+| [US-1.6 – Show Building Information](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Building info integration |
 
 Each PR references its related issue, ensuring alignment between backlog planning and delivered implementation.
 
