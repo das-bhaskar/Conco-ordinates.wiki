@@ -13,6 +13,12 @@
 
 ---
 
+## Sprint 3 Burndown Chart
+
+<img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
+
+---
+
 ## 🔗 Traceability (User Story → Issue → PR)
 
 | User Story | GitHub Issue | Pull Request(s) | Notes |
@@ -24,13 +30,6 @@
 | [Refactor – Scheduling Logic](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Code cleanup & architecture |
 | [Testing & CI Improvements](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Coverage updates / CI |
 
----
-
-## Sprint 3 Burndown Chart
-
-<img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
-
----
 
 ### Implementation
 - All features implemented via Pull Requests.
