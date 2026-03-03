@@ -1,21 +1,28 @@
 # Sprint 3 (Feb 9 – Feb 22)
 
-### Objectives
-- Implement the planned user stories selected for Sprint 3.
-- Improve code quality through systematic refactoring based on PR feedback.
-- Increase test coverage and stabilize existing features.
-- Prepare UI mockups for the user stories planned in Sprint 4.
+---
 
-### Scope
-- Core feature implementation as defined in the Sprint 3 backlog.
-- Minor improvements and refinements to existing features based on user and product owner feedback.
-- Technical debt reduction through refactoring.
+## 🎯 Sprint Goal
+
+Deliver the administrative and scheduling features defined in the Sprint 3 backlog, improve system stability through increased test coverage, and reduce technical debt through structured refactoring.
 
 ---
 
-## Sprint 3 Burndown Chart
+## 📌 Scope
+
+- Implementation of Sprint 3 backlog user stories.
+- Refinement of previously delivered features based on feedback.
+- Targeted refactoring to improve maintainability.
+- CI enforcement and increased test coverage.
+- Preparation of UI mockups for Sprint 4.
+
+---
+
+## 📉 Sprint 3 Burndown Chart
 
 <img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
+
+The burndown chart shows steady progress throughout the sprint with completion of all core planned items within the sprint timeframe.
 
 ---
 
@@ -25,35 +32,78 @@
 |------------|--------------|----------------|-------|
 | [US-2.1 – Administrative Dashboard](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Admin UI & map overview |
 | [US-2.2 – Schedule Management](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Calendar scheduling |
-| [US-2.3 – Calendar Overview](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Month / overview UI |
-| [US-2.4 – Event Details View](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Show event metadata |
-| [Refactor – Scheduling Logic](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Code cleanup & architecture |
-| [Testing & CI Improvements](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Coverage updates / CI |
+| [US-2.3 – Calendar Overview](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Calendar navigation |
+| [US-2.4 – Event Details View](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Event metadata display |
+| [Refactor – Scheduling Logic](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Code structure improvement |
+| [Testing & CI Improvements](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Coverage & CI enforcement |
 
+All Pull Requests referenced their corresponding issues to maintain backlog traceability and implementation transparency.
 
-### Implementation
-- All features implemented via Pull Requests.
-- Each Pull Request includes:
-  - Clear description of the change
-  - Reference to the user story or issue it addresses
-  - Assignment of at least one reviewer
-- Refactoring efforts documented through commit messages and PR discussions.
+---
+
+## 🏗 Implementation Overview
+
+- All features were implemented through Pull Requests.
+- Each PR included a clear description and referenced the associated issue.
+- At least one team member reviewed each PR before merging.
+- Refactoring improvements were documented in commit history and PR discussions.
+- CI checks were required prior to merge approval.
+
+This ensured controlled feature integration and code quality validation.
+
+---
+
+## 🧪 Testing & Quality Assurance
+
+### Testing Types Applied
+
+- Unit Testing
+- Integration Validation
+- Manual End-to-End Scenario Testing
+- CI-Based Automated Validation
 
 ### Testing Strategy
-- Unit tests written for newly implemented functionalities.
-- Existing tests updated where necessary to prevent regressions.
-- CI pipelines executed on all Pull Requests.
-- Manual system testing performed for features under development.
 
-### Deliverables
+- Unit tests added for newly implemented functionality.
+- Existing tests updated to prevent regressions.
+- Manual validation performed for administrative and scheduling workflows.
+- CI pipelines executed automatically on all Pull Requests.
+
+Test coverage was expanded compared to previous sprints, particularly around scheduling logic and administrative workflows.
+
+### 🔎 Test Evidence
+
+- Unit tests located in: `<INSERT TEST DIRECTORY PATH>`
+- Tests executed via CI workflow before every merge.
+- No critical regressions reported after feature integration.
+
+Evidence:
+- CI Workflow Runs: `<INSERT GITHUB ACTIONS LINK>`
+- Coverage Report Screenshot: `<INSERT COVERAGE IMAGE HERE>`
+
+---
+
+## 🚀 Deliverables
+
 - Completed implementation of Sprint 3 user stories.
-- Updated and extended test suite.
-- Refactoring commits and PRs documented.
-- UI mockups prepared for Sprint 4 user stories.
-- Bug reports created for any regressions identified during testing.
+- Refactored scheduling-related components.
+- Increased test coverage.
+- CI enforcement on all merged Pull Requests.
+- UI mockups prepared for Sprint 4.
+- Bug reports created for regressions discovered during validation.
 
-### Risks and Mitigations
-- **Risk:** Feature scope exceeds sprint capacity  
-  **Mitigation:** Prioritize core user stories and defer non-critical enhancements.  
-- **Risk:** Integration issues between new and existing components  
-  **Mitigation:** Enforce PR reviews and CI testing before merging.
+---
+
+## ⚠ Risks & Mitigations
+
+**Risk:** Feature scope exceeds sprint capacity  
+**Mitigation:** Prioritize core user stories and defer non-critical enhancements.
+
+**Risk:** Integration issues between new and existing components  
+**Mitigation:** Enforce PR reviews and CI validation prior to merging.
+
+---
+
+## ✅ Sprint Outcome
+
+Sprint 3 successfully delivered the planned administrative and scheduling features while strengthening system stability through testing and CI enforcement. Refactoring efforts improved maintainability and prepared the system for subsequent development phases.
