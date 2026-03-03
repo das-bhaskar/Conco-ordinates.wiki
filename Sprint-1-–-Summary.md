@@ -51,6 +51,13 @@ Sprint 1 successfully established a strong planning and design foundation for th
 
 <img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/07c646a8-f725-43d8-bb2a-f9e74132f713" />
 
+---
+
+## Stories Pushed Back
+
+- **US-1.6 – Show Building Information**
+  Status in Sprint 2: **Partially completed** (UI/data wiring started, remaining integration + refinement moved to Sprint 3).
+  Reason: Underestimated integration complexity and time constraints.  [oai_citation:2‡GitHub](https://github.com/das-bhaskar/Conco-ordinates/wiki/Sprint-2-%E2%80%93-Summary)
 
 ---
 ## Action Plan for Sprint 2
