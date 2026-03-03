@@ -28,7 +28,7 @@
 
 ## Sprint 3 Burndown Chart
 
-<img width="1688" height="1351" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
+<img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
 
 ---
 
