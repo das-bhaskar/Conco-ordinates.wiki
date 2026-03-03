@@ -1,103 +1,102 @@
-# Sprint 2 Summary (Jan 26 – Feb 8)
+# Sprint 2 (Jan 26 – Feb 8)
 
-## Overview
+---
 
-Sprint 2 focused on implementing core application features and transitioning from planning/design to actual development. The primary goal was to deliver selected user stories from the backlog, validate functionality, and improve code quality through reviews and testing.
+## 🎯 Sprint Goal
 
-This sprint focused on delivering:
+Deliver the core campus navigation features defined in the Sprint 2 backlog and transition the project from planning into stable feature implementation with structured testing and review processes.
 
-- US-1.1: View SGW campus map
-- US-1.2: View Loyola Campus Map
-- US-1.3: Model the shapes for campus buildings
-- US-1.4: Toggle Button to Switch between both Campuses
-- US-1.5: Show the current building
-- US-1.6: Show Building Information
+---
 
-Most planned features were successfully implemented and merged through Pull Requests after peer review. One user story was not completed within the sprint timeframe and has been pushed to Sprint 3 due to underestimation of its implementation complexity.
+## 📌 Scope
 
+Sprint 2 focused on implementing foundational campus map functionality:
 
-## What Happened During the Sprint
+- US-1.1: View SGW campus map  
+- US-1.2: View Loyola campus map  
+- US-1.3: Model the shapes for campus buildings  
+- US-1.4: Toggle button to switch between campuses  
+- US-1.5: Show the current building  
+- US-1.6: Display building information (pushed to Sprint 3)
 
-- Core features were implemented and submitted as Pull Requests.
-- Code reviews were conducted with active discussion and suggested improvements.
-- Unit tests were written for implemented functionality.
-- UI mockups for Sprint 3 features were prepared and reviewed with the product owner.
-- SonarQube was installed and used to analyze code quality issues.
-- End-to-end testing was demonstrated by recording the feature workflows and validating functionality.
+Most planned features were implemented, reviewed, and merged. One story was pushed due to underestimation of integration complexity.
 
-This sprint marked the team’s first real development cycle with feature delivery, which provided a clearer picture of our execution capacity.
+---
 
+## 🏗 Implementation Overview
 
-## Challenges Faced
+- Core map functionality implemented via Pull Requests.
+- Each PR referenced its associated GitHub issue.
+- Peer reviews conducted before merging.
+- SonarQube used to identify maintainability issues.
+- CI pipeline enforced before merge approval.
 
-### 1. Underestimation of Feature Complexity
-One user story required more integration work than initially expected. Due to time constraints and to maintain code quality, it was moved to Sprint 3.
+Sprint 2 marked the team's first full delivery cycle and established structured development practices.
 
-### 2. Time Management & Parallel Work
-Balancing feature development, testing, code reviews, and SonarQube analysis required better coordination than anticipated.
+---
 
-### 3. E2E Testing Implementation
-Instead of implementing automated end-to-end tests, we validated completed features by recording full feature workflows. While this ensured functional validation, full automation of system testing remains an area for improvement in the next sprint.
+## 🧪 Testing & Quality Assurance
 
+### Testing Types Applied
 
-## Stories Pushed Back
+- Unit Testing  
+- Manual End-to-End Scenario Testing  
+- Static Code Analysis (SonarQube)  
+- CI-Based Automated Validation  
 
-- **[US-1.6 – Show Building Information]**  
-  This story was partially completed but required additional refinement and integration work. It has been reprioritized for Sprint 3 to ensure proper completion without compromising quality.
+### Testing Strategy
 
+- Unit tests written for implemented map and UI behaviors.
+- Manual walkthroughs performed for complete user workflows.
+- Feature demonstrations recorded to validate integration behavior.
+- SonarQube used to detect code smells and maintainability risks.
+- CI checks required successful execution before merging.
 
-## Stories Brought Forward
+Test coverage increased compared to Sprint 1, particularly around map rendering and building selection logic.
 
-No additional major feature stories were brought forward. The team prioritized completing the originally planned Sprint 2 backlog and maintaining stability.
+### 🔎 Test Evidence
 
+- Unit tests located in: `<INSERT TEST DIRECTORY>`
+- SonarQube analysis reports reviewed during PR process.
+- CI workflow executed on all Pull Requests.
+- No critical regressions detected post-merge.
 
-## Process Improvements
+Evidence:
+- CI Workflow Runs: `<INSERT ACTIONS LINK>`
+- SonarQube Dashboard Screenshot: `<INSERT IMAGE>`
 
-- SonarQube helped identify code smells and minor maintainability issues.
-- The team became more disciplined in updating the project board compared to Sprint 1.
-- Collaboration improved as responsibilities were more clearly distributed.
+---
 
-
-## Overall Outcome
-
-Sprint 2 successfully transitioned the project from planning to active feature delivery. Most targeted user stories were completed, tested, and reviewed. Although one feature was pushed to Sprint 3, the sprint provided a realistic baseline for estimating team velocity and highlighted areas for improvement in testing automation and task estimation.
-
-Sprint 2 demonstrated stronger coordination, clearer task ownership, and improved technical collaboration compared to Sprint 1.
-
-
-## Sprint 2 User Stories Table
+## 📊 Sprint 2 User Stories
 
 | Story ID | User Story | Story Points | Status |
 |----------|------------|--------------|--------|
 | US-1.1 | View SGW campus map | 5 | Completed |
 | US-1.2 | View Loyola campus map | 5 | Completed |
-| US-1.3 | Model the shapes for campus buildings | 3 | Completed |
-| US-1.4 | Add a toggle button to switch between campuses | 3 | Completed |
-| US-1.5 | Show the building I am currently located in | 5 | Completed |
-| US-1.6 | Display additional building information through pop-up details | 8 | Pushed to Sprint 3 |
-| Total |  | 29 | 21 |
+| US-1.3 | Model campus building shapes | 3 | Completed |
+| US-1.4 | Toggle between campuses | 3 | Completed |
+| US-1.5 | Show current building | 5 | Completed |
+| US-1.6 | Display building information | 8 | Pushed to Sprint 3 |
+| **Total Planned** |  | **29** |  |
+| **Completed** |  | **21** |  |
 
 ---
 
-### Sprint 2 Velocity
+## 🚀 Sprint 2 Velocity
 
 **Total Completed Story Points: 21**
 
-The story " Display additional building information through pop-up details" (8 points) was pushed to Sprint 3 and is therefore not included in the velocity calculation.
+US-1.6 (8 points) was reprioritized to Sprint 3 due to integration complexity.
 
 ---
 
-## Sprint 2 Burndown Chart
+## 📉 Sprint 2 Burndown Chart
 
-<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/ff5010cc-d65f-472e-815c-d4bb89b3a79f" />
+<img width="767" height="614" alt="Sprint 2 Burndown" src="https://github.com/user-attachments/assets/ff5010cc-d65f-472e-815c-d4bb89b3a79f" />
 
-<img width="767" height="614" alt="image" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
+<img width="767" height="614" alt="Sprint 2 Burndown Alternative" src="https://github.com/user-attachments/assets/e02a196e-2828-471e-9086-c774ccef29e8" />
 
----
-
-## 🔗 Traceability (Backlog → Issues → PRs)
-
-Sprint 2 focused on user stories US-1.1 through US-1.6 and backend integration. The following table links each story to its implementation evidence.
+The burndown chart reflects steady progress with a late sprint adjustment due to story reprioritization.
 
 ---
 
@@ -105,27 +104,45 @@ Sprint 2 focused on user stories US-1.1 through US-1.6 and backend integration. 
 
 | User Story | GitHub Issue | Pull Request(s) | Notes |
 |------------|--------------|----------------|-------|
-| [US-1.1 – Switch Between Campuses](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Campus switching implementation |
-| [US-1.2 – Select Map Marker](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Marker selection behavior |
-| [US-1.3 – Search Locations](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Search query & results list |
-| [US-1.4 – Display Marker Details](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Show location details |
-| [US-1.5 – Search Results Page](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | UI for search results |
-| [US-1.6 – Show Building Information](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Building info integration |
+| [US-1.1 – View SGW Campus Map](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Map initialization |
+| [US-1.2 – View Loyola Campus Map](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Campus data switching |
+| [US-1.3 – Model Building Shapes](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Polygon modeling |
+| [US-1.4 – Toggle Between Campuses](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | UI toggle integration |
+| [US-1.5 – Show Current Building](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Location detection |
+| [US-1.6 – Display Building Info](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Partial implementation |
 
-Each PR references its related issue, ensuring alignment between backlog planning and delivered implementation.
+All implemented stories were delivered through PR-based workflow with peer review and CI enforcement.
 
 ---
 
-## Action Items for Sprint 3
+## ⚠ Challenges & Lessons Learned
 
-- Finalize remaining pushed user story early in the sprint.
-- Improve estimation accuracy for technical tasks.
-- Allocate dedicated time for testing and quality assurance before deadlines.
-- Maintain consistent task board updates to track progress transparently.
+### Underestimation of Feature Complexity
+One story required more integration effort than expected and was deferred to maintain code quality.
 
+### Time Coordination
+Balancing feature development, testing, and static analysis required improved sprint pacing.
 
-## Overall Reflection
+### E2E Automation
+Full automated E2E testing was not implemented; validation was conducted manually. Automation is planned for future sprints.
 
-Sprint 2 marked the team’s transition into active feature development. While most planned features were successfully delivered, the sprint highlighted areas for improvement in time management, technical setup preparation, and quality assurance processes.
+---
 
-The team demonstrated growth compared to Sprint 1, especially in implementation and documentation. With better pacing and earlier risk detection, Sprint 3 is expected to run more smoothly and efficiently.
+## 📌 Stories Pushed to Sprint 3
+
+- **US-1.6 – Display Building Information**
+
+---
+
+## 🔧 Process Improvements
+
+- Stronger board discipline compared to Sprint 1.
+- Better PR review discussions.
+- Integration of SonarQube improved code maintainability awareness.
+- More realistic velocity baseline established.
+
+---
+
+## ✅ Sprint Outcome
+
+Sprint 2 successfully delivered the core campus navigation features and transitioned the team into structured development practices. While one story was deferred, the sprint strengthened estimation accuracy, code review discipline, and testing awareness, laying a stable foundation for Sprint 3.
