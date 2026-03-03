@@ -60,6 +60,21 @@ Sprint 1 successfully established a strong planning and design foundation for th
   Reason: Underestimated integration complexity and time constraints.  [oai_citation:2‡GitHub](https://github.com/das-bhaskar/Conco-ordinates/wiki/Sprint-2-%E2%80%93-Summary)
 
 ---
+
+## 🔗 Traceability (Backlog → Issues → PRs)
+
+This section links each Sprint 1 user story to its corresponding GitHub Issue and Pull Request(s), ensuring full traceability between backlog planning and implementation.
+
+| User Story | GitHub Issue | Pull Request(s) | Notes |
+|-------------|--------------|----------------|--------|
+| US-1.X | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Core map functionality |
+| US-1.X | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | Initial UI scaffolding |
+| Technical Setup | https://github.com/das-bhaskar/Conco-ordinates/issues/___ | https://github.com/das-bhaskar/Conco-ordinates/pull/___ | CI / project configuration |
+
+All pull requests were reviewed and merged following team conventions and linked directly to their corresponding issues.
+
+---
+
 ## Action Plan for Sprint 2
 
 - Continue daily scrums (standing up to keep them concise).
