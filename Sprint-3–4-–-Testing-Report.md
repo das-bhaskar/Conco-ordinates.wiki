@@ -187,7 +187,7 @@ Coverage screenshot:
 
 Acceptance testing ensures that the implemented features satisfy the **product owner's expectations and the acceptance criteria defined in the user stories**.
 
-Each acceptance test is documented as a **GitHub issue labeled `acceptance-test`**.
+Each acceptance test is documented as a **GitHub issue labeled [acceptance-test](https://github.com/das-bhaskar/Conco-ordinates/issues?q=state%3Aopen%20label%3A%22Acceptance%20Test%22)**.
 
 Each acceptance test includes:
 
