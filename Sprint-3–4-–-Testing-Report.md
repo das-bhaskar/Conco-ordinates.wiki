@@ -307,14 +307,96 @@ The following usability metrics were used:
 
 # 6.5.2 Tools
 
-The following tools were considered for usability testing:
+During the development of the project, several tools were researched and evaluated to support software development, version control, testing, and continuous integration. The selection of tools was based on criteria such as ease of integration, compatibility with the Android development environment, team familiarity, and long-term maintainability.
 
-| Tool | Reason |
-|----|----|
-| Figma | Supports interactive UI prototypes |
-| User observation | Allows qualitative usability feedback |
+### Version Control and Collaboration
 
-Figma was selected because it allows rapid UI iteration and easy sharing of prototypes for testing.
+**Tools Considered**
+- GitHub
+- GitLab
+- Bitbucket
+
+**Evaluation**
+
+GitHub provides strong collaboration features such as pull requests, issue tracking, and integrated code reviews. GitLab also provides similar features, including built-in CI/CD pipelines. Bitbucket integrates well with Atlassian tools such as Jira.
+
+**Selected Tool: GitHub**
+
+GitHub was selected because it offers a well-established ecosystem for collaborative development, including pull requests, issue tracking, and code review capabilities. Additionally, the team was already familiar with GitHub workflows, which reduced onboarding time and allowed faster development.
+
+---
+
+### Development Environment
+
+**Tools Considered**
+- Android Studio
+- IntelliJ IDEA
+- Visual Studio Code
+
+**Evaluation**
+
+Android Studio is the official development environment for Android applications and provides built-in support for Android SDKs, layout editors, debugging tools, and device emulators. IntelliJ IDEA offers strong Java and Kotlin support but lacks specialized Android development features. Visual Studio Code is lightweight but requires multiple extensions to support Android development.
+
+**Selected Tool: Android Studio**
+
+Android Studio was selected because it provides native support for Android development, built-in emulators, UI design tools, and seamless integration with Gradle build systems. These features significantly improve developer productivity.
+
+---
+
+### Testing Framework
+
+**Tools Considered**
+- JUnit
+- TestNG
+- KotlinTest
+
+**Evaluation**
+
+JUnit is widely used for unit testing in Java and Kotlin projects and integrates well with Android Studio. TestNG provides additional configuration options but is less commonly used in Android development. KotlinTest offers Kotlin-specific features but has a smaller ecosystem.
+
+**Selected Tool: JUnit**
+
+JUnit was selected because it is the standard testing framework for Android applications and integrates seamlessly with Android Studio and Gradle. It also provides strong community support and extensive documentation.
+
+---
+
+### Continuous Integration and Code Quality
+
+**Tools Considered**
+- GitHub Actions
+- Jenkins
+- CircleCI
+
+**Evaluation**
+
+GitHub Actions provides built-in continuous integration workflows directly within GitHub repositories. Jenkins is a powerful automation server but requires additional configuration and infrastructure maintenance. CircleCI offers similar CI capabilities but requires external configuration.
+
+**Selected Tool: GitHub Actions**
+
+GitHub Actions was selected because it integrates directly with the repository and allows automated builds, testing, and analysis without requiring additional infrastructure. This simplifies the continuous integration pipeline and improves development efficiency.
+
+---
+
+### Code Quality and Coverage Tools
+
+**Tools Considered**
+- SonarQube
+- JaCoCo
+- CodeClimate
+
+**Evaluation**
+
+SonarQube provides advanced static analysis and code quality metrics. JaCoCo focuses specifically on code coverage measurement. CodeClimate offers automated code quality analysis but requires external integration.
+
+**Selected Tools: SonarQube and JaCoCo**
+
+SonarQube was selected for static code analysis and quality monitoring, while JaCoCo was chosen to measure code coverage for unit tests. These tools integrate well with the CI pipeline and provide detailed reports that help maintain high code quality.
+
+---
+
+### Summary
+
+The selected tools provide a comprehensive environment for collaborative development, testing, and continuous integration. Their strong integration with Android development workflows and GitHub infrastructure allows the team to maintain high development efficiency and software quality throughout the project lifecycle.
 
 ---
 
