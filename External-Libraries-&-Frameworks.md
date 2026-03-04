@@ -1,280 +1,141 @@
-# External Libraries and Frameworks
+# 4.7 External Libraries
+
+This section lists the external libraries and frameworks investigated for the implementation of the system. For each functionality, multiple alternatives were researched before selecting the final technology used in the implementation. The final selections were based on criteria such as developer familiarity, quality of documentation, frequency of updates, security considerations, and ease of use of the API.
 
 ---
 
 ## Programming Language
 
-### Kotlin
+### Selected: Kotlin
 
-**Role in the System Architecture:**
+Kotlin is the primary programming language used for the Android application.
 
-Kotlin is the primary programming language used to develop the Android mobile application. It is used across the presentation, application, and data layers of the system architecture.
+**Alternatives Investigated**
 
-**Relevant Features for This Use Case:**
+| Language | Reason Not Selected |
+|--------|---------------------|
+| Java | More verbose and requires significantly more boilerplate code. Kotlin provides modern language features and null safety. |
 
-* Modern and concise syntax
-* Null safety to reduce runtime errors
-* Full interoperability with Java libraries
-* Officially supported by Google for Android development
+**Selection Justification**
 
-**Advantages:**
-
-* Reduces boilerplate code compared to Java
-* Strong type system and null safety improve reliability
-* Well supported by Android Studio and the Android ecosystem
-* Improves developer productivity and maintainability
-
-**Disadvantages:**
-
-* Learning curve for developers unfamiliar with Kotlin
-* Some older libraries are still primarily designed for Java
+Kotlin was selected because it is officially supported by Google for Android development and has strong ecosystem support. The development team has prior familiarity with Kotlin, which reduces development time and improves maintainability. Kotlin also receives frequent updates and has strong security features such as null safety, reducing common runtime errors. Additionally, Kotlin provides a simpler and more expressive API compared to Java.
 
 ---
 
-## Frontend / Mobile Platform
+## Mobile UI Framework
 
-### Android SDK with Jetpack Compose
+### Selected: Jetpack Compose
 
-**Expected Role in the System Architecture:**
+Jetpack Compose is used to build the user interface of the Android application using a declarative UI approach.
 
-The Android SDK provides the core framework used to build the mobile application. Jetpack Compose is used as the declarative UI framework responsible for implementing the Presentation Layer of the system.
+**Alternatives Investigated**
 
-**Key Capabilities for This Project:**
+| Framework | Reason Not Selected |
+|-----------|--------------------|
+| XML-based Android UI | Requires more boilerplate code and results in less maintainable UI logic compared to Compose. |
+| Unity | Provides powerful 3D capabilities but introduces unnecessary complexity for a navigation application. |
 
-* Declarative UI development using Jetpack Compose
-* Navigation between screens (search, directions, favorites)
-* Integration with Google Maps APIs for outdoor navigation
-* Background processing support for location updates and caching
+**Selection Justification**
 
-**Advantages:**
-
-* Official Android framework supported by Google
-* Jetpack components encourage modular architecture
-* Simplifies UI development through declarative design
-* Excellent documentation and tooling within Android Studio
-
-**Disadvantages:**
-
-* Jetpack Compose introduces a learning curve for developers
-* Android-specific solution does not support rapid cross-platform deployment
-* Requires careful lifecycle management to avoid state inconsistencies
-
-**Accessibility Considerations:**
-
-* Native support for TalkBack screen readers
-* Built-in accessibility guidelines for touch targets and contrast
-* Supports semantic UI roles to assist assistive technologies
+Jetpack Compose was selected because it simplifies UI development through a declarative programming model. The framework integrates directly with the Android ecosystem and is actively maintained by Google, ensuring long-term support and frequent updates. The API is easier to use and reduces UI boilerplate code compared to traditional XML-based layouts. The team also has familiarity with Compose from previous Android development work.
 
 ---
 
-### Unity (Evaluated but Not Selected)
+## Networking Library
 
-**Role in the System Architecture:**
+### Selected: Retrofit
 
-Unity was evaluated as a potential platform for implementing 3D indoor navigation features.
+Retrofit is used to handle communication between the mobile application and external REST APIs.
 
-**Relevant Features for This Use Case:**
+**Alternatives Investigated**
 
-* 3D environment rendering
-* Cross-platform deployment capabilities
-* Potential for AR/VR navigation features
+| Library | Reason Not Selected |
+|--------|---------------------|
+| OkHttp | Provides low-level HTTP functionality but requires more manual implementation of API interfaces. |
+| Volley | Suitable for simple networking tasks but less flexible for structured REST API communication. |
 
-**Advantages:**
+**Selection Justification**
 
-* Powerful rendering capabilities
-* Strong support for immersive visual environments
-* Cross-platform application development
-
-**Disadvantages:**
-
-* Provides capabilities beyond the scope of the current project
-* Introduces additional development complexity
-* Higher performance requirements for mobile devices
-* Limited native accessibility support
-
-**Accessibility Considerations:**
-
-* Limited support for screen readers
-* Requires custom implementation for accessibility features
-
-**Determination:**
-
-Unity was evaluated but ultimately rejected due to scope limitations, accessibility concerns, and increased development complexity.
+Retrofit was selected because it simplifies HTTP networking through a clean and easy-to-use API interface. It supports automatic serialization of JSON responses using libraries such as Gson or Moshi. Retrofit is widely used in Android development, well documented, and actively maintained. Its structured approach improves code maintainability and reduces networking boilerplate compared to lower-level libraries.
 
 ---
 
-## Backend / Networking
+## Unit Testing Framework
 
-### Retrofit (Android Networking Library)
+### Selected: JUnit4
 
-**Expected Role in the System Architecture:**
+JUnit4 is used to implement automated unit tests for application logic.
 
-Retrofit is used to handle networking communication between the mobile application and backend REST APIs. It enables structured and maintainable API integration within the Application Layer.
+**Alternatives Investigated**
 
-**Relevant Features for This Use Case:**
+| Framework | Reason Not Selected |
+|----------|--------------------|
+| JUnit5 | Not fully supported by all Android testing environments. |
+| TestNG | Less commonly used in Android projects compared to JUnit. |
 
-* Communication with backend services and third-party APIs
-* Typed HTTP requests and responses
-* Integration with JSON serializers such as Gson or Moshi
+**Selection Justification**
 
-**Advantages:**
-
-* Simplifies HTTP networking implementation
-* Reduces repetitive networking boilerplate code
-* Provides maintainable API interface definitions
-* Integrates easily with Android architecture components
-
-**Disadvantages:**
-
-* Limited to networking operations
-* Additional libraries may be needed for caching or retry strategies
-* Requires proper error handling to ensure a good user experience
-
-**Accessibility Considerations:**
-
-* Indirect impact on accessibility through improved error messaging and system reliability
+JUnit4 was selected because it is the standard unit testing framework for Android development and integrates directly with Android Studio. The framework is stable, widely used, and supported by extensive documentation. The development team also has familiarity with JUnit, which simplifies test development and maintenance.
 
 ---
 
-## Testing and Quality Assurance Tools
+## UI / End-to-End Testing Framework
 
-### JUnit4
+### Selected: Espresso
 
-**Role in the System Architecture:**
+Espresso is used to perform automated user interface testing of the Android application.
 
-JUnit4 is used for unit testing application logic to verify that individual components such as ViewModels, repositories, and utility classes function correctly in isolation.
+**Alternatives Investigated**
 
-**Relevant Features for This Use Case:**
+| Framework | Reason Not Selected |
+|----------|--------------------|
+| UI Automator | More suited for cross-app testing rather than testing within a single application. |
+| Appium | Designed for cross-platform testing but introduces additional setup complexity. |
 
-* Automated testing of core application logic
-* Integration with Android Studio testing environment
-* Repeatable execution of unit tests during development
+**Selection Justification**
 
-**Advantages:**
-
-* Industry-standard testing framework
-* Lightweight and easy to integrate
-* Supports early detection of bugs during development
-
-**Disadvantages:**
-
-* Does not test user interface behavior
-* Requires additional frameworks for UI testing
+Espresso was selected because it is the official Android UI testing framework and integrates directly with Android Studio. It provides reliable synchronization with the Android UI thread, making UI tests more stable. The API is designed specifically for Android applications and simplifies writing automated UI interaction tests.
 
 ---
 
-### Espresso
+## Code Coverage and Static Analysis
 
-**Role in the System Architecture:**
+### Selected: JaCoCo and SonarQube
 
-Espresso is used for end-to-end (E2E) testing of the Android application's user interface. It simulates real user interactions to validate navigation flows and UI functionality.
+These tools are used to monitor test coverage and maintain code quality.
 
-**Relevant Features for This Use Case:**
+**Alternatives Investigated**
 
-* Automated UI interaction testing
-* Validation of navigation flows
-* Integration with Android Studio testing tools
+| Tool | Reason Not Selected |
+|------|--------------------|
+| Cobertura | Less commonly used in modern Android projects. |
+| PMD | Focuses primarily on static analysis rather than test coverage reporting. |
 
-**Advantages:**
+**Selection Justification**
 
-* Official Android UI testing framework
-* Reliable synchronization with UI threads
-* Allows realistic simulation of user interactions
-
-**Disadvantages:**
-
-* Tests can be slower than unit tests
-* Limited to Android platform UI testing
+JaCoCo was selected because it integrates directly with Gradle and Android Studio to provide detailed coverage reports for unit tests. SonarQube was selected to perform static code analysis and detect code smells, bugs, and potential security vulnerabilities. Both tools are widely used in professional development environments and support continuous integration workflows.
 
 ---
 
-### JaCoCo
+## Usability Testing Tool
 
-**Role in the System Architecture:**
+### Selected: Figma
 
-JaCoCo is used to measure unit test coverage within the codebase. It provides metrics such as line coverage, branch coverage, and method coverage to evaluate testing effectiveness.
+Figma is used to design high-fidelity prototypes and conduct usability testing before implementation.
 
-**Advantages:**
+**Alternatives Investigated**
 
-* Integrated with Gradle and Android Studio
-* Generates detailed coverage reports
-* Helps identify untested areas of the codebase
+| Tool | Reason Not Selected |
+|------|--------------------|
+| Adobe XD | Requires additional licensing and has less collaborative functionality for teams. |
+| Sketch | Limited platform support compared to Figma. |
 
-**Disadvantages:**
+**Selection Justification**
 
-* High coverage percentages do not guarantee correct logic
-* Requires proper configuration within the build system
-
----
-
-### SonarQube
-
-**Role in the System Architecture:**
-
-SonarQube is used for static code analysis and quality monitoring. It evaluates the codebase for potential bugs, security vulnerabilities, and maintainability issues.
-
-**Advantages:**
-
-* Continuous monitoring of code quality
-* Detects bugs, code smells, and security issues
-* Integrates with CI/CD pipelines
-
-**Disadvantages:**
-
-* Requires additional setup and configuration
-* May require a dedicated server or cloud service
+Figma was selected because it provides real-time collaboration features that allow multiple team members to work on the same design simultaneously. The tool also allows the creation of interactive prototypes that can be used for usability testing. Its cloud-based nature simplifies sharing designs and collecting feedback from users.
 
 ---
 
-## Documentation, Design & Collaboration Tools
+## Summary
 
-### Draw.io
-
-**Role in the Architecture Process:**
-
-Used to create architecture diagrams, domain models, and system design artifacts.
-
-**Advantages:**
-
-* Free and widely accessible
-* Supports collaborative design work
-* Easy export into documentation and reports
-
-**Disadvantages:**
-
-* Diagrams must be manually maintained
-* No automatic synchronization with the codebase
-
----
-
-### Figma
-
-**Role in the Design Process:**
-
-Used to design high-fidelity UI prototypes and conduct usability testing before implementation.
-
-**Advantages:**
-
-* Enables real-time collaboration
-* Supports clickable prototypes for usability testing
-* Helps identify UI consistency issues early
-
-**Disadvantages:**
-
-* Advanced collaboration features may require paid plans
-* Designs must still be implemented manually in code
-
-**Accessibility Considerations:**
-
-* Built-in contrast checking tools
-* Helps detect accessibility issues early in the design phase
-
----
-
-## Summary and Architectural Fit
-
-The selected technologies align with the layered client-server architecture of the system. Kotlin and Android Jetpack Compose provide a modern and maintainable foundation for the mobile application. Retrofit enables structured communication with backend services, while testing frameworks such as JUnit4 and Espresso ensure system reliability.
-
-Quality assurance tools like JaCoCo and SonarQube support continuous monitoring of test coverage and code quality. Finally, Figma and Draw.io enable collaborative design and architectural documentation throughout the development process.
-
-Together, these technologies provide a balanced solution that supports scalability, maintainability, accessibility, and efficient development for the campus navigation application.
+The selected technologies were chosen based on developer familiarity, quality of documentation, frequency of updates, security considerations, and ease of integration with the Android development ecosystem. Each selected library provides strong community support and improves development efficiency while ensuring the maintainability and scalability of the system.
