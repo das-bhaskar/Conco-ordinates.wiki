@@ -1,8 +1,8 @@
 # 8. Code Review Report – Release 2
 
-For Release 2, the team conducted structured code reviews through GitHub Pull Requests. Code reviews were used to identify potential bugs, detect incorrect API usage, improve code readability, and enforce good programming practices. Each pull request was reviewed by at least one other team member before being merged into the main branch.
+During Release 2, the team conducted structured code reviews using GitHub Pull Requests before merging changes into the main branch. Code reviews focused on identifying potential defects, improving code readability, enforcing architectural consistency, and ensuring proper use of APIs and project conventions. Reviewers made comments directly on modified source code lines within the pull requests and suggested improvements when necessary.
 
-The following section highlights the five pull requests with the most extensive code review discussions during Release 2.
+The following section summarizes the **five pull requests that contained the most extensive and meaningful code review discussions during Release 2.** Each subsection describes the issues raised during the review process and explains how those issues were resolved before the pull request was merged.
 
 ---
 
@@ -12,33 +12,33 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/181
 
 ### Overview
-This pull request improved the event map functionality by adding dynamic event markers and refining the rendering of event locations on the map interface.
+This pull request enhanced the event map functionality by introducing dynamic event markers and improving how event locations are rendered within the map interface.
 
-### Issues Identified During Code Review
+## Issues Identified During Code Review
 
-**Long Function Complexity**
+**Function Complexity**
 
-During the code review, reviewers pointed out that the function responsible for loading map events was too long and mixed multiple responsibilities.
+During the review process, reviewers observed that the function responsible for loading event data and rendering markers on the map contained multiple responsibilities and had grown too large. This made the code harder to read and maintain.
 
-Suggested improvement:
-Split the function into smaller helper methods responsible for separate tasks such as retrieving event data and rendering map markers.
+**Variable Naming**
 
-Resolution:
-The logic was refactored into smaller helper methods responsible for retrieving event data and rendering markers on the map.
+Reviewers also pointed out that several variable names were overly generic and did not clearly communicate their purpose.
 
-**Poor Variable Naming**
+### Resolution
 
-Several variable names were considered unclear and did not accurately describe their purpose.
+To address these concerns, the implementation was refactored by splitting the large function into smaller helper methods responsible for separate tasks such as retrieving event data and rendering markers. This improved separation of concerns and made the code easier to maintain.
 
-Suggested improvement:
-Rename generic variables with more descriptive names such as:
+Additionally, unclear variable names were replaced with more descriptive identifiers such as:
 
-- eventLocation
-- mapMarker
-- eventCoordinates
+- `eventLocation`
+- `mapMarker`
+- `eventCoordinates`
 
-Resolution:
-Variable names were updated to improve readability and maintain consistency with the project’s domain model.
+These changes improved code readability and ensured consistency with the project's domain model.
+
+### Code Review Participation
+
+Multiple team members participated in reviewing this pull request. Review comments focused on improving readability, maintainability, and adherence to coding standards before approving the merge.
 
 ---
 
@@ -48,29 +48,27 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/261
 
 ### Overview
-This pull request improved navigation between different screens in the application and refined the user interface interaction flow.
+This pull request improved navigation between application screens and refined the interaction flow within the user interface.
 
-### Issues Identified During Code Review
+## Issues Identified During Code Review
 
-**Navigation Logic in UI Layer**
+**Navigation Logic in UI Components**
 
-The initial implementation placed navigation logic directly in the UI components.
-
-Suggested improvement:
-Move navigation handling to a dedicated navigation controller to maintain proper separation of concerns.
-
-Resolution:
-Navigation logic was moved into a separate navigation controller class, improving architecture and maintainability.
+Reviewers noted that navigation logic was implemented directly inside UI components. This approach violated separation of concerns and could make future maintenance more difficult.
 
 **Hardcoded Strings**
 
-Several user interface strings were hardcoded directly in the source code.
+Several user-facing messages were hardcoded directly in the code rather than being stored in Android resource files.
 
-Suggested improvement:
-Move user-facing text into Android resource files.
+### Resolution
 
-Resolution:
-Hardcoded strings were moved into the strings.xml resource file to improve maintainability and support future localization.
+The navigation logic was moved into a dedicated navigation controller, improving the architecture by separating UI presentation from navigation logic.
+
+In addition, all hardcoded user interface text was moved into the `strings.xml` resource file. This change improves maintainability and enables future localization support.
+
+### Code Review Participation
+
+This pull request was reviewed by multiple team members who provided feedback regarding architectural structure and code organization before approving the merge.
 
 ---
 
@@ -80,29 +78,27 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/267
 
 ### Overview
-This pull request introduced search functionality allowing users to search for campus events and locations.
+This pull request implemented the search functionality that allows users to search for campus events and locations.
 
-### Issues Identified During Code Review
+## Issues Identified During Code Review
 
-**Inefficient Filtering Logic**
+**Inefficient Filtering Implementation**
 
-The search implementation filtered the entire list of events every time the user typed a character.
-
-Suggested improvement:
-Introduce input debouncing to limit how often the filtering logic runs.
-
-Resolution:
-A debounce mechanism was implemented to reduce unnecessary filtering operations and improve performance.
+During code review, team members identified that the search implementation filtered the full list of events every time a character was entered by the user. This approach could lead to performance issues when processing larger datasets.
 
 **Code Duplication**
 
-Reviewers noticed that event filtering logic was duplicated across multiple classes.
+Reviewers also discovered duplicated filtering logic across multiple classes.
 
-Suggested improvement:
-Extract filtering logic into a shared utility method.
+### Resolution
 
-Resolution:
-Filtering logic was moved into a reusable helper function to reduce duplication and simplify maintenance.
+To improve performance, a debounce mechanism was introduced so that filtering operations occur less frequently while the user types.
+
+Additionally, the duplicated filtering logic was extracted into a reusable helper function. This reduced code duplication and simplified future maintenance.
+
+### Code Review Participation
+
+Several team members participated in the review process and suggested improvements to the filtering logic and structure before approving the pull request.
 
 ---
 
@@ -112,29 +108,27 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/167
 
 ### Overview
-This pull request implemented the ability for users to save favorite campus locations and events.
+This pull request implemented functionality allowing users to mark and manage favorite campus locations and events.
 
-### Issues Identified During Code Review
+## Issues Identified During Code Review
 
-**Architecture Violation**
+**Violation of Repository Architecture**
 
-The initial implementation accessed the database directly from UI classes.
-
-Suggested improvement:
-Follow the repository architecture pattern and move database operations to the repository layer.
-
-Resolution:
-Database access logic was moved into the LocationRepository class to maintain proper architectural separation.
+Reviewers identified that database operations were being performed directly within UI classes. This violated the repository architecture used in the project.
 
 **Missing Error Handling**
 
-The code did not properly handle possible failures during database write operations.
+The code did not include sufficient handling for potential failures during database write operations.
 
-Suggested improvement:
-Add error handling to prevent potential application crashes.
+### Resolution
 
-Resolution:
-Exception handling and validation checks were added around database operations.
+Database operations were moved to the `LocationRepository` class to maintain proper architectural layering and separation of responsibilities.
+
+Additional error handling mechanisms were implemented to ensure that database failures would not cause application crashes.
+
+### Code Review Participation
+
+The pull request was reviewed by multiple team members who provided feedback regarding architectural design and error handling before approving the merge.
 
 ---
 
@@ -144,40 +138,30 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/150
 
 ### Overview
-This pull request expanded the project’s unit test suite to improve reliability and validate map data processing.
+This pull request expanded the unit testing suite to improve test coverage and validate the processing of event and location data.
 
-### Issues Identified During Code Review
+## Issues Identified During Code Review
 
-**Missing Edge Case Tests**
+**Insufficient Edge Case Testing**
 
-The original unit tests did not cover certain edge cases such as empty event lists or invalid coordinates.
+Reviewers observed that several edge cases were not covered by the existing tests, including scenarios such as empty event lists and invalid coordinates.
 
-Suggested improvement:
-Add additional tests for edge cases.
+**Test Data Readability**
 
-Resolution:
-Additional unit tests were implemented to verify these scenarios.
+Mock test data used in the unit tests was difficult to interpret and maintain.
 
-**Poor Readability of Mock Data**
+### Resolution
 
-Mock data used in tests was difficult to understand.
+Additional test cases were implemented to cover the missing edge scenarios. Mock data was also reorganized into clearer and reusable test fixtures, improving readability and maintainability of the test suite.
 
-Suggested improvement:
-Organize mock data into reusable test fixtures.
+### Code Review Participation
 
-Resolution:
-Mock data structures were reorganized into clearer reusable fixtures, improving test readability.
+Team members reviewed the added tests and provided suggestions to improve clarity and coverage before the pull request was merged.
 
 ---
 
-## Team Participation in Code Reviews
+## Team Collaboration in Code Reviews
 
-All team members participated in the code review process during Release 2. Each pull request was reviewed by at least one additional team member before merging. Code review discussions focused on:
+All team members actively participated in the code review process during Release 2. Each pull request was reviewed by at least one additional team member before merging. The team used code reviews to identify potential bugs, improve code quality, ensure adherence to architectural patterns, and maintain consistent coding standards throughout the project.
 
-- identifying potential bugs
-- improving code readability
-- enforcing architectural patterns
-- reducing code duplication
-- improving test coverage
-
-This collaborative review process helped ensure that new features integrated into the system maintain a high level of code quality.
+This collaborative review process significantly improved the reliability, readability, and maintainability of the project’s codebase.
