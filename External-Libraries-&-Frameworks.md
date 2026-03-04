@@ -2,104 +2,227 @@
 
 ---
 
-## Frontend / Mobile Platform
+## Programming Language
 
-### Android SDK (Jetpack)
-
-**Expected Role in the System Architecture:**
-The primary mobile platform and framework for the mobile (Presentation Layer) client, including UI, navigation flows, background processing, etc.
-
-**Key Capabilities for This Project:**
-
-* Interactive maps and navigation UI
-* Navigation of UI from search to directions to favorites
-* Integration of outdoor routing via Google Maps APIs
-* Background processing support (location updates, caching)
-
-**Advantages:**
-
-* Supported by Google with an expectation of longevity
-* Jetpack components (Navigation, View Model, Room, WorkManager) encourage/force good architectural separation
-* Superior speed and extensive integration with Android tools and APIs
-* Excellent documentation
-
-**Disadvantages:**
-
-* Some components are new and introduce a learning curve (e.g., Jetpack Compose)
-* Android-specific solution does not allow for rapid cross-platform use
-* Need to manage lifecycles carefully to avoid memory issues and inconsistencies
-
-**Accessibility Considerations:**
-
-* Native support for TalkBack (screen readers) and correct semantic UI component roles
-* Native tools to assess UI contrast, touch targets, and keyboard focus order
-* Accessibility-friendly navigation patterns for keyboard and assistive devices
-
----
-
-### Unity
+### Kotlin
 
 **Role in the System Architecture:**
 
-Potentially the mobile platform used for 3D indoor navigation.
+Kotlin is the primary programming language used to develop the Android mobile application. It is used across the presentation, application, and data layers of the system architecture.
 
 **Relevant Features for This Use Case:**
 
-* 3D building rendering capabilities
-* Cross-platform capabilities (e.g., Android, iPhone, desktop)
-* Supports AR/VR navigation features in the future
+* Modern and concise syntax
+* Null safety to reduce runtime errors
+* Full interoperability with Java libraries
+* Officially supported by Google for Android development
 
 **Advantages:**
 
-* Extensive immersive rendering features
-* Well-suited for future AR/VR mobile systems
-* Cross-platform system development capabilities
+* Reduces boilerplate code compared to Java
+* Strong type system and null safety improve reliability
+* Well supported by Android Studio and the Android ecosystem
+* Improves developer productivity and maintainability
 
 **Disadvantages:**
 
-* Overkill for a campus navigation aid application
-* Adds significant complexity and performance demand to the mobile platform
-* Lengthens development time considerably
-* Does not apply existing mobile UI accessibility support solutions
+* Learning curve for developers unfamiliar with Kotlin
+* Some older libraries are still primarily designed for Java
 
-Accessibility Considerations:
+---
 
-* Limited screen reader support; plugins are needed for basic functionality
-* Requires significant custom coding to facilitate screen reader accessibility
+## Frontend / Mobile Platform
+
+### Android SDK with Jetpack Compose
+
+**Expected Role in the System Architecture:**
+
+The Android SDK provides the core framework used to build the mobile application. Jetpack Compose is used as the declarative UI framework responsible for implementing the Presentation Layer of the system.
+
+**Key Capabilities for This Project:**
+
+* Declarative UI development using Jetpack Compose
+* Navigation between screens (search, directions, favorites)
+* Integration with Google Maps APIs for outdoor navigation
+* Background processing support for location updates and caching
+
+**Advantages:**
+
+* Official Android framework supported by Google
+* Jetpack components encourage modular architecture
+* Simplifies UI development through declarative design
+* Excellent documentation and tooling within Android Studio
+
+**Disadvantages:**
+
+* Jetpack Compose introduces a learning curve for developers
+* Android-specific solution does not support rapid cross-platform deployment
+* Requires careful lifecycle management to avoid state inconsistencies
+
+**Accessibility Considerations:**
+
+* Native support for TalkBack screen readers
+* Built-in accessibility guidelines for touch targets and contrast
+* Supports semantic UI roles to assist assistive technologies
+
+---
+
+### Unity (Evaluated but Not Selected)
+
+**Role in the System Architecture:**
+
+Unity was evaluated as a potential platform for implementing 3D indoor navigation features.
+
+**Relevant Features for This Use Case:**
+
+* 3D environment rendering
+* Cross-platform deployment capabilities
+* Potential for AR/VR navigation features
+
+**Advantages:**
+
+* Powerful rendering capabilities
+* Strong support for immersive visual environments
+* Cross-platform application development
+
+**Disadvantages:**
+
+* Provides capabilities beyond the scope of the current project
+* Introduces additional development complexity
+* Higher performance requirements for mobile devices
+* Limited native accessibility support
+
+**Accessibility Considerations:**
+
+* Limited support for screen readers
+* Requires custom implementation for accessibility features
 
 **Determination:**
 
-The program was assessed but was rejected due to scope, emphasis on accessibility, and development time constraints.
+Unity was evaluated but ultimately rejected due to scope limitations, accessibility concerns, and increased development complexity.
 
 ---
 
 ## Backend / Networking
 
-### Retrofit (An Android Networking Library)
+### Retrofit (Android Networking Library)
 
-Expected Role in the System Architecture:
-The library that handles networking for the mobile (Application Layer) client, interfacing with backend REST APIs.
+**Expected Role in the System Architecture:**
+
+Retrofit is used to handle networking communication between the mobile application and backend REST APIs. It enables structured and maintainable API integration within the Application Layer.
 
 **Relevant Features for This Use Case:**
 
-* Client communication with backend services and third-party map services
-* Typed requests/responses to minimize data transfer errors
-* Integration of various HTTP endpoint(s)
+* Communication with backend services and third-party APIs
+* Typed HTTP requests and responses
+* Integration with JSON serializers such as Gson or Moshi
 
 **Advantages:**
 
-* Easy-to-use abstraction of HTTP requests/responses
-* Reduces the repetitive processes of setting up networking code
-* Integrates seamlessly with JSON serializers and other Android arch components
-* Makes maintainable API access code
+* Simplifies HTTP networking implementation
+* Reduces repetitive networking boilerplate code
+* Provides maintainable API interface definitions
+* Integrates easily with Android architecture components
 
-## Disadvantages:
+**Disadvantages:**
 
-* Network operation only; other capabilities must rely on other libraries (e.g., caching, retries)
-* Error handling should be purposeful to improve user experience
+* Limited to networking operations
+* Additional libraries may be needed for caching or retry strategies
+* Requires proper error handling to ensure a good user experience
 
 **Accessibility Considerations:**
-* None directly; however, a well-defined API facilitates meaningful error handling displays to users in the UI
+
+* Indirect impact on accessibility through improved error messaging and system reliability
+
+---
+
+## Testing and Quality Assurance Tools
+
+### JUnit4
+
+**Role in the System Architecture:**
+
+JUnit4 is used for unit testing application logic to verify that individual components such as ViewModels, repositories, and utility classes function correctly in isolation.
+
+**Relevant Features for This Use Case:**
+
+* Automated testing of core application logic
+* Integration with Android Studio testing environment
+* Repeatable execution of unit tests during development
+
+**Advantages:**
+
+* Industry-standard testing framework
+* Lightweight and easy to integrate
+* Supports early detection of bugs during development
+
+**Disadvantages:**
+
+* Does not test user interface behavior
+* Requires additional frameworks for UI testing
+
+---
+
+### Espresso
+
+**Role in the System Architecture:**
+
+Espresso is used for end-to-end (E2E) testing of the Android application's user interface. It simulates real user interactions to validate navigation flows and UI functionality.
+
+**Relevant Features for This Use Case:**
+
+* Automated UI interaction testing
+* Validation of navigation flows
+* Integration with Android Studio testing tools
+
+**Advantages:**
+
+* Official Android UI testing framework
+* Reliable synchronization with UI threads
+* Allows realistic simulation of user interactions
+
+**Disadvantages:**
+
+* Tests can be slower than unit tests
+* Limited to Android platform UI testing
+
+---
+
+### JaCoCo
+
+**Role in the System Architecture:**
+
+JaCoCo is used to measure unit test coverage within the codebase. It provides metrics such as line coverage, branch coverage, and method coverage to evaluate testing effectiveness.
+
+**Advantages:**
+
+* Integrated with Gradle and Android Studio
+* Generates detailed coverage reports
+* Helps identify untested areas of the codebase
+
+**Disadvantages:**
+
+* High coverage percentages do not guarantee correct logic
+* Requires proper configuration within the build system
+
+---
+
+### SonarQube
+
+**Role in the System Architecture:**
+
+SonarQube is used for static code analysis and quality monitoring. It evaluates the codebase for potential bugs, security vulnerabilities, and maintainability issues.
+
+**Advantages:**
+
+* Continuous monitoring of code quality
+* Detects bugs, code smells, and security issues
+* Integrates with CI/CD pipelines
+
+**Disadvantages:**
+
+* Requires additional setup and configuration
+* May require a dedicated server or cloud service
 
 ---
 
@@ -108,19 +231,19 @@ The library that handles networking for the mobile (Application Layer) client, i
 ### Draw.io
 
 **Role in the Architecture Process:**
-Tool used to create domain models, component diagrams, ER diagrams, etc.
+
+Used to create architecture diagrams, domain models, and system design artifacts.
 
 **Advantages:**
 
-* Free to use
-* Can be quickly iterated upon
-* Cloud-based; a great collaboration tool for teams
-* Easy exportation into reports
+* Free and widely accessible
+* Supports collaborative design work
+* Easy export into documentation and reports
 
 **Disadvantages:**
 
-* No automatic synchronization with codebase  
-* Diagrams must be manually maintained as the system evolves
+* Diagrams must be manually maintained
+* No automatic synchronization with the codebase
 
 ---
 
@@ -128,27 +251,30 @@ Tool used to create domain models, component diagrams, ER diagrams, etc.
 
 **Role in the Design Process:**
 
-Used for sketching initial mockups and interaction workflows for usability testing
+Used to design high-fidelity UI prototypes and conduct usability testing before implementation.
 
 **Advantages:**
 
-* Enables real-time collaboration amongst multiple stakeholders
-* Usability testing with actual users improves design accuracy
-* Helps finalize previously agreed-upon UI components
-* Allows early identification of UI component consistency issues
+* Enables real-time collaboration
+* Supports clickable prototypes for usability testing
+* Helps identify UI consistency issues early
 
 **Disadvantages:**
 
-* Advanced collaboration features require fund allocation
-* Not directly linked to any artifact being implemented
+* Advanced collaboration features may require paid plans
+* Designs must still be implemented manually in code
 
 **Accessibility Considerations:**
 
-* Contains built-in contrast checking; tooling for detecting design flaws (e.g., consistent viewport dimension distribution, etc.)
-* Can identify potential accessibility flaws before coding begins
+* Built-in contrast checking tools
+* Helps detect accessibility issues early in the design phase
+
+---
 
 ## Summary and Architectural Fit
 
-The tools fit into the multi-tiered architecture of the implementation of this system, layered application-client architecture. Android Jetpack offers an excellent mobile application base that assures accessibility and maintainability, while Retrofit provides maintainable REST API access code. Figma and Draw.io encourage disciplined use of a design/architecture documentation process, making sure artifacts are iterated on correctly.
+The selected technologies align with the layered client-server architecture of the system. Kotlin and Android Jetpack Compose provide a modern and maintainable foundation for the mobile application. Retrofit enables structured communication with backend services, while testing frameworks such as JUnit4 and Espresso ensure system reliability.
 
-The assessment processes ensured proper architectural fit, development speed considerations, accessibility-supportive features, and manageable maintenance needs, all ensuring that this technology would fit the current needs of the project while being extendable and scalable.
+Quality assurance tools like JaCoCo and SonarQube support continuous monitoring of test coverage and code quality. Finally, Figma and Draw.io enable collaborative design and architectural documentation throughout the development process.
+
+Together, these technologies provide a balanced solution that supports scalability, maintainability, accessibility, and efficient development for the campus navigation application.
