@@ -34,6 +34,7 @@
 * [[Sprint 2 – Retrospective]]
 * [[Sprint 2 – Mockups & UI Updates]]
 * [[Release 1 –  Release 1 – Code Reviews]]
+* [[Sprint 1–2 – Testing Report]]
 
 ---
 
@@ -47,6 +48,7 @@
 * [[Sprint 4 – Mockups & UI Iterations]]
 * [[Sprint 3–4 – Testing Report]]
 * [[Sprint 3–4 – Quality & Refactoring]]
+* [[Sprint 3–4 – Testing Report]]
 
 ---
 
@@ -60,6 +62,7 @@
 * [[Sprint 6 – Mockups & UI Iterations]]
 * [[Sprint 5–6 – E2E Tests]]
 * [[Usability Testing Report]]
+* [[Sprint 5–6 – E2E Tests]]
 
 ---
 
