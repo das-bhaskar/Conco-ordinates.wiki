@@ -48,7 +48,6 @@
 * [[Sprint 4 – Mockups & UI Iterations]]
 * [[Sprint 3–4 – Testing Report]]
 * [[Sprint 3–4 – Quality & Refactoring]]
-* [[Sprint 3–4 – Testing Report]]
 * [[Release 2 –  Defect Tracking Report]]
 * [[Release 2 – Code Reviews]]
 
