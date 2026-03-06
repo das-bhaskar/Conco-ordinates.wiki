@@ -89,17 +89,36 @@ All user stories are available via the GitHub Issues page using the `user-story`
 https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Auser-story
 
 ---
-## Requirements Decision: Requirement 4 Selected over Requirement 3
+## Requirements Decision: Requirement 3 Selected over Requirement 4
 
-After reviewing the project scope, technical feasibility, and alignment with user needs, the team decided to proceed with **Requirement 4** instead of **Requirement 3**.
+For the **“Directions to My Next Class”** feature, two alternative implementation approaches were considered:
 
-### Rationale
-- Requirement 4 provides greater value to users by directly supporting the core navigation use cases of the system.
-- The implementation of Requirement 4 aligns better with the current architecture and available development resources.
-- Requirement 3 was deprioritized due to its higher complexity relative to its impact on primary user workflows.
+1. **Google Calendar Integration**
+2. **Concordia Open Data API Integration**
 
-### Impact
-- Sprint planning and feature implementation from Sprint 3 onward focus on Requirement 4.
-- UI mockups and backend services were adjusted to reflect this decision.
-- Requirement 3 may be reconsidered in a future iteration if time and resources permit.
+After evaluating both options, the team decided to proceed with **Google Calendar Integration (Option 3)**.
 
+### Reasons for Choosing Google Calendar
+
+**1. Personalized Scheduling**  
+Google Calendar reflects the user’s personal schedule. Students typically store their classes, labs, tutorials, and other commitments in their calendar. By integrating with Google Calendar, the application can determine the **next upcoming class based on the user’s actual schedule**.
+
+**2. Easier Retrieval of Upcoming Events**  
+The Google Calendar API provides built-in functionality to retrieve the **next upcoming event based on the current time**, which simplifies the process of identifying the next class.
+
+**3. Reduced Data Processing**  
+Using the Concordia Open Data API would require additional steps such as:
+- Retrieving course schedules
+- Determining the next class based on time
+
+Since Google Calendar already contains the user's finalized schedule, it reduces the amount of data processing required by the application.
+
+**4. Real-Time Updates**  
+Calendar events are maintained by the user and automatically updated. If a class time or location changes, the calendar event can be updated immediately, ensuring the application always uses **current scheduling information**.
+
+**5. User Control Over Calendars**  
+Users can choose which calendars to include (for example, a calendar containing only course events). This provides flexibility and allows the application to accurately determine the next class.
+
+### Conclusion
+
+Because Google Calendar provides **personalized schedules, simpler event retrieval, real-time updates, and reduced implementation complexity**, the team chose to integrate with the **Google Calendar API** to implement the **“Directions to My Next Class”** feature.
