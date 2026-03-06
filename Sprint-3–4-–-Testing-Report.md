@@ -322,12 +322,6 @@ The participants therefore represent users who may interact with the application
 
 # 6.5.4 Test Results
 
-Usability testing produced the following results:
-
-• Most users successfully completed map navigation tasks  
-• Some users required additional guidance when switching campuses  
-• Average task completion time: ____ seconds  
-
 ## Result for pilot usability testing
 
 | Metric | Result |
