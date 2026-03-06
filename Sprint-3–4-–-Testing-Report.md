@@ -299,118 +299,24 @@ The following usability metrics were used:
 | Metric | Description |
 |------|-------------|
 | Task Completion Time | Time required to complete a task |
-| Error Rate | Number of user mistakes |
-| Navigation Efficiency | Number of steps required to reach a goal |
+| Task success (pass/fail) | How many tasks the user managed to complete on his own |
 | User Satisfaction | User feedback rating |
 
 ---
 
 # 6.5.2 Tools
 
-During the development of the project, several tools were researched and evaluated to support software development, version control, testing, and continuous integration. The selection of tools was based on criteria such as ease of integration, compatibility with the Android development environment, team familiarity, and long-term maintainability.
+For the usability testing, the tools selected were Google Forms and Smartlook. Google Forms was chosen because we can easily make surveys with it. The survey generated was used to gather information about user satisfaction, perceived ease of use, and overall user experience. Here is the link to the survey for the pilot usability testing: https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=sharing&ouid=113467329524683037862
 
-### Version Control and Collaboration
+Smartlook was selected because it provides useful usability testing features such as session recording and heatmap visualization, which allow us to observe how users interact with the application. These recordings help identify potential usability issues such as repeated taps, navigation difficulties, or confusion when interacting with the interface.
+Several other usability testing tools were also considered during the research phase, but many of them require paid enterprise plans or are primarily designed for web applications. Smartlook was therefore selected because it offers the necessary features for usability analysis while remaining accessible for a student project.
 
-**Tools Considered**
-- GitHub
-- GitLab
-- Bitbucket
-
-**Evaluation**
-
-GitHub provides strong collaboration features such as pull requests, issue tracking, and integrated code reviews. GitLab also provides similar features, including built-in CI/CD pipelines. Bitbucket integrates well with Atlassian tools such as Jira.
-
-**Selected Tool: GitHub**
-
-GitHub was selected because it offers a well-established ecosystem for collaborative development, including pull requests, issue tracking, and code review capabilities. Additionally, the team was already familiar with GitHub workflows, which reduced onboarding time and allowed faster development.
-
----
-
-### Development Environment
-
-**Tools Considered**
-- Android Studio
-- IntelliJ IDEA
-- Visual Studio Code
-
-**Evaluation**
-
-Android Studio is the official development environment for Android applications and provides built-in support for Android SDKs, layout editors, debugging tools, and device emulators. IntelliJ IDEA offers strong Java and Kotlin support but lacks specialized Android development features. Visual Studio Code is lightweight but requires multiple extensions to support Android development.
-
-**Selected Tool: Android Studio**
-
-Android Studio was selected because it provides native support for Android development, built-in emulators, UI design tools, and seamless integration with Gradle build systems. These features significantly improve developer productivity.
-
----
-
-### Testing Framework
-
-**Tools Considered**
-- JUnit
-- TestNG
-- KotlinTest
-
-**Evaluation**
-
-JUnit is widely used for unit testing in Java and Kotlin projects and integrates well with Android Studio. TestNG provides additional configuration options but is less commonly used in Android development. KotlinTest offers Kotlin-specific features but has a smaller ecosystem.
-
-**Selected Tool: JUnit**
-
-JUnit was selected because it is the standard testing framework for Android applications and integrates seamlessly with Android Studio and Gradle. It also provides strong community support and extensive documentation.
-
----
-
-### Continuous Integration and Code Quality
-
-**Tools Considered**
-- GitHub Actions
-- Jenkins
-- CircleCI
-
-**Evaluation**
-
-GitHub Actions provides built-in continuous integration workflows directly within GitHub repositories. Jenkins is a powerful automation server but requires additional configuration and infrastructure maintenance. CircleCI offers similar CI capabilities but requires external configuration.
-
-**Selected Tool: GitHub Actions**
-
-GitHub Actions was selected because it integrates directly with the repository and allows automated builds, testing, and analysis without requiring additional infrastructure. This simplifies the continuous integration pipeline and improves development efficiency.
-
----
-
-### Code Quality and Coverage Tools
-
-**Tools Considered**
-- SonarQube
-- JaCoCo
-- CodeClimate
-
-**Evaluation**
-
-SonarQube provides advanced static analysis and code quality metrics. JaCoCo focuses specifically on code coverage measurement. CodeClimate offers automated code quality analysis but requires external integration.
-
-**Selected Tools: SonarQube and JaCoCo**
-
-SonarQube was selected for static code analysis and quality monitoring, while JaCoCo was chosen to measure code coverage for unit tests. These tools integrate well with the CI pipeline and provide detailed reports that help maintain high code quality.
-
----
-
-### Summary
-
-The selected tools provide a comprehensive environment for collaborative development, testing, and continuous integration. Their strong integration with Android development workflows and GitHub infrastructure allows the team to maintain high development efficiency and software quality throughout the project lifecycle.
 ---
 
 # 6.5.3 User Group Characteristics / Load Characteristics
 
-Usability testing participants represent the intended user group of the application.
-
-| Attribute | Description |
-|-----------|-------------|
-| Age Range | ____ |
-| Gender Distribution | ____ |
-| Technical Expertise | ____ |
-| Familiarity with campus | ____ |
-
-These characteristics ensure the participants closely resemble the **target end-users of the application**.
+The usability testing participants consisted mainly of individuals between 20 and 60 years old who are familiar with using smartphones and mobile applications. Although the application is primarily intended for university students, including participants with different age groups helps evaluate whether the interface is easy to use for a broader range of users.
+The participants therefore represent users who may interact with the application when navigating the campus.
 
 ---
 
