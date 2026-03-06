@@ -328,8 +328,33 @@ Usability testing produced the following results:
 • Some users required additional guidance when switching campuses  
 • Average task completion time: ____ seconds  
 
+## Result for pilot usability testing
+
+| Metric | Result |
+|------|------|
+| Number of participants | 2 |
+| Tasks evaluated for each participants | 7 |
+| Overall task success rate | 92.9% |
+| Average task completion time | ≈30 seconds |
+| Average user satisfaction (1–10) | 3.5 |
+
 Evidence screenshots:
-**INSERT FIGMA USABILITY REPORT**
+
+There we two recording made with two different user for the usability test, the two recording are the one who do no have a big red X on them.
+<img width="1917" height="507" alt="image" src="https://github.com/user-attachments/assets/f6a1af93-404b-4441-b982-3edd080976da" />
+
+This is the heatmap generated from the Pilot usability testing:
+
+<img width="261" height="571" alt="image" src="https://github.com/user-attachments/assets/8ef0ce95-8b77-40c1-8ab8-ec2da7c10db4" />
+
+
+Screenshot of first page of summary of pilot usability testing survey's answer
+<img width="1083" height="792" alt="image" src="https://github.com/user-attachments/assets/2326670e-6c7b-4cfd-beac-2287e80934a6" />
+
+Link to all the answer for the pilot usability testing: 
+https://docs.google.com/spreadsheets/d/12b8gEMC9CB0_pR_UOvmJVTnJ8B2DDGEE8hGQf2BKXmc/edit?usp=sharing
+
+
 ---
 
 # 6.5.5 Analysis and Actions
