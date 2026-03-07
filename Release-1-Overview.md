@@ -1,7 +1,7 @@
 # Release 1 Overview
 
 ## Objective
-(Extract release goal from Release Planning)
+To deliver a functional, high-fidelity mapping interface that distinguishes Concordia’s urban campus from the surrounding Montreal cityscape, providing users with seamless multi-campus awareness and building-level data through an accessible, mobile-responsive UI.
 
 ## Scope
 - Core campus map functionality
