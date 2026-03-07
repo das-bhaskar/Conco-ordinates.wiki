@@ -1,89 +1,62 @@
-## Usability Testing
+# Usability Testing
 
 Usability testing is conducted to evaluate how effectively users can interact with the application and complete core navigation and map-related tasks. The objective is to identify usability issues, assess user satisfaction, and gather feedback to guide future UI improvements.
 
 ---
 
-### Metrics
+# Metrics
 
-The following metrics will be used to evaluate usability:
+The following usability metrics were used:
 
-- **Task completion rate**  
-  Measures whether users are able to successfully complete assigned tasks such as switching campuses or finding a building.
-
-- **Time to complete a task**  
-  Measures how long it takes users to complete each task, indicating efficiency and ease of use.
-
-- **User errors and mis-clicks**  
-  Identifies incorrect actions, navigation mistakes, or failed attempts during task execution.
-
-- **User satisfaction score**  
-  Collected through post-test survey questions to evaluate perceived ease of use and overall experience.
-
-- **Qualitative feedback**  
-  Open-ended survey responses and observations used to identify usability pain points and improvement opportunities.
+| Metric | Description |
+|------|-------------|
+| Task Completion Time | Time required to complete a task |
+| Task success (pass/fail) | How many tasks the user managed to complete on his own |
+| User Satisfaction | User feedback rating |
 
 ---
 
-### Tools
+# Tools
 
-The following tools are selected for usability testing:
+For the usability testing, the tools selected were Google Forms and Smartlook. Google Forms was chosen because we can easily make surveys with it. The survey generated was used to gather information about user satisfaction, perceived ease of use, and overall user experience. Here is the link to the survey for the pilot usability testing: https://docs.google.com/forms/d/e/1FAIpQLScLPpaOVhBwPI525HucGDm-aVkg0JOhLYrTnn_lhnom5qB3YA/viewform?usp=sharing&ouid=113467329524683037862
 
-- **Google Forms**  
-  Used to design and distribute the usability testing survey. Google Forms was chosen due to its ease of use, accessibility, and ability to collect both quantitative and qualitative feedback efficiently. Here is the link to the Google Forms: https://forms.gle/JM3BnzzqG3S4jyym6
-
-- **Task scenarios**  
-  Predefined tasks such as *“switch campus”*, *“find a university building”*, and *“create a route between two locations”* are used to evaluate real user interaction with the app.
-
-- **Screen recording and observation**  
-  Screen recording allows direct observation of user behavior during task execution, helping identify navigation issues, confusion points, and interaction errors.
-
-- **Firebase Analytics**  
-  Firebase Analytics will be used as the primary in-app analytics tool to track user interactions and navigation behavior. It allows the collection of event-based data such as screen views, button clicks, feature usage, and task progression (e.g., campus switching, building selection, route creation). Firebase Analytics was selected due to its seamless integration with native Android applications, real-time event tracking, and free-tier availability, making it suitable for an academic project.
-
-- **Firebase Crashlytics**  
-  Firebase Crashlytics will be used to monitor application stability by detecting crashes and runtime errors that may occur during usability testing. Identifying crashes and performance issues helps distinguish usability problems from technical failures that could negatively impact user experience.
-
-- **Potential additional analytics tools (optional)**  
-  Depending on project scope and feasibility, additional analytics tools such as heatmap or user behavior tracking solutions may be considered to further analyze interaction patterns. These tools would be used only if they are compatible with native Android applications and align with project constraints.
+Smartlook was selected because it provides useful usability testing features such as session recording and heatmap visualization, which allow us to observe how users interact with the application. These recordings help identify potential usability issues such as repeated taps, navigation difficulties, or confusion when interacting with the interface.
+Several other usability testing tools were also considered during the research phase, but many of them require paid enterprise plans or are primarily designed for web applications. Smartlook was therefore selected because it offers the necessary features for usability analysis while remaining accessible for a student project.
 
 ---
 
-### User Group Characteristics / Load Characteristics
+# User Group Characteristics / Load Characteristics
 
-The usability testing will be conducted with users who have characteristics similar to the intended end-users of the application.
-
-- **Age range:** 18–30  
-- **Gender:** Mixed  
-- **Technical expertise:** Basic to intermediate smartphone usage  
-- **Profile:** University students familiar with campus navigation and mobile applications  
-
-Although test users may not exactly represent all end-users, their characteristics closely match the target audience, making the results representative and relevant.
+The usability testing participants consisted mainly of individuals between 20 and 60 years old who are familiar with using smartphones and mobile applications. Although the application is primarily intended for university students, including participants with different age groups helps evaluate whether the interface is easy to use for a broader range of users.
+The participants therefore represent users who may interact with the application when navigating the campus.
 
 ---
 
-### Test Results
+# Test Results
 
-At the current stage, usability testing has not yet been conducted.
+## Result for pilot usability testing
 
-In a future release, the selected tools will generate results such as:
-- Task completion times
-- Error rates and mis-clicks
-- Engagement metrics
-- User satisfaction survey results
+| Metric | Result |
+|------|------|
+| Number of participants | 2 |
+| Tasks evaluated for each participants | 7 |
+| Overall task success rate | 92.9% |
+| Average task completion time | ≈30 seconds |
+| Average user satisfaction (1–10) | 3.5 |
 
-In **Release #3**, these results will be documented and compared against updated UI versions after improvements have been implemented.
+Evidence screenshots:
 
----
+There we two recording made with two different user for the usability test, the two recording are the one who do no have a big red X on them.
+<img width="1917" height="507" alt="image" src="https://github.com/user-attachments/assets/f6a1af93-404b-4441-b982-3edd080976da" />
 
-### Analysis and Actions
+This is the heatmap generated from the Pilot usability testing:
 
-Usability testing is currently under construction and will be performed in a later phase of the project.
+<img width="261" height="571" alt="image" src="https://github.com/user-attachments/assets/8ef0ce95-8b77-40c1-8ab8-ec2da7c10db4" />
 
-Once the test results are available, the data will be analyzed to:
-- Identify recurring usability issues
-- Detect navigation and interaction bottlenecks
-- Evaluate user satisfaction and perceived ease of use
 
-Based on the analysis, specific UI improvements will be proposed and implemented.  
-In **Release #3**, pull requests corresponding to these UI improvements will be included, along with a comparison between pre- and post-improvement usability results.
+Screenshot of first page of summary of pilot usability testing survey's answer
+<img width="1083" height="792" alt="image" src="https://github.com/user-attachments/assets/2326670e-6c7b-4cfd-beac-2287e80934a6" />
+
+Link to all the answer for the pilot usability testing: 
+https://docs.google.com/spreadsheets/d/12b8gEMC9CB0_pR_UOvmJVTnJ8B2DDGEE8hGQf2BKXmc/edit?usp=sharing
+
