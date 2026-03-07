@@ -52,7 +52,7 @@ Sprint 2 marked the team's first full delivery cycle and established structured 
 - CI checks required successful execution before merging.
 
 
-## 📊 Sprint 2 User Stories
+## Sprint 2 User Stories
 
 | Story ID | User Story | Story Points | Status |
 |----------|------------|--------------|--------|
@@ -67,7 +67,7 @@ Sprint 2 marked the team's first full delivery cycle and established structured 
 
 ---
 
-## 🚀 Sprint 2 Velocity
+## Sprint 2 Velocity
 
 **Total Completed Story Points: 21**
 
@@ -75,7 +75,7 @@ US-1.6 (8 points) was reprioritized to Sprint 3 due to integration complexity.
 
 ---
 
-## 📉 Sprint 2 Burndown Chart
+## Sprint 2 Burndown Chart
 
 <img width="767" height="614" alt="Sprint 2 Burndown" src="https://github.com/user-attachments/assets/ff5010cc-d65f-472e-815c-d4bb89b3a79f" />
 
@@ -100,13 +100,13 @@ Full automated E2E testing was not implemented; validation was conducted manuall
 
 ---
 
-## 📌 Stories Pushed to Sprint 3
+## Stories Pushed to Sprint 3
 
 - **US-1.6 – Display Building Information**
 
 ---
 
-## 🔧 Process Improvements
+## Process Improvements
 
 - Stronger board discipline compared to Sprint 1.
 - Better PR review discussions.
@@ -115,6 +115,6 @@ Full automated E2E testing was not implemented; validation was conducted manuall
 
 ---
 
-## ✅ Sprint Outcome
+## Sprint Outcome
 
 Sprint 2 successfully delivered the core campus navigation features and transitioned the team into structured development practices. While one story was deferred, the sprint strengthened estimation accuracy, code review discipline, and testing awareness, laying a stable foundation for Sprint 3.
