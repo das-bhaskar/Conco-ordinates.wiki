@@ -43,3 +43,13 @@ During Sprint 1, the team focused on setting up the project foundation, includin
 ## Conclusion
 
 Overall, Sprint 1 was successful in establishing the foundation of the project, including documentation, planning, and initial technical decisions. While there were some coordination and time management challenges, the team identified clear improvements to strengthen collaboration, organization, and efficiency in future sprints.
+
+
+---
+
+### Additional Documentation
+
+The full retrospective responses from all team members are available in the following document:
+
+🔗 **Google Doc:**  
+https://docs.google.com/document/d/1Tk_XBFFS0gqoPTUoq4JmUjJfzg8Zo6R31dKhdRdu_GQ/edit?usp=sharing
