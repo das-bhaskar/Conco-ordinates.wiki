@@ -2,7 +2,6 @@
 * [[Home]]
 * [[Introduction]]
 * [[Requirements (Backlog & User Stories)]]
-* [[Rules & Team Conventions]]
 
 ---
 
