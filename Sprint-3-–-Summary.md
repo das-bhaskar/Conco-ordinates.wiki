@@ -1,13 +1,13 @@
 # Sprint 3 (Feb 9 – Feb 22)
 
 
-## 🎯 Sprint Goal
+## Sprint Goal
 
 Deliver the administrative and scheduling features defined in the Sprint 3 backlog, improve system stability through increased test coverage, and reduce technical debt through structured refactoring.
 
 ---
 
-## 📌 Scope
+## Scope
 
 - Implementation of Sprint 3 backlog user stories.
 - Refinement of previously delivered features based on feedback.
@@ -17,7 +17,53 @@ Deliver the administrative and scheduling features defined in the Sprint 3 backl
 
 ---
 
-## 📉 Sprint 3 Burndown Chart
+## Sprint 3 Summary
+
+Sprint 3 focused on continuing the implementation of core application features while improving the overall architecture and testing infrastructure of the project. The team initially planned to implement several new features related to navigation, building and floor selection, and user interface improvements.
+
+During development, the team encountered significant challenges with the existing UI implementation that was based on **XML layouts**. The XML-based approach created difficulties in **testing, maintainability, and scalability**, particularly when attempting to implement automated UI tests and extend the application’s interface. In addition, XML layouts are considered part of the **legacy Android UI system**, which made it harder to adopt modern development practices.
+
+After discussing the issue with the team and evaluating alternatives, the decision was made to **refactor the entire UI layer of the application and migrate it to Jetpack Compose**, Android’s modern declarative UI framework. This change required a substantial restructuring of the project and resulted in significant modifications to the existing source code.
+
+Because of this major refactoring effort, many of the planned user stories for this sprint could not be completed within the sprint timeframe and were pushed to the next sprint. However, this architectural change is expected to greatly improve the **maintainability, testing capability, and long-term scalability** of the project.
+
+During this sprint, the team also worked on:
+- Writing and expanding **unit tests** for implemented components.
+- Submitting feature implementations through **Pull Requests** and conducting peer code reviews.
+- Investigating **design patterns** that could improve the architecture of the application.
+- Preparing **UI mockups for Sprint 4 features** and gathering feedback from the product owner.
+- Expanding the testing infrastructure to support **automated system/UI testing** and reporting bugs through GitHub issues.
+- Planning the next sprint and organizing tasks in **GitHub Projects**.
+
+The team concluded the sprint with a retrospective and discussed improvements for the next sprint, including better time allocation for architectural decisions and earlier evaluation of framework choices.
+
+---
+
+### Sprint 3 User Stories
+
+| User Story ID | Description | Story Points | Status |
+|---------------|-------------|-------------|--------|
+| US-1.6 | Show Building Information | 8 | Completed |
+| US-2.1 | Building Selection for Routing | 5 | Completed |
+| US-2.2 | Use current location as start | 3 | Completed |
+| US-2.3 | Show outdoor directions on the map | 5 | Pushed to Sprint 4 |
+| US-2.4 | Inter-Campus Navigation | 3 | Pushed to Sprint 4 |
+| US-2.5 | Support multiple transportation methods | 7 | Pushed to Sprint 4 |
+| US-2.6 | Support Concordia Shuttle Service | 3 | Pushed to Sprint 4 |
+| US-2.7 | Determine Concordia Shuttle Availability | 3 | Pushed to Sprint 4 |
+| US-2.8 | Determine nearest shuttle stop | 4 | Pushed to Sprint 4 |
+| **Total Planned** |  | **41** |  |
+| **Completed** |  | **16** |  |
+
+---
+
+### Project Velocity after Sprint 3
+
+Project velocity after Sprint 3: **16**
+
+(16 story points were completed during this sprint. Several planned stories were **pushed to Sprint 4** due to the large refactoring effort required to migrate the UI layer from XML layouts to **Jetpack Compose**.)
+
+## Sprint 3 Burndown Chart
 
 <img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
 
