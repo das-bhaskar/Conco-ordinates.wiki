@@ -44,3 +44,10 @@ Sprint 2 focused on implementing core features of the application and preparing 
 
 - **Stronger Mid-Sprint Checkpoints**
   Introduce a progress review halfway through the sprint to identify risks early.
+
+### Additional Documentation
+
+The full retrospective responses from all team members are available in the following document:
+
+🔗 **Google Doc:**  
+https://docs.google.com/document/d/1RlNqM6xMeEAwpEcEQwyUBti7-zTzjFAaQX3WWxo_k-Q/edit?usp=sharing
