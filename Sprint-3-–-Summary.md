@@ -30,16 +30,6 @@ After discussing the issue with the team and evaluating alternatives, the decisi
 
 Because of this major refactoring effort, many of the planned user stories for this sprint could not be completed within the sprint timeframe and were pushed to the next sprint. However, this architectural change is expected to greatly improve the **maintainability, testing capability, and long-term scalability** of the project.
 
-During this sprint, the team also worked on:
-- Writing and expanding **unit tests** for implemented components.
-- Submitting feature implementations through **Pull Requests** and conducting peer code reviews.
-- Investigating **design patterns** that could improve the architecture of the application.
-- Preparing **UI mockups for Sprint 4 features** and gathering feedback from the product owner.
-- Expanding the testing infrastructure to support **automated system/UI testing** and reporting bugs through GitHub issues.
-- Planning the next sprint and organizing tasks in **GitHub Projects**.
-
-The team concluded the sprint with a retrospective and discussed improvements for the next sprint, including better time allocation for architectural decisions and earlier evaluation of framework choices.
-
 ---
 
 ### Sprint 3 User Stories
