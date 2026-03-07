@@ -92,13 +92,6 @@ This migration required **rewriting a large portion of the existing UI code**, s
 
 Because burndown charts typically track the completion of **user stories or story points**, this refactoring work did not significantly reduce the remaining story points in the sprint backlog. Consequently, the burndown chart appears relatively flat.
 
-Although this impacted the visible progress for the sprint, the refactoring provides several long-term benefits:
-- Improved **code maintainability**
-- Better **support for automated UI testing**
-- A **modern architecture** aligned with current Android development practices
-- Faster feature implementation in future sprints
-
-This architectural improvement establishes a stronger foundation for the remainder of the project and will allow the team to complete future user stories more efficiently.
 
 ---
 
