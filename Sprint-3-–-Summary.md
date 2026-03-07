@@ -1,6 +1,5 @@
 # Sprint 3 (Feb 9 – Feb 22)
 
----
 
 ## 🎯 Sprint Goal
 
