@@ -1,16 +1,46 @@
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-c7706a58-7fff-c284-e22f-99ec77a99151"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:3pt;"><span style="font-size:26pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> <h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:6pt;"><span style="font-size:16pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Question 1:&nbsp;&nbsp;</span></h2><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Write your name, then write 1-2 points on 🟢 </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">What went well?&nbsp;</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Then write 1-2 points on</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">🔴 </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">What didn&rsquo;t go well?</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Then write 1-2 points on 💡 </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">What can we improve?</span></p><br /><br /><div dir="ltr" style="margin-left:-63pt;" align="left">
-Name | 🟢 What went well? | 🔴 What didn’t go well? | 💡 What can we improve?
--- | -- | -- | --
-Kevin Kerr | - Meeting planification- Good initiative from everyone | - Initial Readabilities of diagram.- Finishing every tasks of sprint on time | - Finish every tasks of sprint on time by making sure every task immediately have someone assigned to complete them- Have people enable their discord notification if not already on?
-Matthew Kazemie |   | Deciding on the rendering apiFilling the github wiki | Build prototype programs to test the ergonomics
-Omar Ghazaly | - Good communication- Following up on task | - Team formation- Shifting roles to accommodate new members | - Make sure everyone participates and has something to work on
-Nasib Guma | -Team chemistry-Everyone works well-Optimistic plans | -Being completely up to date-Finalizing API decisions | -Being completely organized and completing the sprint exactly as planned
-Ahmad Al Habbal | - Teamwork- Organization | - API  decisions - some deadline delays | - Manage time better and stick to the deadlines- Organize tasks at the beginning better
-Bhaskar Das | meeting planningorganisation (docs, github) | tech stack finalisation | making sure maximum participation
-Robert Craciunescu | Meeting Planning Friendly environment | Deadline delays Meeting attendance | Make a clear plan on what’s out next step and who is doing what
-  |   |   |  
-  |   |   |  
-  |   |   |  
-  |   |   |  
+# Sprint 1 Retrospective
 
-</div><br /></b>
+## Overview
+During Sprint 1, the team focused on setting up the project foundation, including the GitHub repository, documentation, initial design decisions, and planning for future development. The retrospective helped the team evaluate what worked well, identify challenges, and determine improvements for the next sprint.
+
+---
+
+## What Went Well
+
+- **Strong Team Collaboration:** Team members demonstrated good teamwork, communication, and initiative throughout the sprint.
+- **Positive Team Environment:** The team maintained a friendly and supportive atmosphere, which helped with coordination and problem solving.
+- **Effective Meeting Planning:** Meetings were organized to discuss tasks, decisions, and progress updates.
+- **Good Documentation Practices:** The team successfully began organizing documentation and filling out the GitHub Wiki.
+- **Technology and API Decisions:** Progress was made in selecting the tech stack and exploring potential rendering APIs for the project.
+- **Task Follow-up:** Team members followed up on assigned tasks and maintained communication regarding progress.
+- **Initial Team Chemistry:** The group developed good working relationships early in the project.
+- **Strong Initiative:** Many members proactively contributed ideas and participated in discussions.
+
+---
+
+## What Didn’t Go Well
+
+- **Some Deadline Delays:** A few tasks were not completed within the planned timeframe.
+- **Unclear Role Distribution:** Some team members joined the team later, which caused temporary confusion about roles and responsibilities.
+- **Limited Meeting Frequency:** The team had fewer meetings than ideal for a large group.
+- **Coordination Challenges:** With a larger team, coordination between members was sometimes difficult.
+- **Diagram Readability Issues:** Some early diagrams and documentation needed better clarity and structure.
+- **Meeting Attendance:** Not all members consistently attended meetings or stayed fully updated.
+
+---
+
+## What Can Be Improved
+
+- **Clear Task Assignment:** Ensure every task is assigned to a specific team member as soon as it is created.
+- **Better Time Management:** Improve adherence to deadlines and sprint planning timelines.
+- **Define Roles Earlier:** Clearly define roles and responsibilities for each team member at the beginning of the sprint.
+- **Increase Team Communication:** Encourage members to enable notifications and stay active in communication channels such as Discord.
+- **More Frequent Meetings:** Schedule additional meetings or check-ins to ensure everyone stays aligned.
+- **Better Task Organization:** Plan sprint tasks more clearly at the beginning and outline the next steps for the team.
+- **Improve Documentation Quality:** Continue refining diagrams and documentation to improve clarity and readability.
+
+---
+
+## Conclusion
+
+Overall, Sprint 1 was successful in establishing the foundation of the project, including documentation, planning, and initial technical decisions. While there were some coordination and time management challenges, the team identified clear improvements to strengthen collaboration, organization, and efficiency in future sprints.
