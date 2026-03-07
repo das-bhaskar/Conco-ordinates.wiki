@@ -53,30 +53,6 @@ Sprint 1 successfully established a strong planning and design foundation for th
 
 ---
 
-## Stories Pushed Back
-
-- **US-1.6 – Show Building Information**
-  Status in Sprint 2: **Partially completed** (UI/data wiring started, remaining integration + refinement moved to Sprint 3).
-  Reason: Underestimated integration complexity and time constraints.  [oai_citation:2‡GitHub](https://github.com/das-bhaskar/Conco-ordinates/wiki/Sprint-2-%E2%80%93-Summary)
-
----
-
-## 🔗 Traceability (Backlog → Issues → PRs)
-
-This section links each Sprint 1 user story to its corresponding GitHub Issue and Pull Request(s), ensuring full traceability between backlog planning and implementation.
-
-
-| User Story | GitHub Issue | Pull Request(s) | Notes |
-|------------|--------------|----------------|-------|
-| [US-1.1 – Campus Map Initialization](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Initial map view loading |
-| [US-1.2 – Display Map Markers](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Marker visualization on map |
-| [US-1.3 – Basic Navigation View](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Navigation UI layout |
-| [Tech Setup – CI and Build](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Project setup and CI |
-
-All pull requests were reviewed and merged following team conventions and linked directly to their corresponding issues.
-
----
-
 ## Action Plan for Sprint 2
 
 - Continue daily scrums (standing up to keep them concise).
