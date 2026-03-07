@@ -12,8 +12,11 @@ Deliver the administrative and scheduling features defined in the Sprint 3 backl
 - Implementation of Sprint 3 backlog user stories.
 - Refinement of previously delivered features based on feedback.
 - Targeted refactoring to improve maintainability.
-- CI enforcement and increased test coverage.
+- Increase test coverage by adding unit tests.
 - Preparation of UI mockups for Sprint 4.
+- Have automated System/UI tests for all implemented features.
+- Investigate potential design patterns that could be used in the project.
+- Investigate about conducting usability testing.
 
 ---
 
