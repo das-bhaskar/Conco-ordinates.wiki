@@ -25,7 +25,6 @@ During Sprint 1, the team focused on setting up the project foundation, includin
 - **Limited Meeting Frequency:** The team had fewer meetings than ideal for a large group.
 - **Coordination Challenges:** With a larger team, coordination between members was sometimes difficult.
 - **Diagram Readability Issues:** Some early diagrams and documentation needed better clarity and structure.
-- **Meeting Attendance:** Not all members consistently attended meetings or stayed fully updated.
 
 ---
 
