@@ -20,7 +20,7 @@ Testing is performed using the following tools:
 | Unit Testing | JUnit4 |
 | End-to-End Testing | Espresso |
 | Code Coverage | JaCoCo / SonarQube |
-| Usability Testing | Figma |
+| Usability Testing | Smartlook and Google Form |
 
 ---
 
@@ -286,9 +286,7 @@ Responsible Team Member(s):
 
 # 6.5 Usability Testing
 
-Usability testing evaluates how easily users can interact with the application interface.
-
-For this project, usability testing was performed using **Figma prototypes** and direct user observation.
+Usability testing is conducted to evaluate how effectively users can interact with the application and complete core navigation and map-related tasks. The objective is to identify usability issues, assess user satisfaction, and gather feedback to guide future UI improvements.
 
 ---
 
