@@ -9,7 +9,6 @@
 * [[Architecture Overview]]
 * [[Domain Model]]
 * [[Component Diagram]]
-* [[ER Diagram]]
 * [[Class Diagram]]
 * [[Design Patterns]]
 * [[External Libraries & Frameworks]]
