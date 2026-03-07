@@ -1,14 +1,13 @@
 # Sprint 2 (Jan 26 – Feb 8)
 
----
 
-## 🎯 Sprint Goal
+## Sprint Goal
 
 Deliver the core campus navigation features defined in the Sprint 2 backlog and transition the project from planning into stable feature implementation with structured testing and review processes.
 
 ---
 
-## 📌 Scope
+## Scope
 
 Sprint 2 focused on implementing foundational campus map functionality:
 
@@ -23,7 +22,7 @@ Most planned features were implemented, reviewed, and merged. One story was push
 
 ---
 
-## 🏗 Implementation Overview
+## Implementation Overview
 
 - Core map functionality implemented via Pull Requests.
 - Each PR referenced its associated GitHub issue.
@@ -35,7 +34,7 @@ Sprint 2 marked the team's first full delivery cycle and established structured 
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## Testing & Quality Assurance
 
 ### Testing Types Applied
 
@@ -52,20 +51,6 @@ Sprint 2 marked the team's first full delivery cycle and established structured 
 - SonarQube used to detect code smells and maintainability risks.
 - CI checks required successful execution before merging.
 
-Test coverage increased compared to Sprint 1, particularly around map rendering and building selection logic.
-
-### 🔎 Test Evidence
-
-- Unit tests located in: `<INSERT TEST DIRECTORY>`
-- SonarQube analysis reports reviewed during PR process.
-- CI workflow executed on all Pull Requests.
-- No critical regressions detected post-merge.
-
-Evidence:
-- CI Workflow Runs: `<INSERT ACTIONS LINK>`
-- SonarQube Dashboard Screenshot: `<INSERT IMAGE>`
-
----
 
 ## 📊 Sprint 2 User Stories
 
@@ -100,22 +85,9 @@ The burndown chart reflects steady progress with a late sprint adjustment due to
 
 ---
 
-## 🔗 Traceability (User Story → Issue → PR)
 
-| User Story | GitHub Issue | Pull Request(s) | Notes |
-|------------|--------------|----------------|-------|
-| [US-1.1 – View SGW Campus Map](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Map initialization |
-| [US-1.2 – View Loyola Campus Map](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Campus data switching |
-| [US-1.3 – Model Building Shapes](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Polygon modeling |
-| [US-1.4 – Toggle Between Campuses](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | UI toggle integration |
-| [US-1.5 – Show Current Building](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Location detection |
-| [US-1.6 – Display Building Info](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Partial implementation |
 
-All implemented stories were delivered through PR-based workflow with peer review and CI enforcement.
-
----
-
-## ⚠ Challenges & Lessons Learned
+## Challenges Faced & Lessons Learned
 
 ### Underestimation of Feature Complexity
 One story required more integration effort than expected and was deferred to maintain code quality.
