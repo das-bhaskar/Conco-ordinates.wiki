@@ -32,6 +32,30 @@ Because of this major refactoring effort, many of the planned user stories for t
 
 ---
 
+
+### Challenges Faced During Sprint 3
+
+During Sprint 3, the team encountered several challenges that affected the completion of the originally planned features.
+
+#### 1. Limitations of the XML-based UI Architecture
+The project initially used **XML layouts** for building the Android user interface. While this approach works for simple interfaces, it quickly became difficult to maintain as the project grew. UI components were spread across multiple XML files and Kotlin classes, making it harder to track dependencies and implement changes efficiently.
+
+#### 2. Difficulty Implementing Automated UI Testing
+One of the goals of Sprint 3 was to expand the automated testing suite for the application. However, the XML-based UI structure created complications when attempting to implement reliable UI tests. The separation between layout files and UI logic increased the complexity of testing individual components and reduced the flexibility of the testing framework.
+
+#### 3. Maintainability and Scalability Concerns
+As more features were added, the existing UI architecture made the codebase harder to maintain. Updating the interface often required editing multiple layout files and controller logic, which slowed down development and increased the risk of introducing errors. This raised concerns about the long-term scalability of the project.
+
+#### 4. Major Refactoring to Jetpack Compose
+To address these issues, the team decided to migrate the UI layer from XML layouts to **Jetpack Compose**, a modern declarative UI framework for Android. This transition required significant refactoring because the UI components had to be rewritten using Compose’s Kotlin-based structure. As a result, a large portion of the existing source code had to be modified or replaced.
+
+Although this refactoring delayed the implementation of several planned user stories, the decision was made to improve the **long-term maintainability, testing capabilities, and development efficiency** of the project.
+
+#### 5. Impact on Sprint Timeline
+Because of the large-scale refactoring effort, many planned features could not be completed within the sprint timeframe and were pushed to the next sprint. However, completing the migration to Jetpack Compose establishes a stronger architectural foundation that will allow faster feature development and improved testing in future sprints.
+
+---
+
 ### Sprint 3 User Stories
 
 | User Story ID | Description | Story Points | Status |
@@ -60,26 +84,26 @@ Project velocity after Sprint 3: **16**
 
 <img width="1200" height="800" alt="Burn Down Sprint 3" src="https://github.com/user-attachments/assets/837f4e1c-c31c-4f9b-a0d4-f8cf739af847" />
 
-The burndown chart shows steady progress throughout the sprint with completion of all core planned items within the sprint timeframe.
+The burndown chart for Sprint 3 shows a nearly horizontal trend rather than the typical downward slope. This occurred because a significant portion of the sprint was spent on **refactoring the existing codebase** rather than completing new user stories.
+
+During the sprint, the team identified major limitations in the original UI implementation, which was built using **XML-based Android layouts**. The XML approach made the project difficult to maintain, complicated automated testing, and slowed down the implementation of new features. After evaluating these issues, the team decided to migrate the UI layer to **Jetpack Compose**, a modern declarative UI framework for Android.
+
+This migration required **rewriting a large portion of the existing UI code**, since Jetpack Compose uses a completely different structure compared to XML layouts. As a result, much of the team's effort during the sprint was spent restructuring and refactoring the project rather than completing new user stories from the backlog.
+
+Because burndown charts typically track the completion of **user stories or story points**, this refactoring work did not significantly reduce the remaining story points in the sprint backlog. Consequently, the burndown chart appears relatively flat.
+
+Although this impacted the visible progress for the sprint, the refactoring provides several long-term benefits:
+- Improved **code maintainability**
+- Better **support for automated UI testing**
+- A **modern architecture** aligned with current Android development practices
+- Faster feature implementation in future sprints
+
+This architectural improvement establishes a stronger foundation for the remainder of the project and will allow the team to complete future user stories more efficiently.
 
 ---
 
-## 🔗 Traceability (User Story → Issue → PR)
 
-| User Story | GitHub Issue | Pull Request(s) | Notes |
-|------------|--------------|----------------|-------|
-| [US-2.1 – Administrative Dashboard](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Admin UI & map overview |
-| [US-2.2 – Schedule Management](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Calendar scheduling |
-| [US-2.3 – Calendar Overview](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Calendar navigation |
-| [US-2.4 – Event Details View](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Event metadata display |
-| [Refactor – Scheduling Logic](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Code structure improvement |
-| [Testing & CI Improvements](https://github.com/das-bhaskar/Conco-ordinates/issues/___) | #___ | #___ | Coverage & CI enforcement |
-
-All Pull Requests referenced their corresponding issues to maintain backlog traceability and implementation transparency.
-
----
-
-## 🏗 Implementation Overview
+## Implementation Overview
 
 - All features were implemented through Pull Requests.
 - Each PR included a clear description and referenced the associated issue.
@@ -89,59 +113,15 @@ All Pull Requests referenced their corresponding issues to maintain backlog trac
 
 This ensured controlled feature integration and code quality validation.
 
----
-
-## 🧪 Testing & Quality Assurance
-
-### Testing Types Applied
-
-- Unit Testing
-- Integration Validation
-- Manual End-to-End Scenario Testing
-- CI-Based Automated Validation
-
-### Testing Strategy
-
-- Unit tests added for newly implemented functionality.
-- Existing tests updated to prevent regressions.
-- Manual validation performed for administrative and scheduling workflows.
-- CI pipelines executed automatically on all Pull Requests.
-
-Test coverage was expanded compared to previous sprints, particularly around scheduling logic and administrative workflows.
-
-### 🔎 Test Evidence
-
-- Unit tests located in: `<INSERT TEST DIRECTORY PATH>`
-- Tests executed via CI workflow before every merge.
-- No critical regressions reported after feature integration.
-
-Evidence:
-- CI Workflow Runs: `<INSERT GITHUB ACTIONS LINK>`
-- Coverage Report Screenshot: `<INSERT COVERAGE IMAGE HERE>`
 
 ---
 
-## 🚀 Deliverables
+### Sprint 3 Outcome
 
-- Completed implementation of Sprint 3 user stories.
-- Refactored scheduling-related components.
-- Increased test coverage.
-- CI enforcement on all merged Pull Requests.
-- UI mockups prepared for Sprint 4.
-- Bug reports created for regressions discovered during validation.
+Although not all planned user stories were completed during Sprint 3, the sprint resulted in several important outcomes that significantly improved the foundation of the project.
 
----
+The most significant outcome of this sprint was the **migration of the application's user interface from XML layouts to Jetpack Compose**. This required refactoring a large portion of the existing codebase, but it established a more modern and maintainable architecture for the project. Jetpack Compose simplifies UI development by allowing developers to define UI components directly in Kotlin code, which improves readability, modularity, and maintainability.
 
-## ⚠ Risks & Mitigations
+This architectural change also improves the project's ability to implement **automated UI testing**, which was difficult to achieve with the previous XML-based UI structure. By adopting Jetpack Compose, the team has created a development environment that better supports modern Android development practices and future feature expansion.
 
-**Risk:** Feature scope exceeds sprint capacity  
-**Mitigation:** Prioritize core user stories and defer non-critical enhancements.
-
-**Risk:** Integration issues between new and existing components  
-**Mitigation:** Enforce PR reviews and CI validation prior to merging.
-
----
-
-## ✅ Sprint Outcome
-
-Sprint 3 successfully delivered the planned administrative and scheduling features while strengthening system stability through testing and CI enforcement. Refactoring efforts improved maintainability and prepared the system for subsequent development phases.
+While several user stories were pushed to the next sprint due to the refactoring effort, the work completed during Sprint 3 provides a **stronger architectural foundation** for the remainder of the project. The team expects that future sprints will benefit from improved development speed, better testability, and easier maintenance as a result of the migration to Jetpack Compose.
