@@ -40,33 +40,21 @@ These issues were resolved by refactoring the architecture to use **constructor-
 
 ---
 
-## Pull Request #261 – UI Navigation Improvements
+## Pull Request #181 – feat: implement outdoor directions UI and location-based routing selection
 
 Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/261
+https://github.com/das-bhaskar/Conco-ordinates/pull/181
 
 ### Overview
-This pull request improved navigation between application screens and refined the interaction flow within the user interface.
+This PR significantly matures the outdoor navigation ecosystem by implementing a smart dual-input navigation header that supports predictive building search, real-time GPS synchronization, and a bidirectional location swap feature. To enhance spatial clarity, the system introduces context-aware routing visualizations with distinct polyline styles for various transport modes and a "Map Focus Mode" that dims background elements to highlight active routes. A critical technical addition is the sophisticated camera padding and content offset logic, which programmatically shifts the map's logical center to ensure that destination pins and route paths remain fully visible above the semi-transparent "glass" directions popup. Collectively, these updates—ranging from target building highlighting to automatic route recalculation—provide a seamless transition between campus-level browsing and precise, turn-by-turn building navigation.
 
-## Issues Identified During Code Review
+### Issues Identified 
+During the review of this PR, reviewers identified several design, API consistency, and reliability concerns. First, the routing API accepted **raw string values for transport modes**, which could allow invalid inputs and reduce type safety. Reviewers suggested replacing this with a **typed enum or sealed class** to ensure compile-time safety. There was also a **major interface inconsistency**: the new `RouteProvider` interface introduced a suspend-based API that conflicted with the previously approved callback-based interface from earlier PRs, causing merge conflicts and architectural divergence. In the ViewModel logic, reviewers noted that the route calculation could silently **fallback to a hardcoded coordinate** when a start location was unavailable, which could mislead users. Finally, some business logic relied on **hardcoded UI strings** (e.g., `"Your position"`) to determine behavior, which is fragile and breaks if labels change or become localized.
 
-**Navigation Logic in UI Components**
 
-Reviewers noted that navigation logic was implemented directly inside UI components. This approach violated separation of concerns and could make future maintenance more difficult.
+### Resolutions Implemented
+These issues were resolved by aligning the `RouteProvider` implementation with the previously approved interface to maintain **API consistency across the codebase** and rebasing the branch on top of the merged PRs. Transport modes were refactored to use a **strongly typed representation (enum/sealed class)** instead of raw strings. The route calculation logic was updated to **return early when a valid start location is missing**, allowing the UI to notify the user rather than silently substituting coordinates. Additionally, the fragile string comparison was replaced with a **dedicated boolean state field (e.g., `isCurrentLocation`)**, making the logic more robust and localization-safe.
 
-**Hardcoded Strings**
-
-Several user-facing messages were hardcoded directly in the code rather than being stored in Android resource files.
-
-### Resolution
-
-The navigation logic was moved into a dedicated navigation controller, improving the architecture by separating UI presentation from navigation logic.
-
-In addition, all hardcoded user interface text was moved into the `strings.xml` resource file. This change improves maintainability and enables future localization support.
-
-### Code Review Participation
-
-This pull request was reviewed by multiple team members who provided feedback regarding architectural structure and code organization before approving the merge.
 
 ---
 
