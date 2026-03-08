@@ -12,6 +12,7 @@ As part of our architectural evolution, we moved from a "God Activity" model to 
 | **Separate Domain from Presentation** | [Link to CampusMap.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes#diff-8a4810977a2ca51cc617e6d454bea00771f3d36a512d69aba2a9ee80d677a565R1) |Replaced imperative XML layouts with Declarative Jetpack Compose, ensuring the UI has zero logic and only reflects the ViewModel state. |
 | **Introduce Repository** | [Link to CampusData.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes#diff-d2359f4f6b445bec8c02584bbe7c7278cac7a31c129bf772dcc4660c0039de41L2) | Implemented a Singleton repository to act as a gatekeeper for data, ensuring JSON parsing happens only once to save memory. |
 | **Encapsulate Field** | [Link to MapViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR17) | Made state "setters" private to ensure only the ViewModel can modify data, preventing accidental bugs from UI components. |
+| **Substitute Algorithm & Extract Variable** | [Link to MapViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR17) |The previous algorithm for Jacoco coverage relied on a bundled classes.jar, which frequently caused stale reports or completely missed Kotlin classes during GitHub Actions CI runs. |
 
 ## Key Refactoring Rationales
 
