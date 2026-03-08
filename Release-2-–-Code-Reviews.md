@@ -6,6 +6,42 @@ The following section summarizes the **five pull requests that contained the mos
 
 ---
 
+## Pull Request #282 – Feat google calendar integration
+
+Pull Request Link:  
+https://github.com/das-bhaskar/Conco-ordinates/pull/181
+
+### Overview
+This pull request enhanced the event map functionality by introducing dynamic event markers and improving how event locations are rendered within the map interface.
+
+## Issues Identified During Code Review
+
+**Function Complexity**
+
+During the review process, reviewers observed that the function responsible for loading event data and rendering markers on the map contained multiple responsibilities and had grown too large. This made the code harder to read and maintain.
+
+**Variable Naming**
+
+Reviewers also pointed out that several variable names were overly generic and did not clearly communicate their purpose.
+
+### Resolution
+
+To address these concerns, the implementation was refactored by splitting the large function into smaller helper methods responsible for separate tasks such as retrieving event data and rendering markers. This improved separation of concerns and made the code easier to maintain.
+
+Additionally, unclear variable names were replaced with more descriptive identifiers such as:
+
+- `eventLocation`
+- `mapMarker`
+- `eventCoordinates`
+
+These changes improved code readability and ensured consistency with the project's domain model.
+
+### Code Review Participation
+
+Multiple team members participated in reviewing this pull request. Review comments focused on improving readability, maintainability, and adherence to coding standards before approving the merge.
+
+---
+
 ## Pull Request #181 – Event Map Feature Improvements
 
 Pull Request Link:  
