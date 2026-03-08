@@ -33,6 +33,11 @@ To prevent the code from sliding back into a "spaghetti" mess, we have adopted t
 ---
 
 # Sprint 4 Refactoring Report
+During this sprint, the project underwent several architectural and structural refactorings to improve maintainability, modularity, and testability. The main objective was to move away from a monolithic Activity-based design toward a layered architecture following modern Android development practices. A key goal was to enforce a **“Thin Activity” principle**, where the Activity acts primarily as a composition root responsible for initializing dependencies and coordinating UI components, while business logic and state management are delegated to ViewModels and service classes. The refactoring also introduced clearer separation between UI, business logic, data access, and external integrations such as Google Calendar, shuttle schedules, telemetry, and analytics systems. Additionally, improvements were made to the build infrastructure and CI/CD pipeline to ensure accurate test coverage reporting and secure handling of environment variables. Overall, these refactorings significantly improved the scalability, testability, and maintainability of the codebase while aligning the project with recommended Android architectural practices.
+
+## Refactoring Activity Table
+
+
 
 | Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
 |---|---|---|
@@ -51,3 +56,25 @@ To prevent the code from sliding back into a "spaghetti" mess, we have adopted t
 | Replace Hardcoded Value with Environment Variable | `[Refactoring] Implement environment variable priority for API keys` <br> <INSERT_GITHUB_LINK_TO_LINES> | API keys were refactored to use a priority system (CI environment variables → `local.properties` → dummy key) to improve security and CI/CD compatibility. |
 | Replace Implementation | `[Refactoring] Filter Compose generated classes from JaCoCo coverage` <br> <INSERT_GITHUB_LINK_TO_LINES> | Jetpack Compose generated classes were excluded from coverage reports to ensure accurate test coverage metrics. |
 | Replace Implementation | `[Refactoring] Update JaCoCo task to search multiple build directories` <br> <INSERT_GITHUB_LINK_TO_LINES> | The JaCoCo Gradle task was updated to search additional directories like `tmp/kotlin-classes` to correctly include compiled Kotlin artifacts in coverage analysis. |
+
+## Key Refactoring Rationales
+
+Several important design goals motivated the refactoring activities performed during this sprint:
+
+### Separation of Concerns
+UI components, business logic, and data access were separated into dedicated layers to reduce coupling and improve code readability.
+
+### Testability
+Service classes and repositories were introduced so that business logic can be tested independently of the Android framework using mock implementations.
+
+### Maintainability
+Hardcoded data and tightly coupled components were replaced with modular abstractions such as repositories and providers, making the system easier to extend and maintain.
+
+### Security and Configuration Management
+Sensitive configuration values such as API keys were moved to environment variables and local configuration files to support secure CI/CD pipelines.
+
+### Observability and Debugging
+Telemetry, analytics, and crash reporting abstractions were introduced to ensure that runtime errors and user behavior can be monitored and diagnosed effectively.
+
+### Build and Infrastructure Reliability
+Gradle build scripts and coverage tooling were refactored to correctly handle Kotlin and Jetpack Compose artifacts, ensuring accurate coverage reports in the CI environment.
