@@ -41,3 +41,45 @@ This pattern could be very useful because, normally, navigation features require
 ## Repository pattern:
 
 The Repository pattern is used in our project to abstract access to external data sources in order for the rest of the application to not depend on the details of how data is retrieved. In the calendar feature, the **CalenderProvider** interface acts as the repository abstraction. Instead of letting the **ViewModel** to communicate directly with the Google Calendar API, **CalenderViewModel** interacts only with this interface. The concrete implementation that we used in production is **GoogleCalendarProvider**, which does the network requests using **OkHttpClient**. As for testing, a **MockCalendarProvider** can be used to return predefined in-memory data without making any network calls. Indeed, this design ensures that the business logic in the **ViewModel** remains independent and separated from the data source implementation. Thus, due to this, the system becomes easier to test as well as to maintain, and even becomes more flexible as the data source can be changed without modifying the UI or the **ViewModel** layer.
+
+
+## Strategy pattern: 
+
+The Strategy pattern is used in our project to allow interchangeable behaviors to be put into different components of the system. Indeed, instead of choosing to hardcode some implementations, the app actually relies on interfaces that represent numerous behaviors, while the concrete implementation is given at runtime. For example, **CalendarViewModel** receives dependencies such as **CalendarProvider** and **CalendarPreferences** through constructor parameters. This makes it so that different implementations can be used in production and testing environments. Another example is the **BuildingNameProvider**, which is injected into the **LocationResolver** class to translate building codes into readable building names. Because the behavior is defined through the interfaces, new “strategies” can be made and added without changing the existing logic. This improves extensibility and keeps the architecture very flexible at the same time as maintaining a clear separation between components. 
+
+
+
+## Observer pattern:
+
+The Observer pattern is used to keep the user interface completely synchronized with the app state. Indeed, in our project, this pattern is implemented through Jetpack Compose’s reactive state system. The **ViewModels** show observable state values using **mutableStateOf**, which allows UI components to automatically react to changes in the app state. For example, **CalendarViewModel** exposes a **CalendarState** object and related values such as **weekEvents** and **nextUpcomingEvent**. These values are seen by UI elements such as **CalendarScreen, WeekCalendarView, and NextClassPill**. When the state has a change, the Compose framework automatically changes in its turn the affected UI components. A similar mechanism is used in the map feature, where **MapViewModel** exposes **uiBuildingState**, which is observed by **MapScreen**. Indeed, this approach removes the need for manual listeners or callbacks and makes sure that the UI always shows the latest app state.
+
+
+
+## State machine pattern:
+
+The State Machine pattern is used in the calendar feature to represent the lifecycle of the UI in a clear and comprehensive manner. Indeed, instead of relying on many boolean flags to represent all the different states of the interface, the system defines a sealed class called **CalendarState**. This class models all the possible states that the calendar screen can be in, including **Idle, Loading, SelectingCalendar, and Error**. So, because the state is implemented as a sealed class, the compiler makes sure that all possible states are to be handled explicitly in when expressions. This makes sure that there is no state that is accidentally ignored. The state transitions are simply managed inside **CalendarViewModel**, while the UI observes the current state and gives the appropriate interface in its turn. This approach makes ambiguous or impossible UI states disappear and also makes the overall application behavior easier to understand and maintain.
+
+
+
+## Value object pattern:
+
+The Value Object pattern is used to represent domain data as immutable objects that hold meaning but do not contain complicated behavior. In our project, classes such as **ParsedLocation, LocationResult, and ResolvedCalendarEvent** are implemented as value objects. Indeed, these objects encapsulate the structured data that is shared across the app. For example, **ResolvedCalendarEvent** combines both **CalendarEvent** and a **LocationResult**, which allows the UI to show event information as well as the parsed location details together. Furthermore, since these objects are immutable, they can safely be passed between components without introducing any side effects. Thus, this improves reliability and makes for a better domain model, simplifying the system.
+
+
+
+## Dependency injection pattern:
+
+Dependency Injection is used throughout the project in order to separate the creation of objects from their usage. Instead of allowing classes to create their own dependencies internally, all the required components are given externally through constructor parameters. The main composition root of the app is **MapsActivity.onCreate**, where the main components of the system are instantiated and all connected together. For example, **AuthRepository** receives a **GoogleSignInClient**, while **GoogleCalendarProvider** receives an **OkHttpClient**. Then, these dependencies are passed into **ViewModels** and all the other components that require them as well. This design improves testability by a big margin, since any dependency can very easily be changed by a mock implementation. It also reduces the amount of coupling between components and also aligns the architecture with the Dependency Inversion principle.
+
+
+
+## Use case pattern:
+
+The Use Case pattern is used in our project to encapsulate specific pieces of business logic into dedicated classes that each have a single responsibility. In our project, the **LocationResolver** class basically acts as a use case that is responsible for converting a raw location string from a calendar event into a structured **LocationResult**. Before, this parsing logic was embedded inside data classes like **CalendarEvent**, which made the code a little harder to maintain and also did not respect separation of concerns. By putting this logic into a dedicated class, the application indeed separates the data representation from domain logic. **CalendarViewModel** simply calls **locationResolver.resolve(event.location)** to get the structured location information. This approach makes for better modularity and also makes sure that the changes to the location parsing logic can be made in one place without affecting the rest of the system and cause irreversible damage.
+
+
+
+## Atomic update pattern:
+
+The Atomic Update pattern is used in the map navigation feature to ensure that the UI state changes occur in a single consistent operation. In **MapViewModel**, the methods such as **navigateToBuildingCode()** compute all necessary state values before applying them using a **copy()** operation on the **uiBuildingState object**. This makes sure that the UI never sees an incomplete updated state. For example, when a new destination building is selected, the destination name, building information, route reset, and navigation mode are all updated together in one atomic state assignment. Only after this update is the system able to perform other operations such as route calculation. This design prevents the inconsistent UI behavior, such as showing a new destination while still showing an old route polyline. As a result, the map interface remains very stable and avoids flickering or frustrating inconsistencies.
+
