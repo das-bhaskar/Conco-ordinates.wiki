@@ -1,5 +1,3 @@
-# Sprint 1 – Mockups & UI Annotations
-
 ## Purpose
 This page contains the UI mockups created during Sprint 1. These mockups define the core user flow: entry → map exploration → location details → search → navigation menu.
 
