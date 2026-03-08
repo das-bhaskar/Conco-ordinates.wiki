@@ -9,7 +9,7 @@ The following section summarizes the **five pull requests that contained the mos
 ## Pull Request #282 – Feat google calendar integration
 
 Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/181
+https://github.com/das-bhaskar/Conco-ordinates/pull/282
 
 ### Overview
 This pull request enhanced the event map functionality by introducing dynamic event markers and improving how event locations are rendered within the map interface.
