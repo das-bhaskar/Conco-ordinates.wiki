@@ -309,6 +309,8 @@ For the usability testing, the tools selected were Google Forms and Smartlook. G
 Smartlook was selected because it provides useful usability testing features such as session recording and heatmap visualization, which allow us to observe how users interact with the application. These recordings help identify potential usability issues such as repeated taps, navigation difficulties, or confusion when interacting with the interface.
 Several other usability testing tools were also considered during the research phase, but many of them require paid enterprise plans or are primarily designed for web applications. Smartlook was therefore selected because it offers the necessary features for usability analysis while remaining accessible for a student project.
 
+Google doc was used to wrote the tasks for the pilot usability test, here is the link to the questions asked to the user: https://docs.google.com/document/d/1Qel9F4gRMthe9wfyr7IobaJYA9kigjSln9dxfj7tVJM/edit?usp=sharing
+
 ---
 
 # 6.5.3 User Group Characteristics / Load Characteristics
