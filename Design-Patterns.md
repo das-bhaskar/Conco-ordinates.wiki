@@ -31,3 +31,13 @@ This design pattern could be useful because our app will likely handle the POI/a
 
 This pattern could be very useful because, normally, navigation features require coordination across many parts of the system – searching for a room, selecting a campus/building/floor, converting a user position into the nearest node/point, computing a route, recalculating the route when the user deviates, updating the UI, etc. If every one of the screen/features calls all these components directly, the app ends up with duplicated code and incorrect or inconsistent behavior between screens (for example, one screen updates the floor correctly while another completely forgets to). A Facade would provide a single “Navigation API” that exposes simple operations like setDestination(), getRoute(), etc. while hiding the internal steps and dependencies. This is useful for our project because it keeps the app consistent and easier to integrate. Indeed, it also makes it simpler and cleaner making for a better code readability for the members of our team.
 
+
+
+
+# Utilized Design Patterns
+
+
+
+## Repository pattern:
+
+The Repository pattern is used in our project to abstract access to external data sources in order for the rest of the application to not depend on the details of how data is retrieved. In the calendar feature, the **CalenderProvider** interface acts as the repository abstraction. Instead of letting the **ViewModel** to communicate directly with the Google Calendar API, **CalenderViewModel** interacts only with this interface. The concrete implementation that we used in production is **GoogleCalendarProvider**, which does the network requests using **OkHttpClient**. As for testing, a **MockCalendarProvider** can be used to return predefined in-memory data without making any network calls. Indeed, this design ensures that the business logic in the **ViewModel** remains independent and separated from the data source implementation. Thus, due to this, the system becomes easier to test as well as to maintain, and even becomes more flexible as the data source can be changed without modifying the UI or the **ViewModel** layer.
