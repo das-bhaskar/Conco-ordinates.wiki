@@ -14,56 +14,13 @@ https://github.com/das-bhaskar/Conco-ordinates/pull/282
 ### Overview
 The update introduces seamless Google Calendar OAuth integration, allowing the app to parse course locations (e.g., Concordia building codes) directly from the user's schedule. Key technical highlights include the implementation of a WeekCalendarView for schedule visualization and the NextClassPill for one-tap routing. Architecturally, it decouples calendar logic into a dedicated CalendarViewModel to ensure better testability and adherence to the Single Responsibility Principle (SRP).
 
-### PR #282 – Code Review Issues and Resolutions
-
 #### Issues Identified
+During the review of PR #282, several architectural, safety, performance, and UI design issues were identified. The main concern was that `MapsActivity.kt` had evolved into a “God Object,” coordinating UI orchestration, ViewModel synchronization, and navigation logic, while UI components were tightly coupled to concrete ViewModels. There were also logic and safety risks such as manual millisecond calculations for date navigation (which could fail during Daylight Savings Time), potential memory leaks from passing Activity context to repositories, unsafe lifecycle handling with `LaunchedEffect`, and removed error handling that could cause crashes during network failures. Performance issues were also flagged, including inefficient building lookups, filtering large datasets inside `@Composable` functions, and multiple sequential state updates that could cause UI jank. Additionally, several UI and code quality problems were noted, such as magic numbers, hardcoded formatters inside Composables, business logic leaking into UI components, and missing stable keys in `LazyColumn`.
 
-**1. Architectural & Structural Issues**
-- **God Object Activity**: `MapsActivity.kt` had grown too large and was responsible for coordinating tabs, synchronizing multiple ViewModels, and orchestrating UI logic.
-- **Tight Coupling**: UI components such as `CalendarScreen` and `MapScreen` were tightly coupled to concrete ViewModel implementations, making testing and previews difficult.
-- **State “Split-Brain”**: The Activity was acting as a bridge to synchronize state between `MapViewModel` and `CalendarViewModel`, which is considered an anti-pattern.
-- **Interface Segregation Violation**: `CalendarUiState` bundled unrelated metadata (calendar name) with frequently changing data (events), causing unnecessary UI recompositions.
-
-**2. Logic & Safety Risks**
-- **Temporal Accuracy Risk (DST)**: Week navigation used manual millisecond arithmetic (`+ 7L * 24 * 60 * 60 * 1000`), which can break during Daylight Savings Time transitions.
-- **Memory & Lifecycle Leaks**:
-  - Passing the Activity context into `AuthRepository`.
-  - Using `LaunchedEffect` for location updates without cleanup logic.
-- **Regression in Error Handling**: A `try-catch` safety mechanism had been removed from route calculation, potentially causing crashes during network failures.
-
-**3. Performance & Efficiency**
-- **Inefficient Lookups**: Building lookup used `.equals(ignoreCase = true)` inside a `.flatMap`, resulting in repeated O(n) searches.
-- **Filtering in Composables**: Event lists were filtered inside `@Composable` functions, which could cause repeated expensive operations during recomposition.
-- **UI Jank Risk**: Multiple sequential state updates were triggered instead of performing atomic updates.
-
-**4. UI/UX & Clean Code Concerns**
-- **Magic Numbers & Hardcoding**:
-  - Hardcoded scrolling values (e.g., `8f * HourHeightDp * 3`).
-  - Formatters and strings defined directly inside Composables.
-- **Logic Leakage into UI**: Business logic such as calculating “minutes until next class” and resolving building codes was implemented inside UI components (`NextClassPill`, `CalendarScreen`).
-- **Missing Keys in Lists**: `LazyColumn` items lacked stable keys, which can cause inefficient recomposition and incorrect UI updates.
 
 #### Resolutions Implemented
 
-- **Adopted the Thin Activity Pattern**: Responsibilities were removed from `MapsActivity` and relocated to ViewModels and the navigation graph, reducing complexity and improving separation of concerns.
-- **Improved State Management**: ViewModels now manage their own state independently, eliminating the Activity’s role as a synchronization bridge.
-- **Refactored UI State Structures**: `CalendarUiState` was reorganized to separate metadata from frequently changing data, reducing unnecessary recompositions.
-- **Replaced Manual Time Calculations**: All temporal operations were migrated to the `java.time` API to ensure correctness across DST transitions.
-- **Resolved Lifecycle Risks**:
-  - Removed Activity context dependencies from repositories.
-  - Replaced unsafe `LaunchedEffect` usage with lifecycle-aware constructs such as `DisposableEffect`.
-- **Restored Robust Error Handling**: Reintroduced `try-catch` blocks in route calculation to prevent crashes during network or API failures.
-- **Optimized Data Lookups**: Pre-indexed buildings into a `Map<String, Building>` to achieve O(1) lookup performance.
-- **Moved Heavy Logic out of Composables**: Data filtering and calculations were moved to ViewModels or utility classes to avoid recomposition overhead.
-- **Implemented Atomic State Updates**: Batched related state changes together to prevent UI jank.
-- **Improved UI Code Quality**:
-  - Removed magic numbers and centralized constants.
-  - Moved formatters and business logic into ViewModels or utility classes.
-  - Added stable keys to `LazyColumn` items for correct recomposition behavior.
-
-**Summary:**  
-The refactoring in PR #282 significantly improved the application's architecture, lifecycle safety, performance, and UI maintainability by enforcing separation of concerns, adopting modern time APIs, optimizing data structures, and ensuring Compose best practices were followed.
-
+These issues were resolved by adopting the **Thin Activity pattern**, moving orchestration logic out of `MapsActivity` into ViewModels and the navigation layer to improve modularity and testability. State management was restructured to remove the Activity as a synchronization bridge, and `CalendarUiState` was refactored to reduce unnecessary recompositions. Manual time calculations were replaced with the `java.time` API to ensure temporal correctness. Lifecycle and memory safety were improved by removing Activity context dependencies and using lifecycle-aware Compose effects. Error handling for route calculations was restored to prevent crashes. Performance was improved by pre-indexing buildings for O(1) lookups and moving heavy filtering logic out of Composables. Finally, UI code quality was enhanced by removing magic numbers, relocating business logic to ViewModels/utilities, implementing atomic state updates, and adding stable keys to list components.
 
 ---
 
