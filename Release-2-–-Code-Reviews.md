@@ -12,33 +12,58 @@ Pull Request Link:
 https://github.com/das-bhaskar/Conco-ordinates/pull/282
 
 ### Overview
-This pull request enhanced the event map functionality by introducing dynamic event markers and improving how event locations are rendered within the map interface.
+The update introduces seamless Google Calendar OAuth integration, allowing the app to parse course locations (e.g., Concordia building codes) directly from the user's schedule. Key technical highlights include the implementation of a WeekCalendarView for schedule visualization and the NextClassPill for one-tap routing. Architecturally, it decouples calendar logic into a dedicated CalendarViewModel to ensure better testability and adherence to the Single Responsibility Principle (SRP).
 
-## Issues Identified During Code Review
+### PR #282 – Code Review Issues and Resolutions
 
-**Function Complexity**
+#### Issues Identified
 
-During the review process, reviewers observed that the function responsible for loading event data and rendering markers on the map contained multiple responsibilities and had grown too large. This made the code harder to read and maintain.
+**1. Architectural & Structural Issues**
+- **God Object Activity**: `MapsActivity.kt` had grown too large and was responsible for coordinating tabs, synchronizing multiple ViewModels, and orchestrating UI logic.
+- **Tight Coupling**: UI components such as `CalendarScreen` and `MapScreen` were tightly coupled to concrete ViewModel implementations, making testing and previews difficult.
+- **State “Split-Brain”**: The Activity was acting as a bridge to synchronize state between `MapViewModel` and `CalendarViewModel`, which is considered an anti-pattern.
+- **Interface Segregation Violation**: `CalendarUiState` bundled unrelated metadata (calendar name) with frequently changing data (events), causing unnecessary UI recompositions.
 
-**Variable Naming**
+**2. Logic & Safety Risks**
+- **Temporal Accuracy Risk (DST)**: Week navigation used manual millisecond arithmetic (`+ 7L * 24 * 60 * 60 * 1000`), which can break during Daylight Savings Time transitions.
+- **Memory & Lifecycle Leaks**:
+  - Passing the Activity context into `AuthRepository`.
+  - Using `LaunchedEffect` for location updates without cleanup logic.
+- **Regression in Error Handling**: A `try-catch` safety mechanism had been removed from route calculation, potentially causing crashes during network failures.
 
-Reviewers also pointed out that several variable names were overly generic and did not clearly communicate their purpose.
+**3. Performance & Efficiency**
+- **Inefficient Lookups**: Building lookup used `.equals(ignoreCase = true)` inside a `.flatMap`, resulting in repeated O(n) searches.
+- **Filtering in Composables**: Event lists were filtered inside `@Composable` functions, which could cause repeated expensive operations during recomposition.
+- **UI Jank Risk**: Multiple sequential state updates were triggered instead of performing atomic updates.
 
-### Resolution
+**4. UI/UX & Clean Code Concerns**
+- **Magic Numbers & Hardcoding**:
+  - Hardcoded scrolling values (e.g., `8f * HourHeightDp * 3`).
+  - Formatters and strings defined directly inside Composables.
+- **Logic Leakage into UI**: Business logic such as calculating “minutes until next class” and resolving building codes was implemented inside UI components (`NextClassPill`, `CalendarScreen`).
+- **Missing Keys in Lists**: `LazyColumn` items lacked stable keys, which can cause inefficient recomposition and incorrect UI updates.
 
-To address these concerns, the implementation was refactored by splitting the large function into smaller helper methods responsible for separate tasks such as retrieving event data and rendering markers. This improved separation of concerns and made the code easier to maintain.
+#### Resolutions Implemented
 
-Additionally, unclear variable names were replaced with more descriptive identifiers such as:
+- **Adopted the Thin Activity Pattern**: Responsibilities were removed from `MapsActivity` and relocated to ViewModels and the navigation graph, reducing complexity and improving separation of concerns.
+- **Improved State Management**: ViewModels now manage their own state independently, eliminating the Activity’s role as a synchronization bridge.
+- **Refactored UI State Structures**: `CalendarUiState` was reorganized to separate metadata from frequently changing data, reducing unnecessary recompositions.
+- **Replaced Manual Time Calculations**: All temporal operations were migrated to the `java.time` API to ensure correctness across DST transitions.
+- **Resolved Lifecycle Risks**:
+  - Removed Activity context dependencies from repositories.
+  - Replaced unsafe `LaunchedEffect` usage with lifecycle-aware constructs such as `DisposableEffect`.
+- **Restored Robust Error Handling**: Reintroduced `try-catch` blocks in route calculation to prevent crashes during network or API failures.
+- **Optimized Data Lookups**: Pre-indexed buildings into a `Map<String, Building>` to achieve O(1) lookup performance.
+- **Moved Heavy Logic out of Composables**: Data filtering and calculations were moved to ViewModels or utility classes to avoid recomposition overhead.
+- **Implemented Atomic State Updates**: Batched related state changes together to prevent UI jank.
+- **Improved UI Code Quality**:
+  - Removed magic numbers and centralized constants.
+  - Moved formatters and business logic into ViewModels or utility classes.
+  - Added stable keys to `LazyColumn` items for correct recomposition behavior.
 
-- `eventLocation`
-- `mapMarker`
-- `eventCoordinates`
+**Summary:**  
+The refactoring in PR #282 significantly improved the application's architecture, lifecycle safety, performance, and UI maintainability by enforcing separation of concerns, adopting modern time APIs, optimizing data structures, and ensuring Compose best practices were followed.
 
-These changes improved code readability and ensured consistency with the project's domain model.
-
-### Code Review Participation
-
-Multiple team members participated in reviewing this pull request. Review comments focused on improving readability, maintainability, and adherence to coding standards before approving the merge.
 
 ---
 
