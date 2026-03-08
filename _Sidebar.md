@@ -19,7 +19,7 @@
 * [[UI Design Overview]]
 * [[Personas]]
 * [[Equity & Accessibility]]
-* [[Sprint 1 – Mockups & UI Annotations]]
+* [[Sprint 1 – Mockups & UI Iterations]]
 * [[Sprint 2 – Mockups & UI Iterations]]
 * [[Sprint 3 – Mockups & UI Iterations]]
 * [[Sprint 4 – Mockups & UI Iterations]]
