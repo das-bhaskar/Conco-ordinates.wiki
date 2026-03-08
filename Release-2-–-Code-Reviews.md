@@ -24,39 +24,19 @@ These issues were resolved by adopting the **Thin Activity pattern**, moving orc
 
 ---
 
-## Pull Request #181 – Event Map Feature Improvements
+## Pull Request #267 – feat(shuttle): implement US-2.6, US-2.7, US-2.8 – Concordia Shuttle Service
 
 Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/181
+https://github.com/das-bhaskar/Conco-ordinates/pull/267
 
 ### Overview
-This pull request enhanced the event map functionality by introducing dynamic event markers and improving how event locations are rendered within the map interface.
+This PR introduces full Concordia Shuttle Service support into the navigation flow by adding a dedicated shuttle transport mode that intelligently routes users between the SGW and Loyola campuses. The implementation features time-based availability logic that calculates next departure times and disables navigation during off-hours, supported by a data-driven schedule stored in a JSON file to allow for easy updates without code modifications. Architecturally, the update maintains modularity by introducing dedicated repositories and services to handle proximity detection—highlighting the nearest stop to the user in green—and rendering real-road polylines via the Google Directions API. Key UI enhancements include a dynamic ShuttleStatusCard and automated direction badge updates, ensuring the map and directions popup provide accurate, real-time feedback on shuttle availability and routing.
 
-## Issues Identified During Code Review
+## Issues Identified 
+During the review of this PR, several issues related to architecture, design patterns, and performance were identified. The codebase contained tightly coupled components where services and networking clients were directly instantiated inside classes such as `MapViewModel` and `ShuttleRouteProvider`, violating the Dependency Inversion Principle and making unit testing difficult. There were also MVVM architecture violations where UI components directly accessed repositories and business logic was partially implemented in the ViewModel instead of service layers. Additionally, the shuttle proximity calculation used a simple flat-plane distance formula, which is inaccurate for geographic coordinates. The codebase also contained redundancy where `ShuttleRouteProvider` duplicated much of the functionality already implemented in `GoogleRouteProvider`, and there was a potential race condition caused by sequential state updates that could lead to UI flickering.
 
-**Function Complexity**
-
-During the review process, reviewers observed that the function responsible for loading event data and rendering markers on the map contained multiple responsibilities and had grown too large. This made the code harder to read and maintain.
-
-**Variable Naming**
-
-Reviewers also pointed out that several variable names were overly generic and did not clearly communicate their purpose.
-
-### Resolution
-
-To address these concerns, the implementation was refactored by splitting the large function into smaller helper methods responsible for separate tasks such as retrieving event data and rendering markers. This improved separation of concerns and made the code easier to maintain.
-
-Additionally, unclear variable names were replaced with more descriptive identifiers such as:
-
-- `eventLocation`
-- `mapMarker`
-- `eventCoordinates`
-
-These changes improved code readability and ensured consistency with the project's domain model.
-
-### Code Review Participation
-
-Multiple team members participated in reviewing this pull request. Review comments focused on improving readability, maintainability, and adherence to coding standards before approving the merge.
+#### Resolutions Implemented
+These issues were resolved by refactoring the architecture to use **constructor-based dependency injection**, allowing services such as `ShuttleService`, `ShuttleRepo`, and `OkHttpClient` to be injected and easily mocked during testing. The MVVM structure was reinforced by making UI components purely presentational while the `MapViewModel` exposes the required UI state, and by moving business logic into the `ShuttleService`. The proximity detection algorithm was improved by replacing the flat-plane calculation with the **Haversine-based distance computation** using `SphericalUtil.computeDistanceBetween` for accurate geographic distance measurement. Redundant networking logic was eliminated by applying the **delegation pattern**, allowing `ShuttleRouteProvider` to reuse the existing `GoogleRouteProvider`. Finally, sequential state updates were consolidated into a single **atomic state update**, ensuring consistent UI state changes and preventing race conditions or visual flickering.
 
 ---
 
