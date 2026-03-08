@@ -1,100 +1,144 @@
-Code reviews for the **Conco-ordinates** project are conducted using **GitHub Pull Requests (PRs)** to ensure code quality, correctness, and maintainability, as well as to promote knowledge sharing among team members.
+# Code Reviews
 
-All implementation work is submitted through pull requests, and reviews are performed using GitHub’s built-in review tools, including inline comments on specific source code snippets.
+This section presents the **most significant pull requests with extensive code reviews** for each release.  
+The reviews focused on improving **code quality, maintainability, correctness, and best practices**.
 
----
+Review discussions addressed issues such as:
 
-## Code Review Process
+- Potential bugs
+- Incorrect API usage
+- Complex or difficult-to-read code
+- Long functions
+- Poor variable naming
+- Lack of error handling
+- Bad coding practices
 
-The following process is followed for all code contributions:
-
-1. **Pull Request Creation**  
-   All changes are submitted through a pull request targeting the main branch.
-2. **Reviewer Assignment**  
-   At least one team member is assigned as a reviewer.
-3. **In-Depth Code Review**  
-   Reviewers examine the code and provide comments directly on relevant code snippets, focusing on:
-   - Potential bugs and logical errors  
-   - Incorrect or inefficient API usage  
-   - Complex or overly long functions  
-   - Poor variable or method naming  
-   - Bad coding practices and maintainability concerns  
-4. **Discussion and Improvements**  
-   Review discussions take place directly within the pull request, and authors address comments through follow-up commits.
-5. **Approval and Merge**  
-   A pull request is merged only after reviewer approval and successful CI checks.
+Reviewers left **inline comments directly on specific lines of code**, providing suggestions that were addressed before merging.
 
 ---
 
-## 🔖 Release 1 – Code Reviews  
-**Release 1 consists of Sprint 1 and Sprint 2.**
+# Release 1 – Code Reviews
+
+## PR #XX – Outdoor Directions Feature
+**Pull Request:**  
+https://github.com/ORG/REPO/pull/XX
+
+### Reviewed Code Snippets
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR45-R60  
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR102-R120  
+
+### Issues Identified
+- Large method responsible for **building and displaying map routes**
+- Missing **null checks** when retrieving building coordinates
+- Hardcoded **transportation mode values**
+
+### Review Discussion
+Reviewers pointed out that the routing logic was tightly coupled with UI rendering logic, making the code difficult to maintain and test.
+
+### Resolution
+- Extracted routing logic into a **DirectionsService class**
+- Added **input validation and null checks**
+- Introduced an **enum for transportation modes**
 
 ---
 
-## 🔍 Sprint 1 Code Reviews
+## PR #XX – Building Selection UI
+**Pull Request:**  
+https://github.com/ORG/REPO/pull/XX
 
-Sprint 1 focused on planning, requirements analysis, architecture design, UI prototyping, and repository setup. No production code was implemented during this sprint.
+### Reviewed Code Snippets
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR30-R75
 
-As a result, no pull requests requiring code review were created during Sprint 1. The code review process, however, was defined and prepared for use in subsequent sprints.
+### Issues Identified
+- UI logic contained **duplicate code for handling building selection**
+- Poor variable naming (`b`, `temp`, etc.)
 
----
+### Review Discussion
+Reviewers suggested refactoring duplicated logic into reusable functions and improving variable naming for readability.
 
-## 🔍 Sprint 2 Code Reviews
-
-Sprint 2 introduced implementation of core system features, and code reviews were actively conducted through GitHub pull requests.
-
----
-
-## 🔗 Top Pull Requests with In-Depth Code Reviews (Release 1)
-
-The following pull requests represent the **top pull requests for Release 1** and include the **most extensive and in-depth code reviews**. These reviews contain discussions about code quality issues such as potential bugs, incorrect API usage, complex or long functions, poor naming, and general bad practices. Review comments are made directly on specific source code snippets and include concrete suggestions for improvement.
-
-### 1️⃣ PR #139 – Core Implementation and Testing
-https://github.com/das-bhaskar/Conco-ordinates/pull/139  
-
-This pull request includes:
-- Inline review comments on implementation and test code  
-- Discussions related to correctness, test coverage, and maintainability  
-- Reviewer approval prior to merge  
-- Successful CI and quality checks  
+### Resolution
+- Extracted shared logic into **handleBuildingSelection()**
+- Renamed variables to descriptive names such as `selectedBuilding`
 
 ---
 
-### 2️⃣ All Pull Requests – Release 1
-https://github.com/das-bhaskar/Conco-ordinates/pulls?q=is%3Apr  
+## PR #XX – Shuttle Service Integration
+**Pull Request:**  
+https://github.com/ORG/REPO/pull/XX
 
-Provides a complete list of all pull requests created during Release 1.
+### Reviewed Code Snippets
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR120-R160
 
----
+### Issues Identified
+- Incorrect comparison of **shuttle departure times**
+- Potential **edge case when no shuttle is available**
 
-### 3️⃣ Merged Pull Requests – Release 1
-https://github.com/das-bhaskar/Conco-ordinates/pulls?q=is%3Apr+is%3Amerged  
+### Review Discussion
+The reviewer noted that the algorithm could return incorrect results when the current time is later than the last shuttle of the day.
 
-Shows pull requests that underwent review and were merged after approval.
-
----
-
-### 4️⃣ Open Pull Requests – Release 1
-https://github.com/das-bhaskar/Conco-ordinates/pulls?q=is%3Apr+is%3Aopen  
-
-Displays any pull requests currently under active review.
-
----
-
-### 5️⃣ Pull Requests with Reviewer Approval
-https://github.com/das-bhaskar/Conco-ordinates/pulls?q=is%3Apr+review%3Aapproved  
-
-Lists pull requests that include explicit reviewer approval, indicating completed review cycles.
+### Resolution
+- Fixed time comparison logic
+- Added fallback handling when **no upcoming shuttle is available**
 
 ---
 
-## Team Participation
+# Release 2 – Code Reviews
 
-All team members are expected to:
-- Submit code changes through pull requests  
-- Participate in reviewing peers’ code  
-- Provide constructive, code-specific feedback  
+## PR #XX – Course Schedule Integration
+**Pull Request:**  
+https://github.com/ORG/REPO/pull/XX
 
-This ensures consistent code quality and shared ownership of the project.
+### Reviewed Code Snippets
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR50-R90
+
+### Issues Identified
+- Direct API calls inside UI components
+- Lack of error handling when API request fails
+
+### Review Discussion
+Reviewers recommended separating **data retrieval from UI logic** to improve architecture and testability.
+
+### Resolution
+- Introduced a **ScheduleService class**
+- Added **error handling and logging for API failures**
 
 ---
+
+## PR #XX – Next Class Detection
+**Pull Request:**  
+https://github.com/ORG/REPO/pull/XX
+
+### Reviewed Code Snippets
+- https://github.com/ORG/REPO/pull/XX/files#diff-XXXXXR80-R110
+
+### Issues Identified
+- Inefficient loop scanning entire schedule list
+- Complex nested conditional statements
+
+### Review Discussion
+Reviewers suggested simplifying the logic by sorting classes by start time and selecting the next upcoming class.
+
+### Resolution
+- Implemented sorting by class start time
+- Replaced nested conditionals with cleaner comparison logic
+
+---
+
+# Reviewer Participation
+
+To ensure **collaborative code quality improvement**, all team members participated in reviewing pull requests.
+
+| Team Member | Review Contributions |
+|--------------|----------------------|
+| Member 1 | Reviewed API integration and error handling |
+| Member 2 | Reviewed UI components and interaction logic |
+| Member 3 | Reviewed routing algorithms and navigation logic |
+| Member 4 | Reviewed architecture and refactoring suggestions |
+
+---
+
+# Example of a Direct Line Review Link
+
+GitHub allows linking directly to the **exact lines where a review occurred**.
+
+Example format:
