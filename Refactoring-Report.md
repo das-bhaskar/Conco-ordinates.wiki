@@ -61,20 +61,20 @@ During this sprint, the project underwent several architectural and structural r
 
 Several important design goals motivated the refactoring activities performed during this sprint:
 
-### Separation of Concerns
+### 1. Separation of Concerns
 UI components, business logic, and data access were separated into dedicated layers to reduce coupling and improve code readability.
 
-### Testability
+### 2. Testability
 Service classes and repositories were introduced so that business logic can be tested independently of the Android framework using mock implementations.
 
-### Maintainability
+### 3. Maintainability
 Hardcoded data and tightly coupled components were replaced with modular abstractions such as repositories and providers, making the system easier to extend and maintain.
 
-### Security and Configuration Management
+### 4. Security and Configuration Management
 Sensitive configuration values such as API keys were moved to environment variables and local configuration files to support secure CI/CD pipelines.
 
-### Observability and Debugging
+### 5. Observability and Debugging
 Telemetry, analytics, and crash reporting abstractions were introduced to ensure that runtime errors and user behavior can be monitored and diagnosed effectively.
 
-### Build and Infrastructure Reliability
+### 6. Build and Infrastructure Reliability
 Gradle build scripts and coverage tooling were refactored to correctly handle Kotlin and Jetpack Compose artifacts, ensuring accurate coverage reports in the CI environment.
