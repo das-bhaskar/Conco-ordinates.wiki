@@ -41,7 +41,7 @@ During this sprint, the project underwent several architectural and structural r
 
 | Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
 |---|---|---|
-| Extract Class / Move Method | `[Refactoring] Extract UI logic from MapsActivity` <br> <INSERT_GITHUB_LINK_TO_LINES> | UI logic was moved from `MapsActivity.kt` into composable components such as `MapScreen.kt` to avoid a God Activity and improve separation of concerns. |
+| Extract Class / Move Method | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | UI logic was moved from `MapsActivity.kt` into composable components such as `MapScreen.kt` to avoid a God Activity and improve separation of concerns. |
 | Introduce Dependency Injection | `[Refactoring] Introduce manual dependency injection in MapsActivity` <br> <INSERT_GITHUB_LINK_TO_LINES> | Dependencies like `fusedLocationClient` and `routeProvider` were created in the Activity and passed down to components to improve modularity and testability. |
 | Move Field / Encapsulate Variable | `[Refactoring] Move map state into MapViewModel` <br> <INSERT_GITHUB_LINK_TO_LINES> | Map-related state such as camera position and selected building was moved into `MapViewModel` to centralize state management and make UI components stateless. |
 | Extract Class / Move Method | `[Refactoring] Extract shuttle scheduling logic into DefaultShuttleService` <br> <INSERT_GITHUB_LINK_TO_LINES> | Shuttle schedule calculations were moved out of UI code into a dedicated service to isolate business logic and improve testability. |
