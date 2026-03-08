@@ -57,33 +57,19 @@ To resolve these issues, the team successfully transitioned the codebase to Kotl
 
 ---
 
-## Pull Request #267 – Event Search Feature
+## Pull Request #167 – Migrate to Jetpack Compose, MVVM, and JSON-based Data Layer
 
 Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/267
+https://github.com/das-bhaskar/Conco-ordinates/pull/167
 
 ### Overview
-This pull request implemented the search functionality that allows users to search for campus events and locations.
+This PR highlights massive architectural refactor modernizes the campus navigation project by transitioning from legacy XML layouts and imperative logic to a reactive, state-driven system built on Jetpack Compose and MVVM. By replacing hard-coded Kotlin data with a centralized campuses.json and a singleton CampusRepo, the system achieves superior scalability and separation of concerns, while the new MapViewModel now independently manages location processing, campus detection, and 15m proximity-based building highlighting. The UI has been completely rebuilt into stateless, lifecycle-aware components that utilize a LaunchedEffect heartbeat for continuous GPS tracking, ensuring the map reacts dynamically to real-time user movement. Ultimately, this refactor eliminates previous threading crashes and background dispatcher errors by ensuring all UI state updates occur strictly on the Main thread through Compose’s reactive state management, resulting in a more stable, modular, and maintainable codebase.
 
-## Issues Identified During Code Review
+#### Issues Identified 
+In the code reviews for this PR, collaborators identified several critical issues concerning geofencing accuracy, asynchronous safety, and documentation standards. A primary concern involved the campus detection logic, which was criticized for being too restrictive by only checking if a coordinate fell within specific building polygons rather than a broader institutional perimeter. From a technical stability standpoint, reviewers flagged a significant risk in the location tracking logic where the lack of an failure listener on the asynchronous GPS task could cause the UI to hang indefinitely if the service failed. Furthermore, the team noted a need for better maintainability through the use of standardized documentation formats and recognized the ongoing difficulty of unit testing classes that remained tightly coupled to Android-dependent location services.
 
-**Inefficient Filtering Implementation**
-
-During code review, team members identified that the search implementation filtered the full list of events every time a character was entered by the user. This approach could lead to performance issues when processing larger datasets.
-
-**Code Duplication**
-
-Reviewers also discovered duplicated filtering logic across multiple classes.
-
-### Resolution
-
-To improve performance, a debounce mechanism was introduced so that filtering operations occur less frequently while the user types.
-
-Additionally, the duplicated filtering logic was extracted into a reusable helper function. This reduced code duplication and simplified future maintenance.
-
-### Code Review Participation
-
-Several team members participated in the review process and suggested improvements to the filtering logic and structure before approving the pull request.
+#### Resolutions Implemented
+To resolve these issues, the project was introduced with a more robust asynchronous handling pattern by attaching an addOnFailureListener to the location task, ensuring the UI receives a null result instead of hanging during GPS failures. The team also transitioned toward better coding standards by adopting KDoc comments for function-level documentation, which facilitates automated documentation generation. While the architectural challenge of Android-dependent logic was acknowledged as a known constraint for current unit testing, the introduction of a dedicated LocationProvider interface was praised for making end-to-end testing more feasible. These adjustments, combined with the refined campus detection logic, ensure the application is more resilient to real-world sensor failures and easier for the team to maintain and test.
 
 ---
 
@@ -97,56 +83,3 @@ This pull request implemented functionality allowing users to mark and manage fa
 
 ## Issues Identified During Code Review
 
-**Violation of Repository Architecture**
-
-Reviewers identified that database operations were being performed directly within UI classes. This violated the repository architecture used in the project.
-
-**Missing Error Handling**
-
-The code did not include sufficient handling for potential failures during database write operations.
-
-### Resolution
-
-Database operations were moved to the `LocationRepository` class to maintain proper architectural layering and separation of responsibilities.
-
-Additional error handling mechanisms were implemented to ensure that database failures would not cause application crashes.
-
-### Code Review Participation
-
-The pull request was reviewed by multiple team members who provided feedback regarding architectural design and error handling before approving the merge.
-
----
-
-## Pull Request #150 – Unit Testing Improvements
-
-Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/150
-
-### Overview
-This pull request expanded the unit testing suite to improve test coverage and validate the processing of event and location data.
-
-## Issues Identified During Code Review
-
-**Insufficient Edge Case Testing**
-
-Reviewers observed that several edge cases were not covered by the existing tests, including scenarios such as empty event lists and invalid coordinates.
-
-**Test Data Readability**
-
-Mock test data used in the unit tests was difficult to interpret and maintain.
-
-### Resolution
-
-Additional test cases were implemented to cover the missing edge scenarios. Mock data was also reorganized into clearer and reusable test fixtures, improving readability and maintainability of the test suite.
-
-### Code Review Participation
-
-Team members reviewed the added tests and provided suggestions to improve clarity and coverage before the pull request was merged.
-
----
-
-## Team Collaboration in Code Reviews
-
-All team members actively participated in the code review process during Release 2. Each pull request was reviewed by at least one additional team member before merging. The team used code reviews to identify potential bugs, improve code quality, ensure adherence to architectural patterns, and maintain consistent coding standards throughout the project.
-
-This collaborative review process significantly improved the reliability, readability, and maintainability of the project’s codebase.
