@@ -1,4 +1,4 @@
-# 8. Code Review Report – Release 2
+# Code Review Report – Release 2
 
 During Release 2, the team conducted structured code reviews using GitHub Pull Requests before merging changes into the main branch. Code reviews focused on identifying potential defects, improving code readability, enforcing architectural consistency, and ensuring proper use of APIs and project conventions. Reviewers made comments directly on modified source code lines within the pull requests and suggested improvements when necessary.
 
