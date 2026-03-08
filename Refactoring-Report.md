@@ -28,3 +28,26 @@ To prevent the code from sliding back into a "spaghetti" mess, we have adopted t
 * **No UI in Logic:** `MapViewModel` and `CampusRepo` must remain "pure" Kotlin; if it cannot run as a unit test without a phone, it doesn't belong there.
 * **No Logic in Composables:** Any calculation for coordinates or distances found in a UI file must be moved to the ViewModel.
 * **No Context in ViewModel:** We avoid passing Activity or App context into the ViewModel to prevent memory leaks.
+
+
+---
+
+# Sprint 4 Refactoring Report
+
+| Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
+|---|---|---|
+| Extract Class / Move Method | `[Refactoring] Extract UI logic from MapsActivity` <br> <INSERT_GITHUB_LINK_TO_LINES> | UI logic was moved from `MapsActivity.kt` into composable components such as `MapScreen.kt` to avoid a God Activity and improve separation of concerns. |
+| Introduce Dependency Injection | `[Refactoring] Introduce manual dependency injection in MapsActivity` <br> <INSERT_GITHUB_LINK_TO_LINES> | Dependencies like `fusedLocationClient` and `routeProvider` were created in the Activity and passed down to components to improve modularity and testability. |
+| Move Field / Encapsulate Variable | `[Refactoring] Move map state into MapViewModel` <br> <INSERT_GITHUB_LINK_TO_LINES> | Map-related state such as camera position and selected building was moved into `MapViewModel` to centralize state management and make UI components stateless. |
+| Extract Class / Move Method | `[Refactoring] Extract shuttle scheduling logic into DefaultShuttleService` <br> <INSERT_GITHUB_LINK_TO_LINES> | Shuttle schedule calculations were moved out of UI code into a dedicated service to isolate business logic and improve testability. |
+| Introduce Repository | `[Refactoring] Introduce ShuttleRepo for shuttle schedule data` <br> <INSERT_GITHUB_LINK_TO_LINES> | Hardcoded shuttle schedule data was moved into a repository to separate data access from application logic and improve maintainability. |
+| Dependency Injection | `[Refactoring] Inject ShuttleService into MapViewModel` <br> <INSERT_GITHUB_LINK_TO_LINES> | `ShuttleService` was injected into the `MapViewModel` constructor to allow unit tests to use mock implementations. |
+| Extract Class | `[Refactoring] Create AuthRepository for Google Sign-In` <br> <INSERT_GITHUB_LINK_TO_LINES> | Authentication logic was extracted into `AuthRepository` to separate authentication concerns from ViewModel logic. |
+| Introduce Parameter / Decouple Dependency | `[Refactoring] Abstract OAuth token provider for GoogleCalendarProvider` <br> <INSERT_GITHUB_LINK_TO_LINES> | OAuth token access was abstracted using a lambda (`suspend () -> String?`) to decouple the calendar provider from the authentication system. |
+| Extract Class | `[Refactoring] Extract LocationResolver for calendar event locations` <br> <INSERT_GITHUB_LINK_TO_LINES> | A `LocationResolver` class was introduced to convert calendar event locations into campus building codes, separating location parsing from other logic. |
+| Introduce Adapter | `[Refactoring] Add CrashReporter abstraction` <br> <INSERT_GITHUB_LINK_TO_LINES> | A wrapper around Firebase Crashlytics was created to avoid tight coupling with a specific crash reporting SDK. |
+| Introduce Parameter | `[Refactoring] Add contextual crash logging keys` <br> <INSERT_GITHUB_LINK_TO_LINES> | Contextual keys such as `screen`, `app_version`, and `selected_campus` were added to crash reports to improve debugging. |
+| Introduce Observer / Analytics Hook | `[Refactoring] Add AnalyticsManager navigation tracking` <br> <INSERT_GITHUB_LINK_TO_LINES> | Analytics hooks were added to lifecycle methods and Compose effects to track navigation and UI state changes. |
+| Replace Hardcoded Value with Environment Variable | `[Refactoring] Implement environment variable priority for API keys` <br> <INSERT_GITHUB_LINK_TO_LINES> | API keys were refactored to use a priority system (CI environment variables → `local.properties` → dummy key) to improve security and CI/CD compatibility. |
+| Replace Implementation | `[Refactoring] Filter Compose generated classes from JaCoCo coverage` <br> <INSERT_GITHUB_LINK_TO_LINES> | Jetpack Compose generated classes were excluded from coverage reports to ensure accurate test coverage metrics. |
+| Replace Implementation | `[Refactoring] Update JaCoCo task to search multiple build directories` <br> <INSERT_GITHUB_LINK_TO_LINES> | The JaCoCo Gradle task was updated to search additional directories like `tmp/kotlin-classes` to correctly include compiled Kotlin artifacts in coverage analysis. |
