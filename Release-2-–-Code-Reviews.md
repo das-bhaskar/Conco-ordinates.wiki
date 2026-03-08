@@ -86,3 +86,19 @@ In the code reviews for this PR, the primary concerns centered on UI component b
 
 #### Resolutions Implemented
 The resolution focused on transforming the DirectionsInfoPopup from a fragile, logic-heavy component into a stable and modular UI by prioritizing null safety and architectural decoupling. To prevent the application crashes flagged by reviewers and SonarQube, the dangerous "Bang-Bang" operators (!!) were eliminated in favor of safe conditional rendering, ensuring that the error UI only attempts to display routeErrorMessage when it is non-null. The "heavy" function was streamlined by delegating specialized tasks to sub-components like TransportModeToggle and LocationRow, while the complex business logic previously used to determine if the "Start" button should be clickable was simplified into a single, reactive isModeInvalid check. This move effectively shifted the "thinking" away from the UI, allowing the component to remain a "dumb" observer of the state provided by the ViewModel, which now independently handles the validation of transport modes and route availability.
+
+---
+
+## Pull Request #156 – Test Coverage Report
+
+Pull Request Link:  
+https://github.com/das-bhaskar/Conco-ordinates/pull/156
+
+### Overview
+This pull request modernizes the project’s CI/CD pipeline by integrating JaCoCo (Java Code Coverage) into the Android build process. The primary goal is to shift from manual, opaque testing to a transparent "Feedback Loop" where code coverage metrics are automatically generated and reported during GitHub Actions workflows. Key technical updates include the configuration of custom Gradle tasks to filter out auto-generated code and the transition to inline PR reporting, ensuring the team can monitor the health of their business logic directly within the development conversation.
+
+#### Issues Identified
+Reviewers identified several critical gaps in the initial implementation that hindered both the accuracy and visibility of the coverage reports. The primary issue was a "Visibility Gap": the system only uploaded raw artifacts, forcing developers to manually download and unzip large folders to view results, which violated the team’s "Definition of Done." Technical concerns were also raised regarding "Stale Data," as the report initially relied on bundled .jar files rather than direct build directories, risking reports that didn't reflect the most recent code changes. Furthermore, the "Noise-to-Signal Ratio" was high because the coverage percentage was being diluted by auto-generated files from Hilt, Dagger, and Compose, which do not contain actual business logic.
+
+#### Resolutions Implemented
+To address these concerns, the team implemented a fully automated PR feedback loop by replacing artifact uploads with the madrapps/jacoco-report action; this now parses the XML data and posts a summary table directly in the PR comments. To ensure "Report Accuracy," the build.gradle.kts was refactored to point directly to compiled Java and Kotlin class directories (intermediates/javac and tmp/kotlin-classes) instead of static archives. Finally, a robust File Filter was integrated to exclude Hilt factories, members injectors, and other generated boilerplate. These changes—combined with ensuring that test and jacocoTestReport tasks run sequentially—guarantee that the team receives a precise, real-time reflection of their actual test coverage with every commit.
