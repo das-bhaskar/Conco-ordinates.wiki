@@ -73,13 +73,16 @@ To resolve these issues, the project was introduced with a more robust asynchron
 
 ---
 
-## Pull Request #167 – Favorites Feature Implementation
+## Pull Request #276 – New branch fallback
 
 Pull Request Link:  
-https://github.com/das-bhaskar/Conco-ordinates/pull/167
+https://github.com/das-bhaskar/Conco-ordinates/pull/276
 
 ### Overview
-This pull request implemented functionality allowing users to mark and manage favorite campus locations and events.
+This pull request introduces a robust error-handling and user-feedback framework for the navigation module, specifically designed to mitigate failures within the Google Directions API. By replacing silent failures and potential crashes with resilient stability, the system now gracefully handles scenarios where a route cannot be calculated—such as network timeouts, API quota limits, or unavailable paths for specific transport modes. The implementation utilizes try-catch blocks within Kotlin Coroutines to prevent application instability, while simultaneously providing clear, actionable feedback to the user through UI indicators like "Route unavailable" messages. This ensures that the application state remains consistent by atomically clearing stale map polylines and updating the interface to reflect the current service status, providing a professional and reliable navigation experience even during service interruptions.
 
-## Issues Identified During Code Review
+#### Issues Identified 
+In the code reviews for this PR, the primary concerns centered on UI component bloat, runtime stability, and improper logic placement. The reviewer noted that the DirectionsInfoPopup had become a "heavy" component, accumulating too much internal complexity which threatened future maintainability and debugging efforts. A critical safety risk was also identified regarding the use of "Bang-Bang" operators on UI state strings; both the reviewer and automated SonarQube scans flagged this as a high-risk pattern that could cause immediate application crashes if data was momentarily null. Additionally, the "Start" button's clickability logic was criticized for being too "intelligent," forcing the UI layer to perform complex business calculations to determine if a route was valid.
 
+#### Resolutions Implemented
+The resolution focused on transforming the DirectionsInfoPopup from a fragile, logic-heavy component into a stable and modular UI by prioritizing null safety and architectural decoupling. To prevent the application crashes flagged by reviewers and SonarQube, the dangerous "Bang-Bang" operators (!!) were eliminated in favor of safe conditional rendering, ensuring that the error UI only attempts to display routeErrorMessage when it is non-null. The "heavy" function was streamlined by delegating specialized tasks to sub-components like TransportModeToggle and LocationRow, while the complex business logic previously used to determine if the "Start" button should be clickable was simplified into a single, reactive isModeInvalid check. This move effectively shifted the "thinking" away from the UI, allowing the component to remain a "dumb" observer of the state provided by the ViewModel, which now independently handles the validation of transport modes and route availability.
