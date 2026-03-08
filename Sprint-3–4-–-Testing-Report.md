@@ -324,11 +324,11 @@ The participants therefore represent users who may interact with the application
 
 | Metric | Result |
 |------|------|
-| Number of participants | 2 |
-| Tasks evaluated for each participants | 7 |
-| Overall task success rate | 92.9% |
+| Number of participants | 5 |
+| Tasks evaluated for each participants | 8 |
+| Overall task success rate | 95% |
 | Average task completion time | ≈30 seconds |
-| Average user satisfaction (1–10) | 3.5 |
+| Average user satisfaction (1–10) | 6 |
 
 Evidence screenshots:
 
