@@ -41,7 +41,7 @@ The following commits and pull requests addressed code quality issues identified
 |------------|-------------|-------------|
 |  Technical Debt | PR #166 | Refactor `RouteProvider` interface to a functional interface to improve maintainability.  |
 | Technical Debt / Code Convention | PR #167 | Addressed multiple code quality issues including removing unused imports, deleting unused private methods, removing commented-out code, and refactoring an interface to a functional interface to improve maintainability and code readability. |
-| Security Warning | PR #166 | Resolved insecure API handling warning |
+| Technical Debt | PR #169 | Resolved multiple code smells by removing unused function parameters (`context`, `onDismiss`) from `BuildingInfoPopup.kt` and completing the implementation referenced in a TODO comment to improve maintainability and code clarity. |
 | Technical Debt | PR #XX | Simplified floor navigation logic |
 
 
