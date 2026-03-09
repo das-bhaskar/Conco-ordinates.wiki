@@ -39,8 +39,8 @@ The following commits and pull requests addressed code quality issues identified
 
 | Issue Type | PR | Description |
 |------------|-------------|-------------|
-|  Functional interface recommendation | PR #166 | Refactored `RouteProvider` interface to a functional interface to improve maintainability.  |
-| Code Convention | Commit | Fixed Kotlin formatting and naming issues |
+|  Technical Debt | PR #166 | Refactor `RouteProvider` interface to a functional interface to improve maintainability.  |
+| Technical Debt / Code Convention | PR #167 | Addressed multiple code quality issues including removing unused imports, deleting unused private methods, removing commented-out code, and refactoring an interface to a functional interface to improve maintainability and code readability. |
 | Security Warning | PR #166 | Resolved insecure API handling warning |
 | Technical Debt | PR #XX | Simplified floor navigation logic |
 
