@@ -74,8 +74,8 @@ The following pull requests addressed code quality issues identified during code
 
 | Issue Type | PR | Description |
 |------------|-------------|-------------|
-|  Code Convention Violations | CampusData.kt, CampusToggle.kt | Static analysis identified naming convention issues (local variable not matching required naming pattern) and unused imports that should be removed to improve code readability and maintain coding standards. |
-| Technical Debt | LocationUtils.kt, WeekCalendarView.kt | Several maintainability issues were detected including unused function parameters, variables assigned but never used, and incomplete or inefficient implementations that should be cleaned up to reduce technical debt. |
-| Complexity / Maintainability | WeekCalendarView.kt, MapScreen.kt | Functions with excessive parameters and high cognitive complexity were detected, indicating a need for refactoring to simplify logic and improve maintainability. |
+|  Code Convention Violations | PR #282 | Static analysis identified naming convention issues (local variable not matching required naming pattern) and unused imports that should be removed to improve code readability and maintain coding standards. |
+| Technical Debt | PR #282 | Several maintainability issues were detected including unused function parameters, variables assigned but never used, and incomplete or inefficient implementations that should be cleaned up to reduce technical debt. |
+| Complexity / Maintainability | PR #282 | Functions with excessive parameters and high cognitive complexity were detected, indicating a need for refactoring to simplify logic and improve maintainability. |
 
 ---
