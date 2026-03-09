@@ -68,6 +68,7 @@
 ## 🧪 Quality & Process
 * [[Defect Tracking Report]]
 * [[Refactoring Report]]
+* [[Quality Measurements]]
 
 ---
 
