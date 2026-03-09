@@ -7,5 +7,5 @@ This page contains the UI mockups created or updated during Sprint 4. Sprint 4 f
 
 <h3 align="center">Page Types</h3>
 <p align="center">
-Administrative Map Overview · Administrative Home Page · Schedule Management Page · Calendar Overview Page · Monthly Calendar View · Event Details Views
+Route Planning · Outdoor Navigation · Building Entry Guidance · Indoor Navigation 
 </p>
