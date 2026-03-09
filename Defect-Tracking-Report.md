@@ -32,7 +32,7 @@ The following links provide visibility into bug tracking for Sprint 2:
 
 ### All bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+2”
-](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aclosed)
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%202%22)
 
 ### Closed bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+2”
