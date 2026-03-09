@@ -17,8 +17,10 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/c4aa9555-50ed-4c4f-83b6-91e8bb1f4c62" />
 </p>
-  <b>Description:</b><br/>
-  This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
+
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+<b>Description:</b><br/>
+This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
 </div>
 
 <hr/>
@@ -28,23 +30,28 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
   <img width="600" height="550" alt="Schedule Management Page"
        src="https://github.com/user-attachments/assets/bae13a1b-53af-4b21-81d8-361ef021e636" />
 </p>
+
 <div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows users to navigate time ranges and inspect scheduled entries. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
+<b>Description:</b><br/>
+This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows users to navigate time ranges and inspect scheduled entries. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
 </div>
+
+<hr/>
 
 <h3 align="center">Event Details Views</h3>
 <p align="center">
   <img width="700" height="600" alt="Calendar Overview Page"
        src="https://github.com/user-attachments/assets/ed598cf5-e0ab-4510-a70f-9eb579323813" />
 </p>
+
+<div align="center" style="max-width: 650px; margin: 0 auto;">
 <b>Description:</b><br/>
-  These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
+These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
 </div>
 
 <hr/>
 
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
-  The Sprint 3 mockups focus on operational workflows centered around scheduling and calendar navigation, supported by an administrative map overview. These interfaces introduce time-based coordination features and privileged views that extend the core user-facing experience. Architecturally, Sprint 3 emphasizes temporal state management, protected routing, and secure integration with backend scheduling services.
+The Sprint 3 mockups focus on operational workflows centered around scheduling and calendar navigation, supported by an administrative map overview. These interfaces introduce time-based coordination features and privileged views that extend the core user-facing experience. Architecturally, Sprint 3 emphasizes temporal state management, protected routing, and secure integration with backend scheduling services.
 </div>
