@@ -39,6 +39,6 @@ The following links provide visibility into bug tracking for Sprint 2:
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%202%22)
 
 ### Open bug issues (Sprint 2):
-https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aopen
+https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22
 
 As development continues, these links will be updated automatically as bug reports are created and resolved.
