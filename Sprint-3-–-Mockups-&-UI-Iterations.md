@@ -50,10 +50,9 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <h3 align="center">Event Details Views</h3>
 <p align="center">
   <img width="700" height="600" alt="Calendar Overview Page"
-       src="https://github.com/user-attachments/assets/1270948c-48db-42e7-965f-56413d507c35" />
+       src="https://github.com/user-attachments/assets/ed598cf5-e0ab-4510-a70f-9eb579323813" />
 </p>
-<div align="center" style="max-width: 650px; margin: 12px auto 0;">
-  <b>Description:</b><br/>
+<b>Description:</b><br/>
   These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
 </div>
 
