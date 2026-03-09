@@ -79,5 +79,6 @@ The following pull requests addressed code quality issues identified during code
 | Complexity / Maintainability | PR #282 | Functions with excessive parameters and high cognitive complexity were detected, indicating a need for refactoring to simplify logic and improve maintainability. |
 | Code Complexity / Technical Debt | PR #276 | Static analysis detected a method with cognitive complexity of 28, exceeding the allowed threshold of 15, indicating the need for refactoring to simplify the logic and improve maintainability. |
 | Technical Debt / Code Smells | PR #267 | Static analysis identified multiple maintainability issues, including function calls that should be replaced with indexed accessors, a method exceeding cognitive complexity limits, and unnecessary null-safe access operators, all of which increase technical debt and reduce code clarity. |
+| Technical Debt / Code Smells | PR #181 | Static analysis identified multiple maintainability and design issues, including hardcoded dispatchers, unused function parameters, high cognitive complexity, unused assigned values, excessive function parameters, and chained `if` statements that could be simplified. These issues increase technical debt and reduce code clarity and maintainability. |
 
 ---
