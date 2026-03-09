@@ -334,16 +334,26 @@ The participants therefore represent users who may interact with the application
 
 Evidence screenshots:
 
-There we two recording made with two different user for the usability test, the two recording are the one who do no have a big red X on them.
-<img width="1917" height="507" alt="image" src="https://github.com/user-attachments/assets/f6a1af93-404b-4441-b982-3edd080976da" />
+There were 5 recording made for 5 different pilot usability tester.
+<img width="1276" height="391" alt="image" src="https://github.com/user-attachments/assets/3fc619a0-93bc-44cf-979a-513e5f5a5ff6" />
 
-This is the heatmap generated from the Pilot usability testing:
+This is the heatmaps generated from the Pilot usability testing:
 
-<img width="261" height="571" alt="image" src="https://github.com/user-attachments/assets/8ef0ce95-8b77-40c1-8ab8-ec2da7c10db4" />
+Map:
+
+<img width="265" height="568" alt="image" src="https://github.com/user-attachments/assets/9c0129a0-6b27-4fea-8d84-45d77b36bd5a" />
+
+
+Calendar screen:
+
+<img width="279" height="580" alt="image" src="https://github.com/user-attachments/assets/e2cb577d-75da-4dbb-b382-b03686eecd51" />
+
 
 
 Screenshot of first page of summary of pilot usability testing survey's answer
-<img width="1083" height="792" alt="image" src="https://github.com/user-attachments/assets/2326670e-6c7b-4cfd-beac-2287e80934a6" />
+
+<img width="1067" height="730" alt="image" src="https://github.com/user-attachments/assets/544b4f74-105f-41b7-8bf8-6682617bc87f" />
+
 
 Link to all the answer for the pilot usability testing: 
 https://docs.google.com/spreadsheets/d/12b8gEMC9CB0_pR_UOvmJVTnJ8B2DDGEE8hGQf2BKXmc/edit?usp=sharing
