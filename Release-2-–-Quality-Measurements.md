@@ -33,6 +33,17 @@ CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
 
 
+## Pull Requests Addressing Issues (Sprint 3)
+
+The following commits and pull requests addressed code quality issues identified during code reviews.
+
+| Issue Type | PR | Description |
+|------------|-------------|-------------|
+| Technical Debt | PR #XX | Refactored navigation module to reduce complexity |
+| Code Convention | Commit | Fixed Kotlin formatting and naming issues |
+| Security Warning | PR #XX | Resolved insecure API handling warning |
+| Technical Debt | PR #XX | Simplified floor navigation logic |
+
 
 ---
 
