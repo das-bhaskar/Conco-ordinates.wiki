@@ -7,7 +7,7 @@ This page contains the UI mockups created or updated during Sprint 4. Sprint 4 f
 
 <h3 align="center">Page Types</h3>
 <p align="center">
-Route Planning · Outdoor Navigation · Building Entry Guidance · Indoor Navigation 
+Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level Guidance
 </p>
 <hr/>
 
@@ -53,6 +53,7 @@ This screen represents the outdoor navigation within the Concordia campus toward
   <b>Description:</b><br/>
 This screen displays the final stage in which the indoor navigation system will show users the various hallways in the building and the specific classroom or destination room that the users are looking for. The screen also features the building’s floor plan, indicating the names of the rooms and arrows that indicate the way to follow to reach the desired location. By combining these features, such as the indoor layout, the ability to identify the rooms, and the directional information, the system allows users to easily find their classroom once they are inside the building and on the correct floor. This feature completes the navigation process, from outdoor to indoor navigation.
 </div>
+<hr/>
 
 <h3 align="center">Sprint 4 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
