@@ -35,7 +35,7 @@ https://github.com/das-bhaskar/Conco-ordinates/actions
 
 ## Pull Requests Addressing Issues (Sprint 3)
 
-The following commits and pull requests addressed code quality issues identified during code reviews.
+The following pull requests addressed code quality issues identified during code reviews.
 
 | Issue Type | PR | Description |
 |------------|-------------|-------------|
@@ -67,5 +67,16 @@ Quality data was collected using:
 
 CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
+
+## Pull Requests Addressing Issues (Sprint 4)
+
+The following pull requests addressed code quality issues identified during code reviews.
+
+| Issue Type | PR | Description |
+|------------|-------------|-------------|
+|  Technical Debt | PR #166 | Refactor `RouteProvider` interface to a functional interface to improve maintainability.  |
+| Technical Debt / Code Convention | PR #167 | Addressed multiple code quality issues including removing unused imports, deleting unused private methods, removing commented-out code, and refactoring an interface to a functional interface to improve maintainability and code readability. |
+| Technical Debt | PR #169 | Highlighted multiple code smells by removing unused function parameters (`context`, `onDismiss`) from `BuildingInfoPopup.kt` and completing the implementation referenced in a TODO comment to improve maintainability and code clarity. |
+| Technical Debt / Code Convention | PR #177 | Static analysis identified code quality issues including an interface that should be converted to a functional interface and unused imports that should be removed to improve maintainability and code cleanliness. |
 
 ---
