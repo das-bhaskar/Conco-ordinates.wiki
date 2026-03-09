@@ -26,7 +26,7 @@ Sprint 1 primarily focused on planning, design, backlog creation, architecture d
 
 ## Sprint 2 Bug Reports
 
-Sprint 2 focuses on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
+Sprint 2 focused on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
 
 The following links provide visibility into bug tracking for Sprint 2:
 
@@ -41,4 +41,28 @@ The following links provide visibility into bug tracking for Sprint 2:
 ### Open bug issues (Sprint 2):
 https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22
 
-As development continues, these links will be updated automatically as bug reports are created and resolved.
+ ---
+
+## Release 2 – Bug Reports
+
+### Release 2 consists of Sprint 3 and Sprint 4.
+
+##  Sprint 1 Bug Reports 
+Sprint 1 primarily focused on planning, design, backlog creation, architecture definition, and UI prototyping. No functional implementation was completed during this sprint; therefore, no defects were identified.
+
+## Sprint 4 Bug Reports
+
+Sprint 4 focused on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
+
+The following links provide visibility into bug tracking for Sprint 4:
+
+### All bug issues (Sprint 4):
+[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+4”
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%204%22)
+
+### Closed bug issues (Sprint 4):
+[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+4”
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%204%22)
+
+### Open bug issues (Sprint 4):
+https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22
