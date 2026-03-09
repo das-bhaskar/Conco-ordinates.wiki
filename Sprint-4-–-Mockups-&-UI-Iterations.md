@@ -45,3 +45,13 @@ This screen represents the outdoor navigation within the Concordia campus toward
 </div>
 
 <hr/>
+<h3 align="center">Room Level Guidance</h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/c34ee583-db3b-4a37-9f3a-a9904a924af3" />
+</p>
+  <b>Description:</b><br/>
+This screen displays the final stage in which the indoor navigation system will show users the various hallways in the building and the specific classroom or destination room that the users are looking for. The screen also features the building’s floor plan, indicating the names of the rooms and arrows that indicate the way to follow to reach the desired location. By combining these features, such as the indoor layout, the ability to identify the rooms, and the directional information, the system allows users to easily find their classroom once they are inside the building and on the correct floor. This feature completes the navigation process, from outdoor to indoor navigation.
+</div>
+
+<hr/>
