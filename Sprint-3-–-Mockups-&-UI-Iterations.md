@@ -26,7 +26,7 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
 <h3 align="center">Schedule Management Page</h3>
 <p align="center">
   <img width="600" height="550" alt="Schedule Management Page"
-       src="https://github.com/user-attachments/assets/7ee1de08-e866-4bd7-a327-0123c1a82de7" />
+       src="https://github.com/user-attachments/assets/bae13a1b-53af-4b21-81d8-361ef021e636" />
 </p>
 <div align="center" style="max-width: 650px; margin: 0 auto;">
   <b>Description:</b><br/>
