@@ -13,24 +13,7 @@ Automated CI and static analysis tools (GitHub Actions and SonarQube/SonarCloud)
 
 ## Sprint 1 Quality Measurements
 
-Sprint 1 was a **planning and design sprint**. The team focused on requirements analysis, backlog creation, architecture design, UI prototyping, and repository/tooling setup. No production source code was implemented during this sprint.
-
-As a result, quality metrics reflect the **absence of executable code**, not missing data.
-
-| Metric | Sprint 1 Observation |
-|------|----------------------|
-| Size | 0 production source files |
-| Duplication | 0 duplicated lines (no code present) |
-| Documentation | Design documentation only (Wiki, diagrams) |
-| Complexity | 0 (no executable logic) |
-| Technical Debt | 0 (no code smells detected) |
-| Security Vulnerabilities | 0 |
-| Code Convention Violations | 0 |
-
-### Actions Taken (Sprint 1)
-- GitHub repository and branching strategy established.
-- CI workflows and static analysis tooling configured.
-- Quality measurement process defined for future sprints.
+Sprint 1 was a **planning and design sprint**. The team focused on requirements analysis, backlog creation, architecture design, UI prototyping, and repository/tooling setup. No production source code was implemented during this sprint. As a result, quality metrics reflect the **absence of executable code**, not missing data.
 
 ---
 
