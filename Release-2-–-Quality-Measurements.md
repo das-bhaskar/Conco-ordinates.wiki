@@ -39,9 +39,9 @@ The following commits and pull requests addressed code quality issues identified
 
 | Issue Type | PR | Description |
 |------------|-------------|-------------|
-| Technical Debt | PR #XX | Refactored navigation module to reduce complexity |
+|  Functional interface recommendation | PR #166 | Refactored `RouteProvider` interface to a functional interface to improve maintainability.  |
 | Code Convention | Commit | Fixed Kotlin formatting and naming issues |
-| Security Warning | PR #XX | Resolved insecure API handling warning |
+| Security Warning | PR #166 | Resolved insecure API handling warning |
 | Technical Debt | PR #XX | Simplified floor navigation logic |
 
 
