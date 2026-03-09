@@ -21,26 +21,12 @@ Bug issues are closed once the fix is merged and verified.
 
 ### Release 1 consists of Sprint 1 and Sprint 2.
 
-##  Bug Reports – Sprint 1
+##  Sprint 1 Bug Reports 
 Sprint 1 primarily focused on planning, design, backlog creation, architecture definition, and UI prototyping. No functional implementation was completed during this sprint; therefore, no defects were identified.
-
-The following links document the bug tracking status for Sprint 1:
-### All bug issues (Sprint 1):
-[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+1”](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22)
-
-### Closed bug issues (Sprint 1):
-[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+1”
-](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aclosed)
-### Open bug issues (Sprint 1):
-[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+1”](https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug%20milestone%3A%22Sprint%201%22%20state%3Aopen)
-
-These links confirm that the defect tracking infrastructure was in place and ready for use during Sprint 1.
 
 ## Sprint 2 Bug Reports
 
-Sprint 2 focuses on implementing core navigation features, including campus exploration and data integration. As implementation progresses, defects will be actively reported, tracked, and resolved using the same process.
-
-During Sprint 2, no defects were identified.
+Sprint 2 focuses on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
 
 The following links provide visibility into bug tracking for Sprint 2:
 
