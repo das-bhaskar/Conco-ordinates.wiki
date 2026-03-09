@@ -21,13 +21,13 @@ Quality data was collected using:
 
 | Metric | Sprint 3 Observation |
 |------|----------------------|
-| Size | Initial production code introduced |
-| Duplication | No critical duplication reported by static analysis |
-| Documentation | Inline documentation and unit test descriptions added |
-| Complexity | Within acceptable limits for early implementation |
-| Technical Debt | Low, monitored through SonarQube |
-| Security Vulnerabilities | No critical vulnerabilities detected |
-| Code Convention Violations | Minor issues detected and resolved |
+| Size(LOC) | 7830 |
+| Duplication | 0.0 % |
+| Documentation | 10.7 % |
+| Complexity | 205 |
+| Technical Debt | 13m |
+| Security Vulnerabilities | 0 |
+| Code Convention Violations | 4 |
 
 CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
@@ -49,10 +49,10 @@ Quality data was collected using:
 | Size(LOC) | 12434 |
 | Duplication | 0.0 % |
 | Documentation | 8.2% |
-| Complexity (Cognitive Complexity) | 403 |
+| Complexity | 425 |
 | Technical Debt | 4h 41m |
 | Security Vulnerabilities | 0 |
-| Code Smells | 28 |
+| Code Convention Violations | 28 |
 
 CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
