@@ -54,6 +54,10 @@ Recruiting users and organizing the infrastructure for usability testing require
 
 Despite these challenges, the sprint successfully improved the **architecture, testing capabilities, and code quality** of the project, while continuing progress toward the implementation of the core application features.
 
+### 5. SonarQube Code coverage
+While trying to implement code coverage into our SonarQube report, we realized that the current version of AGP that we are using, AGP 9.0.0, is not compatible with the curent version of the SonarQube Gradle plugin 6.0.1.5171. Indeed, AGP 9.0.0 removed the legacy AppExtension API that the plugin relies on. Therefore we had to settle for a CLI scanner approach, which caused us issues during its implementation. The CLI scanner requires you to manually specify source directories, test directories, compiled class paths, and coverage report paths, it has no awarness of our build, making it more tedious to implement compared to the plugin. 
+
+
 ---
 
 
