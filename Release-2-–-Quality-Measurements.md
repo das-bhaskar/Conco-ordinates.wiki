@@ -38,7 +38,7 @@ https://github.com/das-bhaskar/Conco-ordinates/actions
 
 ## Sprint 4 Quality Measurements
 
-Sprint 4 focused on implementation of core functionality along with improving system stability through increased test coverage.
+The main goal of Sprint 4 was to continue implementing core application features using the updated project architecture introduced in the previous sprint. 
 
 Quality data was collected using:
 - GitHub Actions (CI)
@@ -46,13 +46,13 @@ Quality data was collected using:
 
 | Metric | Sprint 4 Observation |
 |------|----------------------|
-| Size | Initial production code introduced |
-| Duplication | No critical duplication reported by static analysis |
-| Documentation | Inline documentation and unit test descriptions added |
-| Complexity | Within acceptable limits for early implementation |
-| Technical Debt | Low, monitored through SonarQube |
-| Security Vulnerabilities | No critical vulnerabilities detected |
-| Code Convention Violations | Minor issues detected and resolved |
+| Size(LOC) | 12434 |
+| Duplication | 0.0 % |
+| Documentation | 8.2% |
+| Complexity (Cognitive Complexity) | 403 |
+| Technical Debt | 4h 41m |
+| Security Vulnerabilities | 0 |
+| Code Smells | 28 |
 
 CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
