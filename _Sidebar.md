@@ -36,7 +36,7 @@
 * [[Sprint 2 – Retrospective]]
 * [[Release 1 – Code Reviews]]
 * [[Sprint 1–2 – Testing Report]]
-* [[Realease 1 - Quality Measurements]]
+* [[Quality Measurements]]
 
 ---
 
