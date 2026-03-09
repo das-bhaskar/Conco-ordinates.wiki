@@ -48,7 +48,7 @@
 * [[Sprint 3–4 – Testing Report]]
 * [[Release 2 –  Defect Tracking Report]]
 * [[Release 2 – Code Reviews]]
-* [[Release 2 - Quality Measurements]]
+* [[Quality Measurements]]
 
 
 ---
