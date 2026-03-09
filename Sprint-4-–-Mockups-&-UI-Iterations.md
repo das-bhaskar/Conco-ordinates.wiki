@@ -32,3 +32,16 @@ Route Planning · Outdoor Navigation · Building Entry Guidance · Indoor Naviga
 </div>
 
 <hr/>
+
+<hr/>
+
+<h3 align="center">Floor Transition Guidance</h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/12b973a8-622b-4147-9b0d-3dc06af0a1e2" />
+</p>
+  <b>Description:</b><br/>
+This screen represents the outdoor navigation within the Concordia campus towards the destination building. Once the route has been generated, the user will see the walking route highlighted on the campus map as well as see navigation instructions on the screen. As the user approaches the destination, contextual information such as entry instructions for the building and estimated time of arrival will be provided. The navigation display also shows the time and distance remaining to the destination. This functionality allows the campus map to be integrated with the indoor navigation system, permitting the outdoor and indoor navigation to be seamlessly connected.
+</div>
+
+<hr/>
