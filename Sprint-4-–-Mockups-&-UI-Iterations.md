@@ -1,6 +1,7 @@
 # Sprint 4 – Mockups & UI Iterations
+<div align="center" style="max-width:700px; margin:auto;">
 
-## Purpose
+Purpose
 This page contains the UI mockups created or updated during Sprint 4. Sprint 4 focuses on administrative and scheduling workflows, calendar navigation, and event details views.
 
 <h2 align="center">Sprint 4 – UI Mockups</h2>
@@ -16,7 +17,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/5a0a5e25-a0e2-4c21-82b6-359c86e35591" />
 </p>
-
+<div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
  This screen allows the user to begin planning their route. This screen enables the students to search for any location on the map and plan their journey from one location to another within the Concordia campus. The system identifies the user’s current location, or the user can manually select the starting point. The user will also be prompted to enter their destination. Based on this information, the system retrieves the walking route data and calculates the best route for the students to take to travel from one point to another on the campus. This functionality integrates the map and navigation services of this system to provide users with a seamless experience from selecting the destination to actually navigating to the user’s classroom or campus facility.
 </div>
@@ -27,6 +28,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/dff15a55-3463-45de-8d6a-5b437d78354c" />
 </p>
+<div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
  This screen represents the outdoor navigation to the destination building on the campus map. Once the route is generated, the user can see the highlighted route on the map and receive navigation instructions. As the user gets closer to the destination, the screen displays information regarding how to enter the building and when to arrive at the destination. This functionality allows for the connection of the campus map with the indoor navigation system once the user has reached the building entrance.
 </div>
@@ -40,6 +42,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/12b973a8-622b-4147-9b0d-3dc06af0a1e2" />
 </p>
+<div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
 This screen represents the outdoor navigation within the Concordia campus towards the destination building. Once the route has been generated, the user will see the walking route highlighted on the campus map as well as see navigation instructions on the screen. As the user approaches the destination, contextual information such as entry instructions for the building and estimated time of arrival will be provided. The navigation display also shows the time and distance remaining to the destination. This functionality allows the campus map to be integrated with the indoor navigation system, permitting the outdoor and indoor navigation to be seamlessly connected.
 </div>
@@ -50,6 +53,7 @@ This screen represents the outdoor navigation within the Concordia campus toward
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/c34ee583-db3b-4a37-9f3a-a9904a924af3" />
 </p>
+<div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
 This screen displays the final stage in which the indoor navigation system will show users the various hallways in the building and the specific classroom or destination room that the users are looking for. The screen also features the building’s floor plan, indicating the names of the rooms and arrows that indicate the way to follow to reach the desired location. By combining these features, such as the indoor layout, the ability to identify the rooms, and the directional information, the system allows users to easily find their classroom once they are inside the building and on the correct floor. This feature completes the navigation process, from outdoor to indoor navigation.
 </div>
