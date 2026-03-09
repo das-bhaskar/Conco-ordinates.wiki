@@ -33,20 +33,6 @@ Administrative Map Overview · Administrative Home Page · Schedule Management P
   This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows users to navigate time ranges and inspect scheduled entries. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
 </div>
 
-<hr/>
-
-<h3 align="center">Calendar Overview Page</h3>
-<p align="center">
-  <img width="600" height="550" alt="Calendar Overview Page"
-       src="https://github.com/user-attachments/assets/d32e6306-c60d-4cae-9e04-5f8126c4629f" />
-</p>
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-  <b>Description:</b><br/>
-  This page presents a high-level calendar overview of scheduled items across a selected date range. Users can visually inspect time slots and navigate between dates. From a technical standpoint, the interface manages calendar state and synchronizes date navigation with backend scheduling endpoints.
-</div>
-
-<hr/>
-
 <h3 align="center">Event Details Views</h3>
 <p align="center">
   <img width="700" height="600" alt="Calendar Overview Page"
