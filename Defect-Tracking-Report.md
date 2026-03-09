@@ -49,7 +49,8 @@ The following links provide visibility into bug tracking for Sprint 2:
 ### Release 2 consists of Sprint 3 and Sprint 4.
 
 ##  Sprint 3 Bug Reports 
-Sprint 3 focused on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
+Sprint 3 focused on delivering the administrative and scheduling features defined in the Sprint 3 backlog, improving system stability through increased test coverage, and reducing technical debt through structured refactoring.
+
 
 The following links provide visibility into bug tracking for Sprint 3:
 
@@ -68,9 +69,7 @@ The following links provide visibility into bug tracking for Sprint 3:
 
 ## Sprint 4 Bug Reports
 
-Sprint 4 focused on implementing core navigation features, including campus exploration and data integration. As implementation progressed, defects were actively reported, tracked, and resolved using the same process.
-
-The following links provide visibility into bug tracking for Sprint 4:
+Sprint 4 focused on implementing core application features using the updated project architecture introduced in the previous sprint. The team aimed to stabilize the new Jetpack Compose UI framework, implement the remaining navigation-related features, and improve overall code quality. 
 
 ### All bug issues (Sprint 4):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+4”
