@@ -77,5 +77,6 @@ The following pull requests addressed code quality issues identified during code
 |  Code Convention Violations | PR #282 | Static analysis identified naming convention issues (local variable not matching required naming pattern) and unused imports that should be removed to improve code readability and maintain coding standards. |
 | Technical Debt | PR #282 | Several maintainability issues were detected including unused function parameters, variables assigned but never used, and incomplete or inefficient implementations that should be cleaned up to reduce technical debt. |
 | Complexity / Maintainability | PR #282 | Functions with excessive parameters and high cognitive complexity were detected, indicating a need for refactoring to simplify logic and improve maintainability. |
+| Code Complexity / Technical Debt | Method in project source code | Static analysis detected a method with cognitive complexity of 28, exceeding the allowed threshold of 15, indicating the need for refactoring to simplify the logic and improve maintainability. 
 
 ---
