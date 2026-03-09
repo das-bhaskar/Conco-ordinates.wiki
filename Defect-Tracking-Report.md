@@ -32,14 +32,15 @@ The following links provide visibility into bug tracking for Sprint 2:
 
 ### All bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+2”
-](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%202%22)
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3Abug%20label%3A%22Sprint%202%22)
 
 ### Closed bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+2”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%202%22)
 
 ### Open bug issues (Sprint 2):
-https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22
+[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+2”
+] (https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22)
 
  ---
 
@@ -73,11 +74,12 @@ The following links provide visibility into bug tracking for Sprint 4:
 
 ### All bug issues (Sprint 4):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+4”
-](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%204%22)
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3Abug%20label%3A%22Sprint%204%22)
 
 ### Closed bug issues (Sprint 4):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+4”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%204%22)
 
 ### Open bug issues (Sprint 4):
-https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22
+[https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+4”
+] (https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22)
