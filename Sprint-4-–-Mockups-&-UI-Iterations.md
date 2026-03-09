@@ -22,3 +22,13 @@ Route Planning · Outdoor Navigation · Building Entry Guidance · Indoor Naviga
 </div>
 
 <hr/>
+<h3 align="center">Outdoor Navigation</h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/dff15a55-3463-45de-8d6a-5b437d78354c" />
+</p>
+  <b>Description:</b><br/>
+ This screen represents the outdoor navigation to the destination building on the campus map. Once the route is generated, the user can see the highlighted route on the map and receive navigation instructions. As the user gets closer to the destination, the screen displays information regarding how to enter the building and when to arrive at the destination. This functionality allows for the connection of the campus map with the indoor navigation system once the user has reached the building entrance.
+</div>
+
+<hr/>
