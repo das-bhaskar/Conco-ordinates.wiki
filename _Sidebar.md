@@ -36,6 +36,7 @@
 * [[Sprint 2 – Retrospective]]
 * [[Release 1 – Code Reviews]]
 * [[Sprint 1–2 – Testing Report]]
+* [[Realease 1 - Quality Measurements]]
 
 ---
 
@@ -48,7 +49,7 @@
 * [[Sprint 3–4 – Testing Report]]
 * [[Release 2 –  Defect Tracking Report]]
 * [[Release 2 – Code Reviews]]
-* [[Quality Measurements]]
+* [[Release 2 – Quality Measurements]]
 
 
 ---
@@ -68,7 +69,6 @@
 ## 🧪 Quality & Process
 * [[Defect Tracking Report]]
 * [[Refactoring Report]]
-* [[Quality Measurements]]
 
 ---
 
