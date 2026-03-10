@@ -83,12 +83,12 @@ The following pull requests addressed code quality issues identified during code
 | Technical Debt / Code Smells | PR #267 | Static analysis identified multiple maintainability issues, including function calls that should be replaced with indexed accessors, a method exceeding cognitive complexity limits, and unnecessary null-safe access operators, all of which increase technical debt and reduce code clarity. |
 | Technical Debt / Code Smells | PR #181 | Static analysis identified multiple maintainability and design issues, including hardcoded dispatchers, unused function parameters, high cognitive complexity, unused assigned values, excessive function parameters, and chained `if` statements that could be simplified. These issues increase technical debt and reduce code clarity and maintainability. |
 
+---
 
 ## Refactoring Actions and Code Quality Improvements
 
 The following refactoring actions were performed to address technical debt, reduce complexity, improve performance, and resolve issues detected by SonarQube static analysis.
 
----
 
 
 | Refactoring Area | Link to Refactoring  | Issue Identified | Action Taken | Impact on Code Quality |
