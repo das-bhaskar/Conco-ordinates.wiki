@@ -1,7 +1,7 @@
 # Sprint 3 – Mockups & UI Iterations
 
 ## Purpose
-This page contains the UI mockups created or updated during Sprint 3. The mockups were created for user stories planned to be implemented in Sprint 4. Sprint 3 focuses on administrative and scheduling workflows, calendar navigation, and event details views.
+This page contains the UI mockups created or updated during Sprint 3. The mockups were created for user stories planned to be implemented in Sprint 4. Sprint 4 focuses on administrative and scheduling workflows, calendar navigation, and event details views.
 
 <h2 align="center">Sprint 3 – UI Mockups</h2>
 
