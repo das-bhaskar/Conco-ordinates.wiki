@@ -17,14 +17,14 @@ This schedule screen uses a burgundy-accented weekly navigator to highlight the 
 
 <hr/>
 
-<h3>Schedule Management Page</h3>
+<h3>User Story 3.2: Multiple Calendar Support</h3>
 <p align="center">
- <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
+<img width="1140" height="677" alt="Screenshot (376)" src="https://github.com/user-attachments/assets/f321d77f-540f-47a2-ab6f-4df8bbf5a8a2" />
 </p>
 
 <div align="center" style="max-width: 650px; margin: 0 auto;">
 <b>Description:</b><br/>
-This interface provides a calendar-based view for planning and monitoring scheduled activities. It allows users to navigate time ranges and inspect scheduled entries. The page synchronizes frontend calendar components with backend scheduling services to maintain temporal state and support operational coordination.
+This selection interface allows users to choose a specific email account or calendar source to sync their academic courses with the application's scheduling system. The design maintains a clean list format with a clear header, ensuring a seamless transition from account authentication to active data display.
 </div>
 
 <hr/>
