@@ -87,6 +87,10 @@ Project velocity after Sprint 4: **44**
 
 (Several user stories that were pushed from Sprint 3 were completed in this sprint after the UI migration to Jetpack Compose was finalized.)
 
+## Sprint 4 Burndown Chart
+<img width="779" height="614" alt="image" src="https://github.com/user-attachments/assets/61cb4bc0-1823-4f39-b24e-8ff3e5c82f3f" />
+
+
 ---
 
 ### Sprint 4 Outcome
