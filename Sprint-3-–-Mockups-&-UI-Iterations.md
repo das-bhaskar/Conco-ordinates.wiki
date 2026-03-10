@@ -8,10 +8,9 @@ This page contains the UI mockups created or updated during Sprint 3. The mockup
 <hr/>
 
 
-<h3 align="center">Schedule Management Page</h3>
+<h3>Schedule Management Page</h3>
 <p align="center">
-  <img width="600" height="550" alt="Schedule Management Page"
-       src="https://github.com/user-attachments/assets/bae13a1b-53af-4b21-81d8-361ef021e636" />
+  <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
 </p>
 
 <div align="center" style="max-width: 650px; margin: 0 auto;">
