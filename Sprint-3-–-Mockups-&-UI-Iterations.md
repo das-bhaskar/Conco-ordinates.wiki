@@ -7,7 +7,7 @@ This page contains the UI mockups created or updated during Sprint 3. The mockup
 
 <hr/>
 <h3>User Story 3.1: Connect to Google Calendar</h3>
-<b>Primary Personas:<b> Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Mohamed El-Hassan(Fine Arts Student).
+<b>Primary Personas: Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Mohamed El-Hassan(Fine Arts Student).</b>
 
 <p align="center">
   <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
@@ -20,7 +20,7 @@ This schedule screen uses a burgundy-accented weekly navigator to highlight the 
 <hr/>
 
 <h3>User Story 3.2: Multiple Calendar Support</h3>
-**Primary Personas:** Alexis Leblanc(biology student), Yuki Tanaka(business student), and Dr. Alex Thompson(professor).
+<b>Primary Personas: Alexis Leblanc(biology student), Yuki Tanaka(business student), and Dr. Alex Thompson(professor).</b>
 
 <p align="center">
 <img width="1140" height="677" alt="Screenshot (376)" src="https://github.com/user-attachments/assets/f321d77f-540f-47a2-ab6f-4df8bbf5a8a2" />
@@ -34,7 +34,7 @@ This selection interface allows users to choose a specific email account or cale
 <hr/>
 
 <h3>User Story 3.3: Find classroom from next calendar event</h3>
-**Primary Personas:** Jordan Moreau(mechanical student), Sara Washington(4th Year student), and Maria Gonzalez(office worker).
+<b>Primary Personas: Jordan Moreau(mechanical student), Sara Washington(4th Year student), and Maria Gonzalez(office worker).</b>
 
 <p align="center">
 <img width="897" height="810" alt="Screenshot (373)" src="https://github.com/user-attachments/assets/90ec930e-7fc8-464a-b470-c14de2ba35ff" />
@@ -51,7 +51,7 @@ These views provide detailed information for selected scheduled entries within t
 
 <hr/>
 <h3>User Story 3.4: Generate Directions to Next Class </h3>
-**Primary Personas:** Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Sara Washington(4th Year student).
+<b>Primary Personas: Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Sara Washington(4th Year student).</b>
 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
