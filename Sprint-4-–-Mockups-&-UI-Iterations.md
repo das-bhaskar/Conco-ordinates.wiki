@@ -28,6 +28,8 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
 </p>
+
+<hr/>
 <div>
   <b>Description:</b><br/>
  This screen allows the user to review the route that has been generated. Once the user has chosen the starting and ending location, the navigation system will calculate the best route to take the user across the Concordia campus. This screen will display information about the route, such as the travel time, distance, and arrival time. The user can also choose different modes of travel, although walking is the default mode. The route preview allows the user to view the route that will be used to navigate the campus on the map. This screen allows students to ensure that they are following the best route to their desired destination on campus.
