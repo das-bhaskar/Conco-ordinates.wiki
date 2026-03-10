@@ -204,23 +204,17 @@ If improvements are required, the product owner leaves feedback for further iter
 
 ---
 
-## Acceptance Test Query
+## Acceptance Tests for Sprint 3
 
-Closed acceptance tests for Sprint 4 can be accessed using the following GitHub query:
+Acceptance tests for Sprint 3 can be accessed using the following link:
+[Acceptance Tests for Sprint 3](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%203%22)
 
----
 
-## Acceptance Test Evidence
+## Acceptance Tests for Sprint 4
 
-Examples of acceptance test issues:
+Acceptance tests for Sprint 4 can be accessed using the following link:
+[Acceptance Tests for Sprint 4](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%204%22&page=2)
 
-• Acceptance Test #1 – INSERT ISSUE LINK  
-• Acceptance Test #2 – INSERT ISSUE LINK  
-• Acceptance Test #3 – INSERT ISSUE LINK  
-
-Responsible Team Member(s):
-
-**[Insert Name(s)]**
 
 ---
 
