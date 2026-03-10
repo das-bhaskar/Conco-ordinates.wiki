@@ -15,8 +15,6 @@ Testing is performed using the following tools:
 
 | Category | Tool |
 |--------|------|
-| Programming Language | Kotlin |
-| UI Framework | Jetpack Compose |
 | Unit Testing | JUnit4 |
 | End-to-End Testing | Espresso |
 | Code Coverage | JaCoCo / SonarQube |
@@ -57,8 +55,8 @@ Responsible for managing application state and business logic.
 
 Examples:
 • MapViewModel  
-• Navigation state logic  
-• UI state updates  
+• CalendarViewModel 
+ 
 
 ### Business Logic Classes
 Responsible for application logic separate from UI.
@@ -66,6 +64,7 @@ Responsible for application logic separate from UI.
 Examples:
 • MapManager  
 • LocationProvider  
+• RouteProvider  
 • MapInteractionHandler  
 
 ### Repository Layer
@@ -73,13 +72,15 @@ Responsible for retrieving and managing data sources.
 
 Examples:
 • CampusRepo  
+• ShuttleRepo  
+• BuildingNameProvider
 
-### Utility / Helper Classes
-Responsible for small reusable functionality.
+### UI Models
+Responsible for aggregating all the individual pieces of data a view needs into a single object.
 
 Examples:
-• Route providers  
-• Data transformations  
+• BuildingInfo 
+• CalendarUiState 
 
 ---
 
@@ -99,34 +100,33 @@ These components are instead validated using **System and End-to-End tests**.
 
 ## Sprint 3 Unit Test Report
 
-Responsible Team Member(s):  
-**[Insert Name(s)]**
 
 | Metric | Value |
 |------|------|
-| Total Tests | ____ |
-| Passed | ____ |
-| Failed | ____ |
-| Ignored | ____ |
-| Success Rate | ____% |
+| Total Tests | 11 |
+| Passed | 11 |
+| Failed | 0 |
+| Ignored | 0 |
+| Success Rate | 100% |
 
-Evidence screenshot: (**INSERT ANDROID STUDIO TEST REPORT SCREENSHOT**)
+Evidence screenshot: 
+<img width="1880" height="686" alt="Screenshot (370)" src="https://github.com/user-attachments/assets/efc89e9a-bc70-4ef9-bff7-42e24ef3e2c2" />
+
 ---
 
 ## Sprint 4 Unit Test Report
 
-Responsible Team Member(s):  
-**[Insert Name(s)]**
-
 | Metric | Value |
 |------|------|
-| Total Tests | ____ |
-| Passed | ____ |
-| Failed | ____ |
-| Ignored | ____ |
-| Success Rate | ____% |
+| Total Tests | 162 |
+| Passed | 162 |
+| Failed | 0 |
+| Ignored | 0 |
+| Success Rate | 100% |
 
-Evidence screenshot:(**INSERT ANDROID STUDIO TEST REPORT SCREENSHOT**)
+Evidence screenshot:
+<img width="1890" height="768" alt="Screenshot (369)" src="https://github.com/user-attachments/assets/833bfeae-b350-47bd-8c2b-88d15ac8810f" />
+
 
 ---
 
