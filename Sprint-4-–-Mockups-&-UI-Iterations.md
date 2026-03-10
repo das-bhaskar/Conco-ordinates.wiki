@@ -7,8 +7,7 @@ This page contains the UI mockups created or updated during Sprint 4. The mockup
 <h2 align="center">Sprint 4 – UI Mockups</h2>
 
 <h3 align="left">User Story 4.1: Locate rooms on indoor maps</h3>
-<b align = "left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
-
+<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/156c2ddc-8c64-479b-a045-911918b7b6fc" />
@@ -21,7 +20,7 @@ This screen displays the final stage in which the indoor navigation system will 
 <hr/>
 
 <h3 align="left">User Story 4.2: Show Shortest Indoor Path</h3>
-<b align = "left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
+<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/01e25b41-02ab-4b63-9718-0d82fe6119cb" />
