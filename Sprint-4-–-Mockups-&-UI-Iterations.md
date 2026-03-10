@@ -7,7 +7,7 @@ This page contains the UI mockups created or updated during Sprint 4. The mockup
 <h2 align="center">Sprint 4 – UI Mockups</h2>
 
 <h3 align="left">User Story 4.1: Locate rooms on indoor maps</h3>
-<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to the granular room discovery and shortest-path calculation within complex building layouts using floor-by-floor mapping.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/156c2ddc-8c64-479b-a045-911918b7b6fc" />
@@ -20,7 +20,7 @@ This screen displays the final stage in which the indoor navigation system will 
 <hr/>
 
 <h3 align="left">User Story 4.2: Show Shortest Indoor Path</h3>
-<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to the granular room discovery and shortest-path calculation within complex building layouts using floor-by-floor mapping.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/01e25b41-02ab-4b63-9718-0d82fe6119cb" />
@@ -31,7 +31,7 @@ This screen represents the final stage of the indoor navigation process. At this
 <hr/>
 
 <h3 align="left">User Story 4.3: Support Accessibility Routes</h3>
-<b align = "left">Primary Personas: Dr. Alex Thompson & Maria Gonzalez</b>
+<b align = "left">Primary Personas: Dr. Alex Thompson(professor) & Maria Gonzalez(office worker), all have access to barrier-free routing (elevators/ramps) and screen-reader compatibility to ensure equitable campus access.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/a03be433-3855-4408-bf67-b7d484a17c5e" />
@@ -43,7 +43,7 @@ This screen represents the floor transition stage of the indoor navigation syste
 <hr/>
 
 <h3 align="left">User Story 4.4: Highlight Indoor Points of Interest</h3>
-<b align = "left">Primary Personas: Yuki Tanaka & Mohamed El-Hassan</b>
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to interactive resource guides by highlighting essential facilities with universal and high-contrast icons.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/a03be433-3855-4408-bf67-b7d484a17c5e" />
@@ -55,7 +55,7 @@ This screen uses floor-level selectors and category filters to overlay essential
 <hr/>
 
 <h3 align="left">User Story 4.5: Navigation Between Floors</h3>
-<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to vertical navigation logic along with guidance through elevators or stairs to maintain a continuous path between different floors.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/a03be433-3855-4408-bf67-b7d484a17c5e" />
@@ -67,7 +67,7 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <hr/>
 
 <h3 align="left">User Story 4.6: Inter-Campus Navigation</h3>
-<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to indoor and outdoor transit data to provide a seamless navigation experience between the SGW and Loyola campuses.</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/b2925815-6a1e-4d6f-aba3-123bf96a28f1" />
@@ -81,7 +81,7 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 
 
 <h3 align="left">User Story 4.7: Inter-Building Navigation</h3>
-<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b> 
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to indoor and outdoor transit data to provide a seamless navigation experience on the SGW campus.</b> 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/fc8eb6f3-ebe1-41d9-902e-0dc6d043d47e" />
@@ -95,7 +95,7 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 
 
 <h3 align="left">User Story 5.1: Locate outdoor point of interest</h3>
-<b align = "left">Primary Personas: Sara Washington & Yuki Tanaka</b> 
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to proximity-based discovery of local services, allowing them to find essential amenities within a specific radius of their location.</b> 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
@@ -108,7 +108,7 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <hr/>
 
 <h3 align="left">User Story 5.2: Directions to Outdoor POIs</h3>
-<b align = "left">Primary Personas: Yuki Tanaka & Mohamed El-Hassan</b> 
+<b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to facilitates city-scale wayfinding from the campus to external points of interest using clear, step-by-step pedestrian or transit routes.</b> 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
