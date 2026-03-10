@@ -39,7 +39,7 @@
 * [[Sprint 2 – Retrospective]]
 * [[Release 1 – Testing Report]]
 * [[Release 1 – Code Reviews]]
-* [[Release 1 – Quality Measurements]]
+* [[Release 1   Quality Measurements]]
 
 ---
 
