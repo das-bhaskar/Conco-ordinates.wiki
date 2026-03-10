@@ -81,4 +81,18 @@ The following pull requests addressed code quality issues identified during code
 | Technical Debt / Code Smells | PR #267 | Static analysis identified multiple maintainability issues, including function calls that should be replaced with indexed accessors, a method exceeding cognitive complexity limits, and unnecessary null-safe access operators, all of which increase technical debt and reduce code clarity. |
 | Technical Debt / Code Smells | PR #181 | Static analysis identified multiple maintainability and design issues, including hardcoded dispatchers, unused function parameters, high cognitive complexity, unused assigned values, excessive function parameters, and chained `if` statements that could be simplified. These issues increase technical debt and reduce code clarity and maintainability. |
 
+
+## Refactoring Actions and Code Quality Improvements
+
+The following refactoring actions were performed to address technical debt, reduce complexity, improve performance, and resolve issues detected by SonarQube static analysis.
+
+| Refactoring Area | Issue Identified | Action Taken | Impact on Code Quality |
+|------------------|------------------|--------------|------------------------|
+| Architecture | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
+| Performance Optimization | Inefficient building lookup using `.flatMap` and `.firstOrNull` causing repeated iteration | Introduced indexed lookup using `Map<String, Building>` in `MapViewModel` | Reduced lookup complexity from **O(n)** to **O(1)** and improved runtime performance |
+| State Management | Unused or inconsistent state variables in `WeekCalendarView.kt` flagged by SonarQube | Fixed state handling for `pendingEvent` and ensured it clears on Confirm, Cancel, and Dismiss actions | Eliminated potential UI race conditions and prevented stale UI states |
+| Security / Testability | `CalendarProvider` instantiated `OkHttpClient` internally, preventing safe network testing | Introduced **Dependency Injection** for `OkHttpClient` and API configuration | Enabled proper unit testing using mock servers and improved security test coverage |
+| Reliability | Error handling removed from route calculation logic during earlier refactor | Restored `try-catch` handling in `calculateRouteWithState` | Prevents crashes from API failures and improves application stability |
+| Code Convention | Minor Kotlin formatting and naming inconsistencies | Applied code formatting and naming standard corrections | Improved readability and compliance with Kotlin coding standards |
+
 ---
