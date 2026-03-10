@@ -7,7 +7,7 @@ This page contains the UI mockups created or updated during Sprint 3. The mockup
 
 <hr/>
 <h3>User Story 3.1: Connect to Google Calendar</h3>
-**Primary Personas:** Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Mohamed El-Hassan(Fine Arts Student).
+<b>Primary Personas:<b> Alexis Leblanc(biology student), Jordan Moreau(mechanical student), and Mohamed El-Hassan(Fine Arts Student).
 
 <p align="center">
   <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
