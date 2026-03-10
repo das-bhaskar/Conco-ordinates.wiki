@@ -130,7 +130,7 @@ Evidence screenshot:(**INSERT ANDROID STUDIO TEST REPORT SCREENSHOT**)
 
 ---
 
-# 6.2 Test Code Coverage (**INSERT ANDROID STUDIO TEST REPORT SCREENSHOT**)
+# 6.2 Test Code Coverage 
 
 Code coverage is used to measure how much of the application code is executed during testing.
 
@@ -151,34 +151,33 @@ The following metrics are reported:
 
 ## Sprint 3 Coverage Report
 
-Responsible Team Member(s):  
-**[Insert Name(s)]**
 
 | Coverage Type | Percentage |
 |---------------|------------|
-| Line Coverage | ____% |
-| Branch Coverage | ____% |
-| Method Coverage | ____% |
+| Line Coverage | 23% |
+| Branch Coverage | 24% |
+| Method Coverage | 25% |
 
 Coverage screenshot:
 
-(**INSERT JACOCO OR SONARQUBE COVERAGE SCREENSHOT**)
+<img width="1920" height="611" alt="Screenshot (368)" src="https://github.com/user-attachments/assets/e262511b-6417-44e4-872e-323052b625cf" />
+
 ---
 
 ## Sprint 4 Coverage Report
 
-Responsible Team Member(s):  
-**[Insert Name(s)]**
+
 
 | Coverage Type | Percentage |
 |---------------|------------|
-| Line Coverage | ____% |
-| Branch Coverage | ____% |
-| Method Coverage | ____% |
+| Line Coverage | 80% |
+| Branch Coverage | 62% |
+| Method Coverage | 83% |
 
 Coverage screenshot:
 
-**INSERT COVERAGE SCREENSHOT**
+<img width="1920" height="716" alt="Screenshot (367)" src="https://github.com/user-attachments/assets/fdbc20b8-8d94-48a5-84c5-8907aebfdcde" />
+
 
 
 ---
