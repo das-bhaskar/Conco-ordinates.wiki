@@ -44,7 +44,7 @@
 * [[Sprint 3 – Retrospective]]
 * [[Sprint 4 – Summary]]
 * [[Sprint 4 – Retrospective]]
-* [[Sprint 3–4 – Testing Report]]
+* [[Release 2 – Testing Report]]
 * [[Release 2 – Code Reviews]]
 * [[Release 2 – Quality Measurements]]
 
