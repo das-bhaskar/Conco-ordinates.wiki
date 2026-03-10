@@ -29,7 +29,22 @@ This selection interface allows users to choose a specific email account or cale
 
 <hr/>
 
-<h3>User Story 3.3: Find classroom from next calendar event </h3>
+<h3>User Story 3.3: Find classroom from next calendar event</h3>
+<p align="center">
+<img width="897" height="810" alt="Screenshot (373)" src="https://github.com/user-attachments/assets/90ec930e-7fc8-464a-b470-c14de2ba35ff" />
+
+  <img width="700" height="600" alt="Calendar Overview Page"
+       src="https://github.com/user-attachments/assets/ed598cf5-e0ab-4510-a70f-9eb579323813" />
+
+</p>
+
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+<b>Description:</b><br/>
+These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
+</div>
+
+<hr/>
+<h3>User Story 3.4: Generate Directions to Next Class </h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/c4aa9555-50ed-4c4f-83b6-91e8bb1f4c62" />
@@ -42,18 +57,7 @@ This screen provides a map-centric administrative view for monitoring spatial en
 
 <hr/>
 
-<h3>User Story</h3>
-<p align="center">
-  <img width="700" height="600" alt="Calendar Overview Page"
-       src="https://github.com/user-attachments/assets/ed598cf5-e0ab-4510-a70f-9eb579323813" />
-</p>
 
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-<b>Description:</b><br/>
-These views provide detailed information for selected scheduled entries within the calendar interface. They present contextual metadata such as title, time range, and location using an overlay and/or a persistent detail panel. From a technical standpoint, the UI binds selection state to the active calendar entity and retrieves event-specific data from backend scheduling services to support inspection and coordination workflows.
-</div>
-
-<hr/>
 
 
 
