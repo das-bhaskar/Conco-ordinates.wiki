@@ -61,6 +61,16 @@ This screen represents the floor transition stage of the indoor navigation syste
 <h3 align="center">Room Level Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/01e25b41-02ab-4b63-9718-0d82fe6119cb" />
+</p>
+ <b>Description:</b><br/>
+This screen represents the final stage of the indoor navigation process. At this screen, the user will be shown the building and the floor plan of the building. The building’s floor plan displays the different rooms and the labels for the different classrooms. A series of arrows on the map show the user the different steps the user must take to reach the classroom that they want to visit. The destination classroom is highlighted on the map for the user to see. The vertical navigation options are also visible on this screen, which includes options for taking the elevators or stairs to different floors in the building. The floor selector allows the user to pick the floor that they would like to navigate to. There is also an accessibility mode for individuals with mobility impairments. This mode will allow users to navigate to their destination using only the elevators. Once inside the building, the indoor navigation system will allow the user to successfully reach their destination.
+</div>
+<hr/>
+<hr/>
+<h3 align="center">Room Level Guidance</h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/156c2ddc-8c64-479b-a045-911918b7b6fc" />
 </p>
 
@@ -69,6 +79,7 @@ This screen represents the floor transition stage of the indoor navigation syste
 This screen displays the final stage in which the indoor navigation system will show users the various hallways in the building and the specific classroom or destination room that the users are looking for. The screen also features the building’s floor plan, indicating the names of the rooms and arrows that indicate the way to follow to reach the desired location. By combining these features, such as the indoor layout, the ability to identify the rooms, and the directional information, the system allows users to easily find their classroom once they are inside the building and on the correct floor. This feature completes the navigation process, from outdoor to indoor navigation.
 </div>
 <hr/>
+
 
 <h3 align="center">Sprint 4 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
