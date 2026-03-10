@@ -15,7 +15,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
 <h3 align="center">Route Planning</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/5a0a5e25-a0e2-4c21-82b6-359c86e35591" />
+       src="https://github.com/user-attachments/assets/b2925815-6a1e-4d6f-aba3-123bf96a28f1" />
 </p>
 <div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
@@ -26,7 +26,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
 <h3 align="center">Outdoor Navigation</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/dff15a55-3463-45de-8d6a-5b437d78354c" />
+       src="https://github.com/user-attachments/assets/fc8eb6f3-ebe1-41d9-902e-0dc6d043d47e" />
 </p>
 <div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
@@ -40,8 +40,9 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
 <h3 align="center">Floor Transition Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/12b973a8-622b-4147-9b0d-3dc06af0a1e2" />
+       src="https://github.com/user-attachments/assets/c491ffb3-69f3-492d-b52d-6280763ec183" />
 </p>
+
 <div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
 This screen represents the outdoor navigation within the Concordia campus towards the destination building. Once the route has been generated, the user will see the walking route highlighted on the campus map as well as see navigation instructions on the screen. As the user approaches the destination, contextual information such as entry instructions for the building and estimated time of arrival will be provided. The navigation display also shows the time and distance remaining to the destination. This functionality allows the campus map to be integrated with the indoor navigation system, permitting the outdoor and indoor navigation to be seamlessly connected.
@@ -51,8 +52,9 @@ This screen represents the outdoor navigation within the Concordia campus toward
 <h3 align="center">Room Level Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/c34ee583-db3b-4a37-9f3a-a9904a924af3" />
+       src="https://github.com/user-attachments/assets/156c2ddc-8c64-479b-a045-911918b7b6fc" />
 </p>
+
 <div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
 This screen displays the final stage in which the indoor navigation system will show users the various hallways in the building and the specific classroom or destination room that the users are looking for. The screen also features the building’s floor plan, indicating the names of the rooms and arrows that indicate the way to follow to reach the desired location. By combining these features, such as the indoor layout, the ability to identify the rooms, and the directional information, the system allows users to easily find their classroom once they are inside the building and on the correct floor. This feature completes the navigation process, from outdoor to indoor navigation.
