@@ -8,6 +8,7 @@ This page contains the UI mockups created or updated during Sprint 4. The mockup
 
 <h3 align="left">User Story 4.1: Locate rooms on indoor maps</h3>
 <b align="left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
+
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/156c2ddc-8c64-479b-a045-911918b7b6fc" />
