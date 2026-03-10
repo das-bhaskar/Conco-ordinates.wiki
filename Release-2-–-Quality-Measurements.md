@@ -44,6 +44,17 @@ The following pull requests addressed code quality issues identified during code
 | Technical Debt | PR #169 | Highlighted multiple code smells by removing unused function parameters (`context`, `onDismiss`) from `BuildingInfoPopup.kt` and completing the implementation referenced in a TODO comment to improve maintainability and code clarity. |
 | Technical Debt / Code Convention | PR #177 | Static analysis identified code quality issues including an interface that should be converted to a functional interface and unused imports that should be removed to improve maintainability and code cleanliness. |
 
+## Refactoring Actions for Code Quality Issues
+
+The following refactoring actions were performed to address technical debt and code convention issues identified during code reviews and static analysis.
+
+| PR | Issue Type | Refactoring Technique | Refactoring Description | Impact |
+|----|------------|----------------------|-------------------------|--------|
+| PR #166 | Technical Debt | **Interface Simplification / Functional Interface Refactoring** | Refactored the `RouteProvider` interface into a functional interface by ensuring it contains a single abstract method. This allows the use of lambda expressions and simplifies implementation. | Improves readability, reduces boilerplate code, and simplifies maintainability. |
+| PR #167 | Technical Debt / Code Convention | **Code Cleanup Refactoring** | Removed unused imports, deleted unused private methods, and eliminated commented-out code. Refactored an interface into a functional interface where appropriate. | Reduces clutter, improves readability, and aligns the codebase with clean code standards. |
+| PR #169 | Technical Debt | **Remove Unused Parameters & Resolve TODO Refactoring** | Removed unused parameters (`context`, `onDismiss`) from `BuildingInfoPopup.kt` and completed the implementation referenced in a TODO comment. | Simplifies method signatures, reduces confusion, and improves maintainability. |
+| PR #177 | Technical Debt / Code Convention | **Static Analysis Refactoring** | Converted an interface to a functional interface and removed unused imports as recommended by static analysis tools. | Improves code clarity, enforces coding standards, and reduces technical debt. |
+
 
 ---
 
@@ -86,7 +97,7 @@ The following pull requests addressed code quality issues identified during code
 
 The following refactoring actions were performed to address technical debt, reduce complexity, improve performance, and resolve issues detected by SonarQube static analysis.
 
-| Refactoring Area | PR  | Issue Identified | Action Taken | Impact on Code Quality |
+| Refactoring Area | Link to Refactoring  | Issue Identified | Action Taken | Impact on Code Quality |
 |------------------|------------------|------------------|--------------|------------------------|
 | Architecture | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
 | Performance Optimization | [Link to WeekCalendarView.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-0395606c896f68eb25ea0eac45d7ee6041ce3ae8a74070979431f21edb6eba49R135-R142) | Inefficient building lookup using `.flatMap` and `.firstOrNull` causing repeated iteration | Introduced indexed lookup using `Map<String, Building>` in `MapViewModel` | Reduced lookup complexity from **O(n)** to **O(1)** and improved runtime performance |
