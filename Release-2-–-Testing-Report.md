@@ -62,25 +62,25 @@ Examples:
 Responsible for application logic separate from UI.
 
 Examples:
-• MapManager  
-• LocationProvider  
-• RouteProvider  
-• MapInteractionHandler  
+* MapManager
+* LocationProvider  
+* RouteProvider  
+* MapInteractionHandler  
 
 ### Repository Layer
 Responsible for retrieving and managing data sources.
 
 Examples:
-• CampusRepo  
-• ShuttleRepo  
-• BuildingNameProvider
+* CampusRepo  
+* ShuttleRepo  
+* BuildingNameProvider
 
 ### UI Models
 Responsible for aggregating all the individual pieces of data a view needs into a single object.
 
 Examples:
-• BuildingInfo 
-• CalendarUiState 
+* BuildingInfo 
+* CalendarUiState 
 
 ---
 
