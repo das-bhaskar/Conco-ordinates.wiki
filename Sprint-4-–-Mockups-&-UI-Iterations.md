@@ -47,8 +47,6 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
 
 <hr/>
 
-<hr/>
-
 <h3 align="center">Floor Transition Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
