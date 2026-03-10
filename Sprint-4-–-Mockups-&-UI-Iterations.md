@@ -56,6 +56,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
   <b>Description:</b><br/>
 This screen represents the floor transition stage of the indoor navigation system. If the destination is on a different floor, the user will be directed to the nearest elevator or staircase. The navigation instructions are visible at the top of the screen and show the user the arrows to follow to reach the relevant floor. The screen also shows where the user is in the building and which navigation mode the user has chosen. The user can navigate the building using either the regular student mode or accessibility mode for students with disabilities. The floor level indicator allows the user to see which floor they are on and which floor they need to change to. This feature makes it easier for the user to navigate the floors of the building and ensures that the experience remains smooth and accessible for all students.
 </div>
+<hr/>
 <h3 align="center">Room Level Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
