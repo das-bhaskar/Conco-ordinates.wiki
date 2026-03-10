@@ -206,14 +206,14 @@ If improvements are required, the product owner leaves feedback for further iter
 
 ## Acceptance Tests for Sprint 3
 
-Acceptance tests for Sprint 3 can be accessed using the following link:
-[Acceptance Tests for Sprint 3](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%203%22)
+Closed acceptance tests for Sprint 3 can be accessed using the following link:
+[Acceptance Tests for Sprint 3](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%203%22%20state%3Aclosed)
 
 
 ## Acceptance Tests for Sprint 4
 
 Acceptance tests for Sprint 4 can be accessed using the following link:
-[Acceptance Tests for Sprint 4](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%204%22&page=2)
+[Acceptance Tests for Sprint 4](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%204%22%20state%3Aclosed)
 
 
 ---
