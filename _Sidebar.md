@@ -23,8 +23,6 @@
 * [[Sprint 2 – Mockups & UI Iterations]]
 * [[Sprint 3 – Mockups & UI Iterations]]
 * [[Sprint 4 – Mockups & UI Iterations]]
-* [[Sprint 5 – Mockups & UI Iterations]]
-* [[Sprint 6 – Mockups & UI Iterations]]
 
 ---
 
@@ -35,7 +33,7 @@
 * [[Sprint 2 – Summary]]
 * [[Sprint 2 – Retrospective]]
 * [[Release 1 – Code Reviews]]
-* [[Sprint 1–2 – Testing Report]]
+* [[Release 1 – Testing Report]]
 * [[Release 1 - Quality Measurements]]
 
 ---
