@@ -40,7 +40,7 @@ The following links provide visibility into bug tracking for Sprint 2:
 
 ### Open bug issues (Sprint 2):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+2”
-] (https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22)
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%202%22)
 
  ---
 
@@ -81,4 +81,4 @@ Sprint 4 focused on implementing core application features using the updated pro
 
 ### Open bug issues (Sprint 4):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+4”
-] (https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22)
+](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22)
