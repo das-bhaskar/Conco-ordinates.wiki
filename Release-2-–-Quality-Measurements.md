@@ -44,11 +44,6 @@ The following pull requests addressed code quality issues identified during code
 | Technical Debt | PR #169 | Highlighted multiple code smells by removing unused function parameters (`context`, `onDismiss`) from `BuildingInfoPopup.kt` and completing the implementation referenced in a TODO comment to improve maintainability and code clarity. |
 | Technical Debt / Code Convention | PR #177 | Static analysis identified code quality issues including an interface that should be converted to a functional interface and unused imports that should be removed to improve maintainability and code cleanliness. |
 
-| Refactoring Area | Link to Refactoring  | Issue Identified | Action Taken | Impact on Code Quality |
-|------------------|------------------|------------------|--------------|------------------------|
-| Method | [Link to MapViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR366) | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
-| Performance Optimization | [Link to WeekCalendarView.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-0395606c896f68eb25ea0eac45d7ee6041ce3ae8a74070979431f21edb6eba49R135-R142) | Inefficient building lookup using `.flatMap` and `.firstOrNull` causing repeated iteration | Introduced indexed lookup using `Map<String, Building>` in `MapViewModel` | Reduced lookup complexity from **O(n)** to **O(1)** and improved runtime performance |
-| State Management | [Link to CalendarScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6343d516ea321fa5f992c1e3af224e6aa780af92d29c19a83669cbb9271ccf71R58-R64) | Unused or inconsistent state variables in `WeekCalendarView.kt` flagged by SonarQube | Fixed state handling for `pendingEvent` and ensured it clears on Confirm, Cancel, and Dismiss actions | Eliminated potential UI race conditions and prevented stale UI states |
 
 
 
