@@ -55,6 +55,18 @@ This screen uses floor-level selectors and category filters to overlay essential
 </div>
 <hr/>
 
+<h3 align="left">User Story 4.5: Navigation Between Floors</h3>
+<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/a03be433-3855-4408-bf67-b7d484a17c5e" />
+</p>
+<div align="center" style="max-width:700px; margin:auto;">
+  <b>Description:</b><br/>
+The multi-floor navigation screen uses a textual cues to visualize the path from a starting room on one floor to a destination on another. To assist users , the UI prioritizes elevators and provides step-by-step text instructions for each transition point, such as "Exit Elevator at Floor 4." This cross-floor logic ensures a continuous, accessible route that dynamically updates as the user moves between building levels.
+</div>
+<hr/>
+
 <h3 align="center">Route Planning</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
