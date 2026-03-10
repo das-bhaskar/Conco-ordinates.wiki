@@ -39,7 +39,7 @@
 * [[Sprint 2 – Retrospective]]
 * [[Sprint 2 – Mockups & UI Updates]]
 * [[Release 1 – Code Reviews]]
-* [[Sprint 1–2 – Testing Report]]
+* [[Release 1 – Testing Report]]
 
 ---
 
