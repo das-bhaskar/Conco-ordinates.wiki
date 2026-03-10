@@ -43,6 +43,18 @@ This screen represents the floor transition stage of the indoor navigation syste
 </div>
 <hr/>
 
+<h3 align="left">User Story 4.4: Highlight Indoor Points of Interest</h3>
+<b align = "left">Primary Personas: Yuki Tanaka & Mohamed El-Hassan</b>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/a03be433-3855-4408-bf67-b7d484a17c5e" />
+</p>
+<div align="center" style="max-width:700px; margin:auto;">
+  <b>Description:</b><br/>
+This screen uses floor-level selectors and category filters to overlay essential icons like washrooms, and elevators directly onto the building map. To ensure universal access, the UI adapts with ISO-standard pictograms for language-neutral navigation, high-contrast shapes for color-blind users, and audio-spatial announcements for those with visual impairments. This design transforms static floor plans into an interactive, multi-sensory guide that prioritizes the closest accessible facilities based on the user's current location.
+</div>
+<hr/>
+
 <h3 align="center">Route Planning</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
