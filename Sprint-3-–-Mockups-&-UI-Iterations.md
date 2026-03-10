@@ -6,7 +6,7 @@ This page contains the UI mockups created or updated during Sprint 3. The mockup
 <h2 align="center">Sprint 3 – UI Mockups</h2>
 
 <hr/>
-<h3>User Story 3.1: </h3>
+<h3>User Story 3.1: Connect to Google Calendar</h3>
 <p align="center">
   <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
 </p>
@@ -19,7 +19,7 @@ This schedule screen uses a burgundy-accented weekly navigator to highlight the 
 
 <h3>Schedule Management Page</h3>
 <p align="center">
-  <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
+ <img width="1025" height="682" alt="Screenshot (372)" src="https://github.com/user-attachments/assets/bb7cb51f-6ae9-4a5b-8860-f273f3faeb24" />
 </p>
 
 <div align="center" style="max-width: 650px; margin: 0 auto;">
