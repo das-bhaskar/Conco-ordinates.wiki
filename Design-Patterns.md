@@ -62,7 +62,8 @@ Source Code:
 
 The Observer pattern is used to keep the user interface completely synchronized with the app state. Indeed, in our project, this pattern is implemented through Jetpack Compose’s reactive state system. The **ViewModels** show observable state values using **mutableStateOf**, which allows UI components to automatically react to changes in the app state. For example, **CalendarViewModel** exposes a **CalendarState** object and related values such as **weekEvents** and **nextUpcomingEvent**. These values are seen by UI elements such as **CalendarScreen, WeekCalendarView, and NextClassPill**. When the state has a change, the Compose framework automatically changes in its turn the affected UI components. A similar mechanism is used in the map feature, where **MapViewModel** exposes **uiBuildingState**, which is observed by **MapScreen**. Indeed, this approach removes the need for manual listeners or callbacks and makes sure that the UI always shows the latest app state.
 
-Source Code: \n
+Source Code: 
+
 • [CalendarViewModel.kt](http://calendarviewmodel.kt/) (app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt)
 • [MapViewModel.kt](http://mapviewmodel.kt/) (app/src/main/java/com/example/myapplication/ui/viewmodel/[MapViewModel.kt](http://mapviewmodel.kt/))
 • [CalendarScreen.kt](http://calendarscreen.kt/) (app/src/main/java/com/example/myapplication/ui/screens/CalendarScreen.kt)
@@ -80,7 +81,7 @@ Source Code:
 
 The Value Object pattern is used to represent domain data as immutable objects that hold meaning but do not contain complicated behavior. In our project, classes such as **ParsedLocation, LocationResult, and ResolvedCalendarEvent** are implemented as value objects. Indeed, these objects encapsulate the structured data that is shared across the app. For example, **ResolvedCalendarEvent** combines both **CalendarEvent** and a **LocationResult**, which allows the UI to show event information as well as the parsed location details together. Furthermore, since these objects are immutable, they can safely be passed between components without introducing any side effects. Thus, this improves reliability and makes for a better domain model, simplifying the system.
 
-Source Code: /n
+Source Code: 
 • ParsedLocation (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
 • [LocationResolver.kt](http://locationresult.kt/) (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
 
