@@ -7,7 +7,7 @@ This page contains the UI mockups created or updated during Sprint 4. The mockup
 <h2 align="center">Sprint 4 – UI Mockups</h2>
 
 <h3 align="left">User Story 4.1: Locate rooms on indoor maps</h3>
-<b align="left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
+<b align = "left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
@@ -21,7 +21,7 @@ This screen displays the final stage in which the indoor navigation system will 
 <hr/>
 
 <h3 align="left">User Story 4.2: Show Shortest Indoor Path</h3>
-<b align="left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
+<b align = "left">Primary Personas: Jordan Moreau & Alexis Leblanc</b>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/01e25b41-02ab-4b63-9718-0d82fe6119cb" />
@@ -95,7 +95,8 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <hr/>
 
 
-<h3 align="center">Route Planning</h3>
+<h3 align="left">User Story 5.1: Locate outdoor point of interest</h3>
+<b align = "left">Primary Personas: Sara Washington & Yuki Tanaka</b> 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
@@ -107,7 +108,18 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 </div>
 <hr/>
 
+<h3 align="left">User Story 5.2: Directions to Outdoor POIs</h3>
+<b align = "left">Primary Personas: Yuki Tanaka & Mohamed El-Hassan</b> 
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
+</p>
 
+<div>
+  <b>Description:</b><br/>
+ This screen allows the user to review the route that has been generated. Once the user has chosen the starting and ending location, the navigation system will calculate the best route to take the user across the Concordia campus. This screen will display information about the route, such as the travel time, distance, and arrival time. The user can also choose different modes of travel, although walking is the default mode. The route preview allows the user to view the route that will be used to navigate the campus on the map. This screen allows students to ensure that they are following the best route to their desired destination on campus.
+</div>
+<hr/>
 
 <h3 align="center">Sprint 4 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
