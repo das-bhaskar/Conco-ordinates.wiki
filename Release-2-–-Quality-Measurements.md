@@ -88,6 +88,9 @@ The following pull requests addressed code quality issues identified during code
 
 The following refactoring actions were performed to address technical debt, reduce complexity, improve performance, and resolve issues detected by SonarQube static analysis.
 
+---
+
+
 | Refactoring Area | Link to Refactoring  | Issue Identified | Action Taken | Impact on Code Quality |
 |------------------|------------------|------------------|--------------|------------------------|
 | Architecture | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
