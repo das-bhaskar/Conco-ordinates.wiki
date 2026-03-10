@@ -79,19 +79,10 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 </div>
 
 <hr/>
-<h3 align="center">Route Planning</h3>
-<p align="center">
-  <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
-</p>
 
-<div>
-  <b>Description:</b><br/>
- This screen allows the user to review the route that has been generated. Once the user has chosen the starting and ending location, the navigation system will calculate the best route to take the user across the Concordia campus. This screen will display information about the route, such as the travel time, distance, and arrival time. The user can also choose different modes of travel, although walking is the default mode. The route preview allows the user to view the route that will be used to navigate the campus on the map. This screen allows students to ensure that they are following the best route to their desired destination on campus.
-</div>
-<hr/>
 
-<h3 align="center">Outdoor Navigation</h3>
+<h3 align="left">User Story 4.7: Inter-Building Navigation</h3>
+<b align = "left">Primary Personas: Alexis Leblanc & Jordan Moreau</b> 
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
        src="https://github.com/user-attachments/assets/fc8eb6f3-ebe1-41d9-902e-0dc6d043d47e" />
@@ -104,7 +95,17 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <hr/>
 
 
+<h3 align="center">Route Planning</h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
+</p>
 
+<div>
+  <b>Description:</b><br/>
+ This screen allows the user to review the route that has been generated. Once the user has chosen the starting and ending location, the navigation system will calculate the best route to take the user across the Concordia campus. This screen will display information about the route, such as the travel time, distance, and arrival time. The user can also choose different modes of travel, although walking is the default mode. The route preview allows the user to view the route that will be used to navigate the campus on the map. This screen allows students to ensure that they are following the best route to their desired destination on campus.
+</div>
+<hr/>
 
 
 
