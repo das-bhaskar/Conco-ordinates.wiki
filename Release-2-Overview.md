@@ -6,8 +6,6 @@ Release 2 marks a **critical transition** in the project. While **Release 1** fo
 
 ## 1. Architectural Maturity & Design Patterns
 
-During this stage, the focus moves from *“just making it work”* to *“making it right.”*
-
 ### Key Objectives
 - Implement **formal design patterns** in the application.
 - Move beyond basic refactoring (such as Dependency Injection).
@@ -15,11 +13,6 @@ During this stage, the focus moves from *“just making it work”* to *“makin
   - Singleton
   - Observer
   - Factory
-
-### Justification Requirement
-Each design pattern must include:
-- A description of **where it is implemented in the project**
-- A justification explaining **why this pattern solves a specific problem** in the application (e.g., Campus Navigation or Health App).
 
 ---
 
@@ -30,7 +23,7 @@ Release 2 emphasizes a **mature testing strategy**.
 ### Automated Testing
 By the end of **Sprint 4**, every implemented feature must include:
 - **System tests**
-- **UI tests** (e.g., using Espresso or ComposeTestRule)
+- **UI tests** 
 
 ### Regression Management
 If an existing feature breaks:
@@ -79,10 +72,6 @@ Whenever code is improved or refactored:
 - The change should be **tagged**
 - A **reference should be included in the project report**
 
-Example:
-- MapViewModel refactor
-- Architecture improvements
-- Code simplification
 
 ---
 
@@ -94,6 +83,6 @@ Example:
 | **Design** | Introduction of design patterns | Documented pattern implementations |
 | **Quality** | Zero regressions & SonarQube compliance | Updated code quality report |
 | **UX** | Preparation for full usability evaluation | Pilot usability test results |
-| **Final** | Release 2 presentation | Demonstration of improvements and progress |
+
 
 ---
