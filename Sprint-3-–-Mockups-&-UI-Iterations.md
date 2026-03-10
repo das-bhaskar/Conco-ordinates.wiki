@@ -5,25 +5,8 @@ This page contains the UI mockups created or updated during Sprint 3. The mockup
 
 <h2 align="center">Sprint 3 – UI Mockups</h2>
 
-<h3 align="center">Page Types</h3>
-<p align="center">
-Administrative Map Overview · Administrative Home Page · Schedule Management Page · Calendar Overview Page · Monthly Calendar View · Event Details Views
-</p>
-
 <hr/>
 
-<h3 align="center">Administrative Map Overview</h3>
-<p align="center">
-  <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/c4aa9555-50ed-4c4f-83b6-91e8bb1f4c62" />
-</p>
-
-<div align="center" style="max-width: 650px; margin: 0 auto;">
-<b>Description:</b><br/>
-This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
-</div>
-
-<hr/>
 
 <h3 align="center">Schedule Management Page</h3>
 <p align="center">
@@ -51,7 +34,22 @@ These views provide detailed information for selected scheduled entries within t
 
 <hr/>
 
+<h3>User Story </h3>
+<p align="center">
+  <img width="600" height="550" alt="Administrative Map Overview"
+       src="https://github.com/user-attachments/assets/c4aa9555-50ed-4c4f-83b6-91e8bb1f4c62" />
+</p>
+
+<div align="center" style="max-width: 650px; margin: 0 auto;">
+<b>Description:</b><br/>
+This screen provides a map-centric administrative view for monitoring spatial entities within the system. It extends the core map functionality with privileged controls, enabling administrators to inspect locations and navigate to related operational features. The interface consumes secured backend endpoints for retrieving location data and overlays administrative UI components on top of the map layer.
+</div>
+
+<hr/>
+
 <h3 align="center">Sprint 3 – UI Summary</h3>
 <div align="center" style="max-width: 700px; margin: 0 auto;">
 The Sprint 3 mockups focus on operational workflows centered around scheduling and calendar navigation, supported by an administrative map overview. These interfaces introduce time-based coordination features and privileged views that extend the core user-facing experience. Architecturally, Sprint 3 emphasizes temporal state management, protected routing, and secure integration with backend scheduling services.
+
+
 </div>
