@@ -26,8 +26,7 @@
 * [[Sprint 2 – Mockups & UI Iterations]]
 * [[Sprint 3 – Mockups & UI Iterations]]
 * [[Sprint 4 – Mockups & UI Iterations]]
-* [[Sprint 5 – Mockups & UI Iterations]]
-* [[Sprint 6 – Mockups & UI Iterations]]
+
 
 ---
 
