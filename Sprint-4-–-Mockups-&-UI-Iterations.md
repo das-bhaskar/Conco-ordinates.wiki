@@ -67,7 +67,6 @@ This screen represents the floor transition stage of the indoor navigation syste
 This screen represents the final stage of the indoor navigation process. At this screen, the user will be shown the building and the floor plan of the building. The building’s floor plan displays the different rooms and the labels for the different classrooms. A series of arrows on the map show the user the different steps the user must take to reach the classroom that they want to visit. The destination classroom is highlighted on the map for the user to see. The vertical navigation options are also visible on this screen, which includes options for taking the elevators or stairs to different floors in the building. The floor selector allows the user to pick the floor that they would like to navigate to. There is also an accessibility mode for individuals with mobility impairments. This mode will allow users to navigate to their destination using only the elevators. Once inside the building, the indoor navigation system will allow the user to successfully reach their destination.
 </div>
 <hr/>
-<hr/>
 <h3 align="center">Room Level Guidance</h3>
 <p align="center">
   <img width="600" height="550" alt="Administrative Map Overview"
