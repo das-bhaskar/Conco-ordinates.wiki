@@ -4,7 +4,7 @@ As part of our architectural evolution, we moved from a "God Activity" model to 
 
 ## Refactoring Activity Table
 
-| Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
+| Refactoring Type | Commit Link & Modified Lines | Explanation for Refactoring |
 | :--- | :--- | :--- |
 | **Move Method** | [Link to MapsActivity](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes/a5274808bfdc950b2ffa0a26da530df0d2704a81#diff-40910bece83c1042434e808e5a479fdb31e6ea0ba71d7844f2fdce492afdaf98L1) | Transferred coordinate math and building detection logic from the Activity to `MapViewModel` and `CampusRepo` to resolve the "bloated" Activity issue. |
 | **Extract Class** | [Link to MapViewModel](https://github.com/das-bhaskar/Conco-ordinates/pull/167/changes/a5274808bfdc950b2ffa0a26da530df0d2704a81#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR1) | Created the ViewModel to act as a lifecycle-aware "command center," protecting calculations from resets during screen rotations. |
@@ -39,7 +39,7 @@ During this sprint, the project underwent several architectural and structural r
 
 
 
-| Refactoring Type | Commit Link & Modified Lines | Reason for Refactoring |
+| Refactoring Type | Commit Link & Modified Lines | Explanation for Refactoring |
 |---|---|---|
 | Extract Class / Move Method | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | UI logic was moved from `MapsActivity.kt` into composable components such as `MapScreen.kt` to avoid a God Activity and improve separation of concerns. |
 | Parameterize Constructor | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | Refactored MapLocationProvider to accept fusedLocationClient as a dependency. This removed Tight Coupling and allowed for Unit Testing using a Mock location provider, increasing overall code testability. |
