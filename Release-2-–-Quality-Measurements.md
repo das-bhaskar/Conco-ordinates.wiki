@@ -86,9 +86,9 @@ The following pull requests addressed code quality issues identified during code
 
 The following refactoring actions were performed to address technical debt, reduce complexity, improve performance, and resolve issues detected by SonarQube static analysis.
 
-| Refactoring Area | Issue Identified | Action Taken | Impact on Code Quality |
-|------------------|------------------|--------------|------------------------|
-| Architecture | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
+| Refactoring Area | PR  | Issue Identified | Action Taken | Impact on Code Quality |
+|------------------|------------------|------------------|--------------|------------------------|
+| Architecture | [Link to MapScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6674844ac56c1045097998b93b450725744975ef25739b5b09f43d13a8c37dbeR58) | `MapsActivity.kt` was becoming a "God Object" handling UI logic, navigation state, and dependency management | Extracted UI logic into `ui/screens` package (`MapScreen.kt`, `CalendarScreen.kt`) and introduced Jetpack Navigation | Reduced cognitive complexity and improved maintainability by applying the **Single Responsibility Principle** |
 | Performance Optimization | Inefficient building lookup using `.flatMap` and `.firstOrNull` causing repeated iteration | Introduced indexed lookup using `Map<String, Building>` in `MapViewModel` | Reduced lookup complexity from **O(n)** to **O(1)** and improved runtime performance |
 | State Management | Unused or inconsistent state variables in `WeekCalendarView.kt` flagged by SonarQube | Fixed state handling for `pendingEvent` and ensured it clears on Confirm, Cancel, and Dismiss actions | Eliminated potential UI race conditions and prevented stale UI states |
 | Security / Testability | `CalendarProvider` instantiated `OkHttpClient` internally, preventing safe network testing | Introduced **Dependency Injection** for `OkHttpClient` and API configuration | Enabled proper unit testing using mock servers and improved security test coverage |
