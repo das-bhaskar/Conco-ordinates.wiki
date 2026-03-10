@@ -44,7 +44,7 @@ Route Planning · Outdoor Navigation · Floor Transition Guidance · Room Level 
 </p>
 <div align="center" style="max-width:700px; margin:auto;">
   <b>Description:</b><br/>
-This screen represents the outdoor navigation within the Concordia campus towards the destination building. Once the route has been generated, the user will see the walking route highlighted on the campus map as well as see navigation instructions on the screen. As the user approaches the destination, contextual information such as entry instructions for the building and estimated time of arrival will be provided. The navigation display also shows the time and distance remaining to the destination. This functionality allows the campus map to be integrated with the indoor navigation system, permitting the outdoor and indoor navigation to be seamlessly connected.
+This screen represents the floor transition stage of the indoor navigation system. If the destination is on a different floor, the user will be directed to the nearest elevator or staircase. The navigation instructions are visible at the top of the screen and show the user the arrows to follow to reach the relevant floor. The screen also shows where the user is in the building and which navigation mode the user has chosen. The user can navigate the building using either the regular student mode or accessibility mode for students with disabilities. The floor level indicator allows the user to see which floor they are on and which floor they need to change to. This feature makes it easier for the user to navigate the floors of the building and ensures that the experience remains smooth and accessible for all students.
 </div>
 
 <hr/>
