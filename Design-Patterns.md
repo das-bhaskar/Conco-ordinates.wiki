@@ -76,9 +76,9 @@ Source Code:
 • CalendarScreen.kt ([app/src/main/java/com/example/myapplication/ui/screens/CalendarScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6343d516ea321fa5f992c1e3af224e6aa780af92d29c19a83669cbb9271ccf71R1))
 
 
-## State machine pattern:
+## State pattern:
 
-The State Machine pattern is used in the calendar feature to represent the lifecycle of the UI in a clear and comprehensive manner. Indeed, instead of relying on many boolean flags to represent all the different states of the interface, the system defines a sealed class called **CalendarState**. This class models all the possible states that the calendar screen can be in, including **Idle, Loading, SelectingCalendar, and Error**. So, because the state is implemented as a sealed class, the compiler makes sure that all possible states are to be handled explicitly in when expressions. This makes sure that there is no state that is accidentally ignored. The state transitions are simply managed inside **CalendarViewModel**, while the UI observes the current state and gives the appropriate interface in its turn. This approach makes ambiguous or impossible UI states disappear and also makes the overall application behavior easier to understand and maintain.
+The State pattern is used in the calendar feature to represent the lifecycle of the UI in a clear and comprehensive manner. Indeed, instead of relying on many boolean flags to represent all the different states of the interface, the system defines a sealed class called **CalendarState**. This class models all the possible states that the calendar screen can be in, including **Idle, Loading, SelectingCalendar, and Error**. So, because the state is implemented as a sealed class, the compiler makes sure that all possible states are to be handled explicitly in when expressions. This makes sure that there is no state that is accidentally ignored. The state transitions are simply managed inside **CalendarViewModel**, while the UI observes the current state and gives the appropriate interface in its turn. This approach makes ambiguous or impossible UI states disappear and also makes the overall application behavior easier to understand and maintain.
 
 Source Code:
 
