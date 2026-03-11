@@ -97,13 +97,12 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <h3 align="left">User Story 5.1: Locate outdoor point of interest</h3>
 <b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to proximity-based discovery of local services, allowing them to find essential amenities within a specific radius of their location.</b> 
 <p align="center">
-  <img width="600" height="550" alt="Administrative Map Overview"
-       src="https://github.com/user-attachments/assets/d3839102-e0fd-4be4-be93-8db1bdecf80f" />
+  <img width="1266" height="678" alt="Screenshot (386)" src="https://github.com/user-attachments/assets/9ecd157f-8d12-4fd3-9e39-f0b6ef7bafbc" />
 </p>
 
 <div>
   <b>Description:</b><br/>
- This screen allows the user to review the route that has been generated. Once the user has chosen the starting and ending location, the navigation system will calculate the best route to take the user across the Concordia campus. This screen will display information about the route, such as the travel time, distance, and arrival time. The user can also choose different modes of travel, although walking is the default mode. The route preview allows the user to view the route that will be used to navigate the campus on the map. This screen allows students to ensure that they are following the best route to their desired destination on campus.
+This screen serves as the functional hub for users by integrating a high-level Search Bar and categorical Filter Chips (Cafe, Restaurant), the interface allows users to narrow down the vast city environment into a manageable list of nearby services tailored to their immediate needs. Each entry in the "All Places" bottom sheet acts as a data-rich component, providing distance metrics and ratings to help users prioritize destinations by proximity and quality. Once a selection is made, the prominent "Go" buttons trigger the transition to activating the pathfinding logic on the background map to generate a real-time, step-by-step route from the user's current GPS coordinates to the chosen outdoor destination.
 </div>
 <hr/>
 
