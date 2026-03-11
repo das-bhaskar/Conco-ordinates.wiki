@@ -126,13 +126,3 @@ Source Code:
 
 
 
-## Atomic update pattern:
-
-The Atomic Update pattern is used in the map navigation feature to ensure that the UI state changes occur in a single consistent operation. In **MapViewModel**, the methods such as **navigateToBuildingCode()** compute all necessary state values before applying them using a **copy()** operation on the **uiBuildingState object**. This makes sure that the UI never sees an incomplete updated state. For example, when a new destination building is selected, the destination name, building information, route reset, and navigation mode are all updated together in one atomic state assignment. Only after this update is the system able to perform other operations such as route calculation. This design prevents the inconsistent UI behavior, such as showing a new destination while still showing an old route polyline. As a result, the map interface remains very stable and avoids flickering or frustrating inconsistencies.
-
-Source Code:
-
-• MapViewModel.kt ([app/src/main/java/com/example/myapplication/ui/viewmodel/MapViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR1))
-
-<img width="1168" height="605" alt="Screenshot (384)" src="https://github.com/user-attachments/assets/7d3131a7-4e02-416a-a4b1-98a9b7a44fa9" />
-
