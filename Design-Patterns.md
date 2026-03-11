@@ -113,16 +113,3 @@ Source Code:
 <img width="1558" height="522" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/283b3ab9-a849-4c82-a8d5-eaca9b5a2bd4" />
 
 
-
-## Use case pattern:
-
-The Use Case pattern is used in our project to encapsulate specific pieces of business logic into dedicated classes that each have a single responsibility. In our project, the **LocationResolver** class basically acts as a use case that is responsible for converting a raw location string from a calendar event into a structured **LocationResult**. Before, this parsing logic was embedded inside data classes like **CalendarEvent**, which made the code a little harder to maintain and also did not respect separation of concerns. By putting this logic into a dedicated class, the application indeed separates the data representation from domain logic. **CalendarViewModel** simply calls **locationResolver.resolve(event.location)** to get the structured location information. This approach makes for better modularity and also makes sure that the changes to the location parsing logic can be made in one place without affecting the rest of the system and cause irreversible damage.
-
-Source Code: 
-
-• LocationResolver.kt ([app/src/main/java/com/example/myapplication/logic/LocationResolver.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a856b91ad66f9fc38478be0cd36ec4a6b4b08c10ea1367acf9290524e9225b63R1))
-
-<img width="1230" height="512" alt="Screenshot (383)" src="https://github.com/user-attachments/assets/e33b12e1-cb4c-4ab5-8a79-fa17a202eba5" />
-
-
-
