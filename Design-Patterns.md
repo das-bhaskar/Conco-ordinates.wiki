@@ -93,9 +93,12 @@ The Value Object pattern is used to represent domain data as immutable objects t
 
 Source Code: 
 
-• ParsedLocation (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
+• ParsedLocation ([app/src/main/java/com/example/myapplication/logic/LocationResolver.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-2b7890785e73900664f5ee81e7fe5589b0b74759b513c4f0eb085ba8ef54177eR1))
 
-• LocationResolver.kt (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
+• LocationResolver.kt ([app/src/main/java/com/example/myapplication/logic/LocationResolver.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a856b91ad66f9fc38478be0cd36ec4a6b4b08c10ea1367acf9290524e9225b63R1))
+
+<img width="1447" height="595" alt="Screenshot (381)" src="https://github.com/user-attachments/assets/558db5c6-0b03-4515-ad10-8204fa6e6381" />
+
 
 
 ## Dependency injection pattern:
@@ -104,9 +107,11 @@ Dependency Injection is used throughout the project in order to separate the cre
 
 Source Code:
 
-• MapsActivity.kt (app/src/main/java/com/example/myapplication/MapsActivity.kt)
+• MapsActivity.kt ([app/src/main/java/com/example/myapplication/MapsActivity.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-40910bece83c1042434e808e5a479fdb31e6ea0ba71d7844f2fdce492afdaf98R1))
 
 • GoogleCalendarProvider class (app/src/main/java/com/example/myapplication/logic/CalendarProvider.kt)
+<img width="1558" height="522" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/283b3ab9-a849-4c82-a8d5-eaca9b5a2bd4" />
+
 
 
 ## Use case pattern:
@@ -115,7 +120,10 @@ The Use Case pattern is used in our project to encapsulate specific pieces of bu
 
 Source Code: 
 
-• LocationResolver.kt (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
+• LocationResolver.kt ([app/src/main/java/com/example/myapplication/logic/LocationResolver.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a856b91ad66f9fc38478be0cd36ec4a6b4b08c10ea1367acf9290524e9225b63R1))
+
+<img width="1230" height="512" alt="Screenshot (383)" src="https://github.com/user-attachments/assets/e33b12e1-cb4c-4ab5-8a79-fa17a202eba5" />
+
 
 
 ## Atomic update pattern:
@@ -124,4 +132,7 @@ The Atomic Update pattern is used in the map navigation feature to ensure that t
 
 Source Code:
 
-• MapViewModel.kt (app/src/main/java/com/example/myapplication/ui/viewmodel/MapViewModel.kt)
+• MapViewModel.kt ([app/src/main/java/com/example/myapplication/ui/viewmodel/MapViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-a7ea262de112226e3caa871f834af2a17189402e78faa4195cdbda58795bde7bR1))
+
+<img width="1168" height="605" alt="Screenshot (384)" src="https://github.com/user-attachments/assets/7d3131a7-4e02-416a-a4b1-98a9b7a44fa9" />
+
