@@ -97,7 +97,7 @@ The multi-floor navigation screen uses a textual cues to visualize the path from
 <h3 align="left">User Story 5.1: Locate outdoor point of interest</h3>
 <b align = "left">Primary Personas: Alexis Leblanc(biology student) & Jordan Moreau(mechanical engineering student), Mohamed El-Hassan(Fine Arts student), Yuki Tanaka (Business Administration student), all have access to proximity-based discovery of local services, allowing them to find essential amenities within a specific radius of their location.</b> 
 <p align="center">
-  <img width="1266" height="678" alt="Screenshot (386)" src="https://github.com/user-attachments/assets/9ecd157f-8d12-4fd3-9e39-f0b6ef7bafbc" />
+  <img width="600" height="550" alt="Administrative Map Overview" src="https://github.com/user-attachments/assets/9ecd157f-8d12-4fd3-9e39-f0b6ef7bafbc" />
 </p>
 
 <div>
