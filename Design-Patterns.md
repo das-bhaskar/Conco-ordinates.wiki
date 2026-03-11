@@ -46,9 +46,6 @@ Source Code:
 
 • CalendarProvider.kt ([app/src/main/java/com/example/myapplication/logic/CalendarProvider.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-f079dc8e2d4dd679be89e94168f1be80aa87f7cf297c88f3ff3bfc86d225c5bdR1))
 
-• GoogleCalendarProvider class (app/src/main/java/com/example/myapplication/logic/CalendarProvider.kt)
-
-• MockCalendarProvider class (app/src/main/java/com/example/myapplication/logic/CalendarProvider.kt)
 
 <img width="1382" height="499" alt="Screenshot (378)" src="https://github.com/user-attachments/assets/c1a4ebc5-3e3d-4e2f-8d73-030a7ea72adf" />
 
@@ -60,12 +57,13 @@ The Strategy pattern is used in our project to allow interchangeable behaviors t
 
 Source Code:
 
-• CalendarViewModel.kt (app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt)
+• CalendarViewModel.kt ([app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-ab9f34dbac54f818051febaf5b207d240b0d83e86e1a27475b32b6df5922e2cdR1))
 
-• BuildingNameProvider.kt (app/src/main/java/com/example/myapplication/data/BuildingNameProvider.kt)
+• BuildingNameProvider.kt ([app/src/main/java/com/example/myapplication/data/BuildingNameProvider.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-543044788e0c562b1cb4dded62fb17f64c4b4aab9c20470fb39d993a6afc84ddR1))
 
-• LocationResolver.kt (app/src/main/java/com/example/myapplication/logic/LocationResolver.kt)
+• LocationResolver.kt ([app/src/main/java/com/example/myapplication/logic/LocationResolver.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-875ade02501a6a46e87e8df4e5995075544de1d9d7c1605bf19cef7fc89f41a4R1))
 
+<img width="1675" height="451" alt="Screenshot (379)" src="https://github.com/user-attachments/assets/fe258214-db4e-410f-b5a5-991657b3ab3b" />
 
 ## Observer pattern:
 
@@ -73,11 +71,9 @@ The Observer pattern is used to keep the user interface completely synchronized 
 
 Source Code: 
 
-• CalendarViewModel.kt (app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt)
+• CalendarViewModel.kt ([app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-ab9f34dbac54f818051febaf5b207d240b0d83e86e1a27475b32b6df5922e2cdR1))
 
-• MapViewModel.kt (app/src/main/java/com/example/myapplication/ui/viewmodel/[MapViewModel.kt](http://mapviewmodel.kt/))
-
-• CalendarScreen.kt (app/src/main/java/com/example/myapplication/ui/screens/CalendarScreen.kt)
+• CalendarScreen.kt ([app/src/main/java/com/example/myapplication/ui/screens/CalendarScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6343d516ea321fa5f992c1e3af224e6aa780af92d29c19a83669cbb9271ccf71R1))
 
 
 ## State machine pattern:
@@ -86,7 +82,9 @@ The State Machine pattern is used in the calendar feature to represent the lifec
 
 Source Code:
 
-• CalendarViewModel.kt (app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarViewModel.kt)
+• CalendarUiState.kt ([app/src/main/java/com/example/myapplication/ui/viewmodel/CalendarState.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-76144bf4357c91b92f7caf82bfb25f35fd95fe20723596d466ac3dff7481ea64R1))
+
+<img width="1506" height="519" alt="Screenshot (380)" src="https://github.com/user-attachments/assets/009d4640-6f06-4637-a978-1ebfa89d54e1" />
 
 
 ## Value object pattern:
