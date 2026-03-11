@@ -50,6 +50,9 @@ Source Code:
 
 • MockCalendarProvider class (app/src/main/java/com/example/myapplication/logic/CalendarProvider.kt)
 
+<img width="1382" height="499" alt="Screenshot (378)" src="https://github.com/user-attachments/assets/c1a4ebc5-3e3d-4e2f-8d73-030a7ea72adf" />
+
+
 
 ## Strategy pattern: 
 
