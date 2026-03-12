@@ -221,7 +221,7 @@ Acceptance tests for Sprint 4 can be accessed using the following link:
 
 System tests validate the **complete functionality of the application** by simulating real user interactions. 
 
-For our end-2-end tests we decided to use Espresso and Compose UI Test. Our application uses Jetpack Compose for all its ui and Compose generates a semantics tree with the information about the ui components. This tree cannot be accessed by Espresso alone but Compose UI Test allows interactions with the components through testTag attributes inserted in the production ui components. Using these two frameworks eliminates the need for additional third-party dependencies.
+For end-2-end tests, Espresso and Compose UI Test were used. The application uses Jetpack Compose for all its ui and Compose generates a semantics tree with the information about the ui components. Since this tree cannot be accessed by Espresso alone, Compose UI Test is used to allow interactions with the components through `testTag` attributes inserted in the production ui components instead of the standard Espresso `Views`. Using these two frameworks eliminates the need for additional third-party dependencies.
 
 ---
 
@@ -272,6 +272,8 @@ Recording evidence:
 Responsible Team Member(s):
 
 Mathieu Pare Vargas
+
+<b>Note:</b> The implementation of end-to-end tests was postponed to Sprint 5 due to delays in feature delivery and refactoring work, which made it impossible to complete the end-to-end tests by the planned deadline.
 
 ---
 
