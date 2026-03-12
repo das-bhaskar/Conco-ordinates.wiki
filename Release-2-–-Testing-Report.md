@@ -219,11 +219,9 @@ Acceptance tests for Sprint 4 can be accessed using the following link:
 
 # 6.4 System / End-to-End Tests
 
-System tests validate the **complete functionality of the application** by simulating real user interactions.
+System tests validate the **complete functionality of the application** by simulating real user interactions. 
 
-The project uses **Espresso**, which is the official Android UI testing framework.
-
-Espresso allows automated tests to interact with the UI and verify application behavior.
+For our end-2-end tests we decided to use Espresso and Compose UI Test. Our application uses Jetpack Compose for all its ui and Compose generates a semantics tree with the information about the ui components. This tree cannot be accessed by Espresso alone but Compose UI Test allows interactions with the components through testTag attributes inserted in the production ui components. Using these two frameworks eliminates the need for additional third-party dependencies.
 
 ---
 
@@ -273,7 +271,7 @@ Recording evidence:
 **INSERT VIDEO**
 Responsible Team Member(s):
 
-**[Insert Name(s)]**
+Mathieu Pare Vargas
 
 ---
 
