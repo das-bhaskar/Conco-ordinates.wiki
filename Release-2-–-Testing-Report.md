@@ -275,7 +275,7 @@ Responsible Team Member(s):
 
 Mathieu Pare Vargas
 
-<b>Note:</b> The implementation of end-to-end tests was postponed to Sprint 5 due to delays in feature delivery and refactoring work, which made it impossible to complete the end-to-end tests by the planned deadline.
+**Note:** The implementation of end-to-end tests was postponed to Sprint 5 due to delays in feature delivery and refactoring work, which made it impossible to complete the end-to-end tests by the planned deadline.
 
 ---
 
