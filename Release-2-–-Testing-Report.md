@@ -268,7 +268,6 @@ Steps:
 4. Display nearby buildings  
 
 Recording evidence:
-
 **INSERT VIDEO**
 
 Responsible Team Member(s):
