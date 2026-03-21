@@ -117,8 +117,8 @@ Based on the usability test results, the following improvements were identified:
 | Issue | Improvement |
 |------|-------------|
 | Campus switch not obvious enough for people not familiar with Concordia campus | Improve button visibility |
-| Map interaction unclear | Add visual hints |
-| Information panel crowded | Simplify layout |
+| Cannot click building infor when there is text in the search bar | Have the bar clear itself when when user click on a building so user can see building information |
+| User cannot search for coffe near campus or anything not related to Concordia in the search bar  | Implement feature that allow user to search for anything other than Concordia building |
 
 Pull Requests implementing improvements:
 
