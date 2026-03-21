@@ -72,26 +72,3 @@ Screenshot of first page of summary of pilot usability testing survey's answer
 
 Link to all the answer for the pilot usability testing: 
 https://docs.google.com/spreadsheets/d/12b8gEMC9CB0_pR_UOvmJVTnJ8B2DDGEE8hGQf2BKXmc/edit?usp=sharing
-
-
----
-
-# Analysis and Actions
-
-Based on the usability test results, the following improvements were identified:
-
-| Issue | Improvement |
-|------|-------------|
-| Campus switch not obvious | Improve button visibility |
-| Map interaction unclear | Add visual hints |
-| Information panel crowded | Simplify layout |
-
-Pull Requests implementing improvements:
-
-• PR #___  
-• PR #___  
-• PR #___  
-
-Responsible Team Member(s):
-
-**[Insert Name(s)]**
