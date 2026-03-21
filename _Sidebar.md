@@ -58,7 +58,7 @@
 * [[Sprint 6 – Summary]]
 * [[Sprint 6 – Retrospective]]
 * [[Sprint 5–6 – E2E Tests]]
-* [[Usability Testing Report]]
+* [[Pilot Usability Testing Report]]
 * [[Full scale Usability Testing Report]]
 * [[Sprint 5–6 – E2E Tests]]
 
