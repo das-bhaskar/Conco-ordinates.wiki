@@ -18,12 +18,15 @@ The following usability metrics were used:
 | Number of Attempts | The number of tries required to successfully complete a task. This indicates whether users struggle or need to retry actions. |
 | Rage Clicks | The number of repeated rapid clicks/taps, indicating user frustration or confusion. |
 <br>
-<br>
 
-Here are aggregated data of the metrics recorded during the usability test.
+---
+
+# Aggregated Results
+
+The following table summarizes the results of the full-scale usability testing:
 
 | Task | Avg Time (s) | Avg Steps | Error Rate | Avg Attempts | Avg Rage Clicks | Success Rate (%) |
-|------|-------------|----------|------------|--------------|-------------|------------------|
+|------|-------------|----------|------------|--------------|----------------|------------------|
 | 1 | 5.45 | 1.09 | 0.09 | 1.00 | 0.00 | 100 |
 | 2 | 10.91 | 1.64 | 0.55 | 1.00 | 0.00 | 100 |
 | 3 | 6.36 | 1.09 | 0.00 | 1.00 | 0.00 | 100 |
@@ -33,6 +36,15 @@ Here are aggregated data of the metrics recorded during the usability test.
 | 7 | 26.36 | 3.09 | 0.00 | 1.00 | 0.00 | 100 |
 | 8 | 7.91 | 1.18 | 0.09 | 1.00 | 0.00 | 100 |
 | 9 | 33.64 | 5.18 | 1.27 | 1.00 | 0.18 | 90.9 |
+
+---
+
+# Key Findings
+
+- Most tasks were completed successfully, indicating good overall usability.
+- Tasks 5, 7, and 9 required more time and steps, suggesting inefficiencies.
+- Task 9 showed the most usability issues, with higher errors and the presence of rage clicks.
+
 
 ---
 
@@ -60,38 +72,41 @@ The participants therefore represent users who may interact with the application
 
 | Metric | Result |
 |------|------|
-| Number of participants | 5 |
-| Tasks evaluated for each participants | 8 |
+| Number of participants | 11 |
+| Tasks evaluated for each participants | 9 |
 | Overall task success rate | 95% |
 | Average task completion time | ≈30 seconds |
 | Average user satisfaction (1–10) | 6 |
 
 Evidence screenshots:
 
-There were 5 recording made for 5 different pilot usability tester.
-<img width="1276" height="391" alt="image" src="https://github.com/user-attachments/assets/3fc619a0-93bc-44cf-979a-513e5f5a5ff6" />
+There were 11 recording made for 11 different full scale usability tester.
+<img width="1261" height="828" alt="image" src="https://github.com/user-attachments/assets/56cb21b4-536a-479d-ab91-0819b1a1702e" />
+<img width="1269" height="779" alt="image" src="https://github.com/user-attachments/assets/201c74fe-0af6-447e-a017-890bee64e2af" />
 
-This is the heatmaps generated from the Pilot usability testing:
+
+This is the click heatmaps generated from the Pilot usability testing:
 
 Map:
 
-<img width="265" height="568" alt="image" src="https://github.com/user-attachments/assets/9c0129a0-6b27-4fea-8d84-45d77b36bd5a" />
+<img width="259" height="567" alt="image" src="https://github.com/user-attachments/assets/4cbf5c5d-9175-4b5c-9d1a-6fdc85cb7a9f" />
+
 
 
 Calendar screen:
 
-<img width="279" height="580" alt="image" src="https://github.com/user-attachments/assets/e2cb577d-75da-4dbb-b382-b03686eecd51" />
+<img width="259" height="567" alt="image" src="https://github.com/user-attachments/assets/758b528c-339f-4238-81b4-79ccd08665ba" />
+
+
+Screenshot of first page of summary of full scale usability testing survey's answer
+
+<img width="996" height="716" alt="image" src="https://github.com/user-attachments/assets/958a92f4-3337-4bbe-ae9a-301b45d393b6" />
 
 
 
-Screenshot of first page of summary of pilot usability testing survey's answer
+Link to all the answer for the full scale usability testing: 
 
-<img width="1067" height="730" alt="image" src="https://github.com/user-attachments/assets/544b4f74-105f-41b7-8bf8-6682617bc87f" />
-
-
-Link to all the answer for the pilot usability testing: 
-https://docs.google.com/spreadsheets/d/12b8gEMC9CB0_pR_UOvmJVTnJ8B2DDGEE8hGQf2BKXmc/edit?usp=sharing
-
+https://docs.google.com/spreadsheets/d/1Md9sewHU19dxdWtv0M1f_HhzA211Rb0bpfV5pgq6U78/edit?gid=1131056995#gid=1131056995
 
 ---
 
