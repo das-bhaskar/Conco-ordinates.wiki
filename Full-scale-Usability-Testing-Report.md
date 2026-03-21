@@ -116,9 +116,12 @@ Based on the usability test results, the following improvements were identified:
 
 | Issue | Improvement |
 |------|-------------|
-| Campus switch not obvious enough for people not familiar with Concordia campus | Improve button visibility |
-| Cannot click building infor when there is text in the search bar | Have the bar clear itself when when user click on a building so user can see building information |
-| User cannot search for coffe near campus or anything not related to Concordia in the search bar  | Implement feature that allow user to search for anything other than Concordia building |
+| Cannot click building information when there is text in the search bar | Have the bar clear itself when when user click on a building so user can see building information |
+| User cannot search for coffe near campus or anything not related to Concordia in the search bar  | Improve search functionality to support broader queries (e.g., cafés, nearby places) |
+|Concordia building on the map not clear enough that they are building for user that are visitor | Make the building 3d so that they stand out more and so that it is clear for the user that they are Concordia's building  |
+| Unclear campus switching | Improve visibility and labeling of the campus toggle (e.g., add “Campus” label) |
+| Lack of feature clarity | Provide onboarding or tooltips explaining key features |
+| Limited shuttle information | Display full shuttle schedule instead of only the next arrival |
 
 Pull Requests implementing improvements:
 
