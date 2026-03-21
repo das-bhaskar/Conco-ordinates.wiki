@@ -68,15 +68,15 @@ The participants therefore represent users who may interact with the application
 
 # Test Results
 
-## Result for pilot usability testing
+## Result for full scale usability testing
 
 | Metric | Result |
 |------|------|
 | Number of participants | 11 |
-| Tasks evaluated for each participants | 9 |
-| Overall task success rate | 95% |
-| Average task completion time | ≈30 seconds |
-| Average user satisfaction (1–10) | 6 |
+| Tasks evaluated for each participant | 9 |
+| Overall task success rate | 99% |
+| Average task completion time | ≈16 seconds |
+| Average user satisfaction (1–10) | 8.4 |
 
 Evidence screenshots:
 
@@ -116,7 +116,7 @@ Based on the usability test results, the following improvements were identified:
 
 | Issue | Improvement |
 |------|-------------|
-| Campus switch not obvious | Improve button visibility |
+| Campus switch not obvious enough for people not familiar with Concordia campus | Improve button visibility |
 | Map interaction unclear | Add visual hints |
 | Information panel crowded | Simplify layout |
 
