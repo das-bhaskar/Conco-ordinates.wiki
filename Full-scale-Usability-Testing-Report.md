@@ -77,8 +77,8 @@ The participants therefore represent users who may interact with the application
 | Number of participants | 11 |
 | Tasks evaluated for each participant | 9 |
 | Overall task success rate | 99% |
-| Average task completion time | ≈16 seconds |
-| Average user satisfaction (1–10) | 8.4 |
+| Average task completion time | ≈13 seconds |
+| Average user satisfaction (1–10) | 8.36 |
 
 Evidence screenshots:
 
