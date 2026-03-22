@@ -42,7 +42,6 @@ The following table summarizes the results of the full-scale usability testing:
 # Key Findings
 
 - Most tasks were completed successfully, indicating good overall usability.
-- Tasks 5, 7, and 9 required more time and steps, suggesting inefficiencies.
 - Task 9 showed the most usability issues, with higher errors and the presence of rage clicks.
 
 
