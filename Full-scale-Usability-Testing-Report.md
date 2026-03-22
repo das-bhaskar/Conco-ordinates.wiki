@@ -121,13 +121,3 @@ Based on the usability test results, the following improvements were identified:
 | Unclear campus switching | Improve visibility and labeling of the campus toggle (e.g., add “Campus” label) |
 | Lack of feature clarity | Provide onboarding or tooltips explaining key features |
 | Limited shuttle information | Display full shuttle schedule instead of only the next arrival |
-
-Pull Requests implementing improvements:
-
-• PR #___  
-• PR #___  
-• PR #___  
-
-Responsible Team Member(s):
-
-**[Insert Name(s)]**
