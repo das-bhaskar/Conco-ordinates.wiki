@@ -2,6 +2,8 @@
 
 ## Automation Tools
 
+Following team discussions and project requirements clarification, we decided to transition from Espresso to Maestro for our end-to-end tests. While Espresso is a strong testing tool for Android code bases, it does not natively support test recordings which is a big part of our tests requirements.
+
 For our end-2-end tests we decided to use Espresso and Compose UI Test. Our application uses Jetpack Compose for all its ui and Compose generates a semantics tree with the information about the ui components. This tree cannot be accessed by Espresso alone but Compose UI Test allows interactions with the components through `testTag` attributes inserted in the production ui components. Using these two frameworks eliminates the need for additional third-party dependencies.
 
 ## Structure
