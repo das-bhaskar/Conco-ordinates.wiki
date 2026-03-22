@@ -39,6 +39,9 @@ The following table summarizes the results of the full-scale usability testing:
 
 ---
 
+Link to all the raw data for the result (WARNING ⚠️⚠️⚠️ This google sheet is in french, so the "." are replaced with ","): https://docs.google.com/spreadsheets/d/16D1IG7tvp-VPabZVJkfNPlCnih1mRW-lyWgsF83JAd0/edit?usp=sharing 
+
+
 # Key Findings
 
 - Most tasks were completed successfully, indicating good overall usability.
