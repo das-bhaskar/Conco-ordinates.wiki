@@ -21,13 +21,13 @@ Quality data was collected using:
 
 | Metric | Sprint 5 Observation |
 |------|----------------------|
-| Size(LOC) | 7830 |
+| Size(LOC) | 13499 |
 | Duplication | 0.0 % |
-| Documentation | 10.7 % |
-| Complexity | 205 |
-| Technical Debt | 13m |
+| Documentation | 8.4 % |
+| Complexity | 480 |
+| Technical Debt | 5h 46m |
 | Security Vulnerabilities | 0 |
-| Code Convention Violations | 4 |
+| Code Convention Violations | 34 |
 
 CI and static analysis results are available here:
 https://github.com/das-bhaskar/Conco-ordinates/actions
