@@ -60,8 +60,7 @@
 * [[Sprint 5–6 – E2E Tests]]
 * [[Pilot Usability Testing Report]]
 * [[Full scale Usability Testing Report]]
-* [[Sprint 5–6 – E2E Tests]]
-
+* [[Release 3 – Quality Measurements]]
 ---
 
 ## 🧪 Quality & Process
