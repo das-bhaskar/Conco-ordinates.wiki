@@ -75,6 +75,8 @@ Source Code:
 
 • CalendarScreen.kt ([app/src/main/java/com/example/myapplication/ui/screens/CalendarScreen.kt](https://github.com/das-bhaskar/Conco-ordinates/pull/282/changes#diff-6343d516ea321fa5f992c1e3af224e6aa780af92d29c19a83669cbb9271ccf71R1))
 
+<img width="1066" height="678" alt="Screenshot (383)" src="https://github.com/user-attachments/assets/b4648daf-a936-4f75-ab9f-fb57dae7a187" />
+
 
 ## State pattern:
 
