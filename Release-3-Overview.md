@@ -1,11 +1,33 @@
 ## Release 3 Overview
 
-Release 3 represents the final major stage of the project, with a focus on polishing the application, completing all remaining planned work, and ensuring the product is stable, testable, and ready for presentation. 
+### Objective
+To finalize the application by completing the remaining planned features, improving usability, strengthening automated testing coverage, addressing bugs and technical debt, and preparing the project for final presentation and delivery.
 
-A key objective of Release 3 is to ensure that all user stories are fully implemented and supported by automated testing. This includes expanding **unit tests**, **system tests**, and **end-to-end tests** so that all major functionalities are validated. Alongside testing, the team will address any remaining **bugs**, **performance issues**, and **open issues** in the tracker to improve the overall reliability of the application.
+### Scope
+- Agile planning for the remaining work
+- Sprint 5 and Sprint 6 retrospectives
+- Full unit, system, and end-to-end test coverage for all user stories
+- Usability testing with recorded user sessions
+- UI/UX improvements based on usability findings
+- Resolution of open bugs and performance issues
+- Refactoring activities
+- Code review through pull requests and team discussions
+- Code quality and security improvements using SonarQube
+- Final presentation preparation for the instructor
 
-Another important part of this release is **usability testing**. The team will conduct full user testing sessions, record and analyze user interactions, and identify areas where the user interface and user experience can be improved. Based on these findings, the team will implement UI enhancements in Sprint 6 to make the application more intuitive and user-friendly.
+### Sprints Included
+- Sprint 5
+- Sprint 6
 
-Release 3 also places strong emphasis on **software quality and maintainability**. The team will perform **code reviews**, document and apply **refactoring activities**, and use **SonarQube** reports to identify and address technical debt, code smells, security vulnerabilities, and coding standard violations. Any issues that cannot be resolved must be clearly justified in the documentation.
-
-Finally, Release 3 concludes with **acceptance testing**, final quality checks, and preparation of the **Release 3 presentation** for the instructor. Overall, this release is focused on finalizing the product, improving its quality and usability, and preparing it for successful final delivery.
+### Deliverables
+- Updated GitHub Project plan for the remaining backlog
+- Sprint 5 retrospective
+- Sprint 6 retrospective
+- Unit and system testing report
+- Automated end-to-end tests for all implemented features
+- Usability testing report with user session analysis
+- UI improvements based on usability feedback
+- Resolved issue tracker items for bugs and performance problems
+- Refactoring documentation with related commits and pull requests
+- Code review evidence with active feedback and suggestions
+- Updated code quality and security report
