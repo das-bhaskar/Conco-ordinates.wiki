@@ -86,6 +86,8 @@ There were 11 recording made for 11 different full scale usability tester.
 <img width="1261" height="828" alt="image" src="https://github.com/user-attachments/assets/56cb21b4-536a-479d-ab91-0819b1a1702e" />
 <img width="1269" height="779" alt="image" src="https://github.com/user-attachments/assets/201c74fe-0af6-447e-a017-890bee64e2af" />
 
+Link to some smartlook recording: https://youtu.be/vI7Z7MImM9U
+
 
 This is the click heatmaps generated from the Pilot usability testing:
 
