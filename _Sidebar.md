@@ -62,6 +62,7 @@
 * [[Full scale Usability Testing Report]]
 * [[Release 3 – Quality Measurements]]
 * [[Release 3 – Code Reviews]]
+* [[Release 3 – Refactoring Report]]
 
 ---
 
