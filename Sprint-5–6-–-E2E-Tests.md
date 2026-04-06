@@ -142,7 +142,8 @@ Steps:
 6. Confirm that the map and main navigation elements are still visible.  
 
 Recording evidence:
-[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+[US-1.2 Recording](https://github.com/user-attachments/assets/157f91e7-afb8-4c00-98a0-e02b0be7f85d)
+
 
 ---
 
