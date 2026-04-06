@@ -188,8 +188,12 @@ appId: com.example.myapplication
 
 <u>**US-5.1**: As a student, I want to locate the nearest outdoor Points of interest (restaurants, coffee shops, etc.) so that I can quickly know where to eat, to get coffee, etc.</u>
 
-<u></u>
+[US-5.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_5_1.mp4)
 
+<u>**US-5.1**: As a student, I want to be able to know the directions of a selected outdoor point of interest, so that I know how to get there from my position or any other position.</u>
 
+[US-5.2 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_5_2.mp4)
 
+## NOTE
 
+One of the requirements for this project was to implement automated E2E Tests. Epic 1, 2 and 5 were implemented with success. Unfortunately, the implementation of automated E2E tests for epic 3 was not possible due to the authentication factor of the google calendar api. Furthermore, for unknown reasons, epic 4 test would not pass when integrated in the workflow. When run locally all tests pass.
