@@ -446,5 +446,5 @@ Steps:
 7. Start the route and confirm navigation begins.
 
 Recording evidence:
-[US-5.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_5_2.mp4)
+[US-5.2 Recording](https://github.com/user-attachments/assets/7453826d-affc-4afa-844a-007b7580fb5a)
 
