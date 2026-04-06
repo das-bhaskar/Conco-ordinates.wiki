@@ -58,6 +58,20 @@ Adding tunnel and bridge connector data for US-4.7 required verifying the physic
 
 ---
 
+## Sprint 6 Burndown Chart
+
+![Burn_Down_Sprint_6_Including_Remaining_Issues png](https://github.com/user-attachments/assets/5b3d2e6d-4fdd-4234-a853-ea95a3e2c5b4)
+
+The burndown chart for Sprint 6 shows a pattern that is the inverse of ideal: the actual line remains nearly flat at the full scope of approximately 103 tasks from Day 0 through Day 9, before dropping steeply in the final three days of the sprint.
+
+This shape reflects the nature of the work delivered during Sprint 6. The two primary deliverables — the complete Epic 4 indoor navigation implementation (PR #388) and the Epic 5 outdoor POI feature (PR #390 / #398) — were large, architecturally complex features that required sustained development effort before any individual task could be marked closed. Because the tasks within each epic were tightly interdependent (for example, cross-floor routing depended on the pathfinder, which depended on the building config, which depended on the repository interface), the majority of the sprint's 32 issues could only be closed once the corresponding PR was reviewed, revised, and merged rather than incrementally throughout the sprint.
+
+The steep drop between Day 11 and Day 13 corresponds directly to the merge of PR #388 and PR #398, which together closed the bulk of the Epic 4 and Epic 5 task issues in rapid succession. The final bar at Day 13 reflects the last round of closures covering testing issues (#392, #393) and the SonarCloud coverage metric verification (#182).
+
+While this back-loaded delivery pattern diverges from the ideal steady burndown, all 32 Sprint 6 issues were closed by the end of the sprint window. The chart illustrates a common characteristic of large feature sprints where integration-dependent tasks cannot be closed until the full implementation clears code review, rather than reflecting incomplete work or scope creep.
+
+---
+
 ## Implementation Overview
 
 - All features were implemented through Pull Requests.
