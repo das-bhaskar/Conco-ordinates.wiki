@@ -48,13 +48,13 @@ Adding tunnel and bridge connector data for US-4.7 required verifying the physic
 
 | User Story ID | Description | Story Points | Status |
 |---------------|-------------|-------------|--------|
-| US-4.4 | Highlight Indoor Points of Interest | | Completed |
-| US-4.5 | Navigation Between Floors | | Completed |
-| US-4.6 | Inter-Campus Navigation (indoor navigation) | | Completed |
-| US-5.1 | Locate outdoor point of interest | | Completed |
-| US-5.2 | Directions to Outdoor POIs | | Completed |
-| **Total Planned** | | | |
-| **Completed** | | | |
+| US-4.4 | Highlight Indoor Points of Interest | 3 | Completed |
+| US-4.5 | Navigation Between Floors | 3 | Completed |
+| US-4.6 | Inter-Campus Navigation (indoor navigation) | 4 | Completed |
+| US-5.1 | Locate outdoor point of interest | 4 | Completed |
+| US-5.2 | Directions to Outdoor POIs | 3 | Completed |
+| **Total Planned** | | 17 | |
+| **Completed** | | 17 | |
 
 ---
 
