@@ -186,7 +186,7 @@ appId: com.example.myapplication
 
 ### EPIC 5
 
-<u></u>
+<u>**US-5.1**: As a student, I want to locate the nearest outdoor Points of interest (restaurants, coffee shops, etc.) so that I can quickly know where to eat, to get coffee, etc.</u>
 
 <u></u>
 
