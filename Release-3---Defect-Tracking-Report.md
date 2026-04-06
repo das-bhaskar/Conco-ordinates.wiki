@@ -22,18 +22,18 @@ The following links provide visibility into bug tracking for Sprint 5:
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%203%22)
 
 
-## Sprint 4 Bug Reports
+## Sprint 6 Bug Reports
 
 Sprint 4 focused on implementing core application features using the updated project architecture introduced in the previous sprint. The team aimed to stabilize the new Jetpack Compose UI framework, implement the remaining navigation-related features, and improve overall code quality. 
 
-### All bug issues (Sprint 4):
+### All bug issues (Sprint 6):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+milestone%3A”Sprint+4”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3Abug%20label%3A%22Sprint%204%22)
 
-### Closed bug issues (Sprint 4):
+### Closed bug issues (Sprint 6):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aclosed+milestone%3A”Sprint+4”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3Abug%20label%3A%22Sprint%204%22)
 
-### Open bug issues (Sprint 4):
+### Open bug issues (Sprint 6):
 [https://github.com/das-bhaskar/Conco-ordinates/issues?q=label%3Abug+is%3Aopen+milestone%3A”Sprint+4”
 ](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug%20label%3A%22Sprint%204%22)
