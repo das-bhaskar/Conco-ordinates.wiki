@@ -46,13 +46,14 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 
 | User Story ID | Description | Story Points | Status |
 |---------------|-------------|-------------|--------|
-| #299 | Add Active Outdoor Navigation | 8 | Completed |
-| #308 | BUG: ETA never updates once retrieved | 3 | Completed |
-| #307 | BUG: No message on failed Calendar auth | 2 | Completed |
-| #305 | BUG: Route only shows shuttle segment | 3 | Completed |
-| #309 | BUG: Next class pill not showing | 2 | Completed |
-| **Total Planned** | | **18** | |
-| **Completed** | | **18** | |
+| US-4.1 | Locate rooms on indoor maps | | Completed |
+| US-4.2 | Show Shortest Indoor Path | | Completed |
+| US-4.3 | Support Accessibility Routes | | Completed |
+| US-4.4 | Highlight Indoor Points of Interest | | Pushed to Sprint 6 |
+| US-4.5 | Navigation Between Floors | | Pushed to Sprint 6 |
+| US-4.6 | Inter-Campus Navigation (indoor navigation) | | Pushed to Sprint 6 |
+| **Total Planned** | | | |
+| **Completed** | | | |
 
 ---
 
