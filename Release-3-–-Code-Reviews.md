@@ -119,7 +119,7 @@ The `calculateBearing` function was updated to accept the current `bearing: Floa
 
 The `MapViewModel` parameter was removed from `NavigationOverlay`; the composable now accepts only `destinationName: String`, matching the principle that UI components should receive pre-computed values rather than data sources. The comment incorrectly describing the arrival threshold as "15 meters" while the code used 50m was corrected to match the actual implementation. These changes, combined with the `NavigationState` separation and the empty lambda fix for `onStartNavigation`, satisfied both reviewers, and the PR was approved and merged.
 
---
+---
 
 ## Pull Request #306 – acceptance test issues addressed
 
