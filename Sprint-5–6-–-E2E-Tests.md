@@ -197,3 +197,5 @@ appId: com.example.myapplication
 ## NOTE
 
 One of the requirements for this project was to implement automated E2E Tests. Epic 1, 2 and 5 were implemented with success. Unfortunately, the implementation of automated E2E tests for epic 3 was not possible due to the authentication factor of the google calendar api. Furthermore, for unknown reasons, epic 4 test would not pass when integrated in the workflow. When run locally all tests pass.
+
+
