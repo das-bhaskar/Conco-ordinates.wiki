@@ -125,9 +125,9 @@ Recording evidence:
 
 ---
 
-## E2E Test Scenario 2 – Building Selection
+## E2E Test Scenario 2 – Display Loyola Campus
 
-User Story: **US-1.x**
+User Story: **US-1.2: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.**
 
 Steps:
 
@@ -137,7 +137,8 @@ Steps:
 4. Verify building data is correct  
 
 Recording evidence:
-**INSERT VIDEO OR GIF**
+[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+
 ---
 
 ## E2E Test Scenario 3 – Location Detection
