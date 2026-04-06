@@ -158,9 +158,9 @@ Recording evidence:
 
 ---
 
-## E2E Test Scenario 4 – Display Loyola Campus
+## E2E Test Scenario 4 – Display Current Position
 
-User Story: **US-1.2: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.**
+User Story: **US-1.5: As a campus map user, I want the map to show the building I am currently located in, so that I know my current position on campus.**
 
 Steps:
 
@@ -170,13 +170,14 @@ Steps:
 4. Verify building data is correct  
 
 Recording evidence:
-[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+[US-1.5 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_5.mp4)
 
 ---
 
-## E2E Test Scenario 5 – Display Loyola Campus
+## E2E Test Scenario 5 – Display Building Popup
 
-User Story: **US-1.2: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.**
+User Story: **US-1.6: As a campus map user, I want to see additional information for each building, so that I can learn more about campus facilities.
+**
 
 Steps:
 
@@ -186,7 +187,7 @@ Steps:
 4. Verify building data is correct  
 
 Recording evidence:
-[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+[US-1.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_6.mp4)
 
 ---
 
