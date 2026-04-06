@@ -1,4 +1,4 @@
-# System/End-2-end Tests
+# 6.4 System / End-to-End Tests
 
 ## Automation Tools
 
@@ -106,6 +106,51 @@ appId: com.example.myapplication
 ```
 
 ## Recordings
+
+### EPIC 1
+
+User Story: **US-1.1**
+As a Student, I want the ability to access the map of SGW Campus so I can easily navigate within the campus.
+
+
+Recording evidence:
+** [US-1.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4) **
+---
+
+## E2E Test Scenario 2 – Building Selection
+
+User Story: **US-1.x**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+**INSERT VIDEO OR GIF**
+---
+
+## E2E Test Scenario 3 – Location Detection
+
+User Story: **US-1.x**
+
+Steps:
+
+1. Enable location services  
+2. Open application  
+3. Detect user location  
+4. Display nearby buildings  
+
+Recording evidence:
+**INSERT VIDEO**
+--
+
+
+---
+
+
 
 ### EPIC 1
 
