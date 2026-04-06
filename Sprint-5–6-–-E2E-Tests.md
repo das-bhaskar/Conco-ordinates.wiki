@@ -141,20 +141,54 @@ Recording evidence:
 
 ---
 
-## E2E Test Scenario 3 – Location Detection
+## E2E Test Scenario 3 – Display Building Shapes and switch between campuses
 
-User Story: **US-1.x**
+User Story: **US-1.3: As a Student, when I am looking at the outdoor campus map, I want that all the campus buildings have distinct shapes so that I can easily distinguish them from the city buildings.**
+User Story: **US-1.4: As a campus map user, I want to easily switch between SGW and Loyola campuses, so that I can quickly navigate between them.**
 
 Steps:
 
-1. Enable location services  
-2. Open application  
-3. Detect user location  
-4. Display nearby buildings  
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
 
 Recording evidence:
-**INSERT VIDEO**
---
+[US-1.3 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_3.mp4)
+
+---
+
+## E2E Test Scenario 4 – Display Loyola Campus
+
+User Story: **US-1.2: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+
+---
+
+## E2E Test Scenario 5 – Display Loyola Campus
+
+User Story: **US-1.2: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
+
+---
 
 
 ---
