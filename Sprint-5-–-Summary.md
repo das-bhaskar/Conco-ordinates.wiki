@@ -55,7 +55,7 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 | **Total Planned** | | 27 | |
 | **Completed** | | 17 | |
 
-Project Velocity after Sprint 5
+
 Project velocity after Sprint 5: 17
 
 (17 story points were completed during this sprint. Several planned stories were pushed to Sprint 6 due to the indoor navigation feature yielding detailed task breakdowns covering.)
