@@ -119,7 +119,7 @@ appId: com.example.myapplication
 
 [US-1.2 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
 
-<u>**US-1.3**</u>: As a Student, when I am looking at the outdoor campus map, I want that all the campus buildings have distinct shapes so that I can easily distinguish them from the city buildings.
+<u>**US-1.3**</u>: As a Student, when I am looking at the outdoor campus map, I want that all the campus buildings have distinct shapes so that I can easily distinguish them from the city buildings.<br>
 <u>**US-1.4**</u>: As a campus map user, I want to easily switch between SGW and Loyola campuses, so that I can quickly navigate between them.
 
 [US-1.3 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_1_3.mp4)
