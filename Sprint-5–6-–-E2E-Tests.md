@@ -113,6 +113,8 @@ appId: com.example.myapplication
 
 <u>**US-1.1**</u>: As a Student, I want the ability to access the map of SGW Campus so I can easily navigate within the campus.
 
+[US-1.1 Recording] (https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4)
+
 [US-1.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4)
 
 <u>**US-1.2**</u>: As a Student, I want the ability to access the map of Loyola Campus so I can easily navigate within the Loyola campus.
