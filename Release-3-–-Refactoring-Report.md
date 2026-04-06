@@ -1,6 +1,3 @@
-
-# Sprint 6 Refactoring Report
-
 As part of implementing Epic 4 (Indoor Navigation), the codebase underwent a significant architectural evolution to support a complex indoor journey state machine while keeping each layer testable and decoupled. The primary goals were to eliminate hidden global dependencies, enforce the Dependency Inversion Principle throughout the indoor logic layer, and prevent UI components from owning business logic. A secondary focus addressed SonarCloud complexity violations by decomposing God Methods into focused, named private helpers. Together, these changes extended the layered MVVM architecture established in previous sprints into the new indoor domain.
 
 ## Refactoring Activity Table
