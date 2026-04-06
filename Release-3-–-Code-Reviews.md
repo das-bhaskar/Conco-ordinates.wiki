@@ -37,6 +37,9 @@ The `IndoorMapCanvas` was restructured by extracting `IndoorMapState` as a dedic
 Pull Request Link:  
 https://github.com/das-bhaskar/Conco-ordinates/pull/390
 
+actually merged PR (due to merge conflicts) by squashing:
+https://github.com/das-bhaskar/Conco-ordinates/pull/398
+
 ### Overview
 This PR implements Epic 5 outdoor POI discovery and directions, introducing a full `POIRepository` / `POIViewModel` stack backed by the Google Places Nearby Search REST API. New files include a `POI` domain model with a `POICategory` enum, a `PlacesPOIRepository` REST implementation, `POIUiState` sealed class, `POIComponents` for category filter chips, `MapPOIOverlay` as a Facade insertion point, and `POIMarkers` for map-level markers. The PR was ultimately closed due to merge conflicts and squashed into PR #398, which was merged into main.
 
