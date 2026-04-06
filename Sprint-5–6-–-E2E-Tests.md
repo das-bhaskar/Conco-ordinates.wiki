@@ -123,7 +123,8 @@ Steps:
 6. Confirm that the map and main navigation elements are still visible.  
 
 Recording evidence:
-[US-1.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4) 
+[US-1.1 Recording](https://github.com/user-attachments/assets/e7abe23b-1a3b-44e5-bf5d-3862eb20255e)
+
 
 ---
 
