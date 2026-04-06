@@ -261,13 +261,13 @@ If improvements are required, the product owner leaves feedback for further iter
 ## Acceptance Tests for Sprint 5
 
 Closed acceptance tests for Sprint 5 can be accessed using the following link:
-[Acceptance Tests for Sprint 5](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%203%22%20state%5Aclosed)
+[Acceptance Tests for Sprint 5](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%205%22)
 
 
 ## Acceptance Tests for Sprint 6
 
 Acceptance tests for Sprint 6 can be accessed using the following link:
-[Acceptance Tests for Sprint 6](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%204%22%20state%6Aclosed)
+[Acceptance Tests for Sprint 6](https://github.com/das-bhaskar/Conco-ordinates/issues?q=is%3Aissue%20state%3Aclosed%20label%3A%22Acceptance%20Test%22%20label%3A%22Sprint%206%22)
 
 
 ---
