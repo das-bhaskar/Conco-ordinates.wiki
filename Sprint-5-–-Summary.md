@@ -46,14 +46,14 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 
 | User Story ID | Description | Story Points | Status |
 |---------------|-------------|-------------|--------|
-| US-4.1 | Locate rooms on indoor maps | | Completed |
-| US-4.2 | Show Shortest Indoor Path | | Completed |
-| US-4.3 | Support Accessibility Routes | | Completed |
-| US-4.4 | Highlight Indoor Points of Interest | | Pushed to Sprint 6 |
-| US-4.5 | Navigation Between Floors | | Pushed to Sprint 6 |
-| US-4.6 | Inter-Campus Navigation (indoor navigation) | | Pushed to Sprint 6 |
-| **Total Planned** | | | |
-| **Completed** | | | |
+| US-4.1 | Locate rooms on indoor maps | 5 | Completed |
+| US-4.2 | Show Shortest Indoor Path | 8 | Completed |
+| US-4.3 | Support Accessibility Routes | 4 | Completed |
+| US-4.4 | Highlight Indoor Points of Interest | 3 | Pushed to Sprint 6 |
+| US-4.5 | Navigation Between Floors | 3 | Pushed to Sprint 6 |
+| US-4.6 | Inter-Campus Navigation (indoor navigation) | 4 | Pushed to Sprint 6 |
+| **Total Planned** | | 27 | |
+| **Completed** | | 17 | |
 
 ---
 
