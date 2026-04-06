@@ -107,14 +107,22 @@ appId: com.example.myapplication
 
 ## Recordings
 
-### EPIC 1
+## EPIC 1
 
-**US-1.1**
-As a Student, I want the ability to access the map of SGW Campus so I can easily navigate within the campus.
+## E2E Test Scenario 1 – Display SGW Campus
 
+User Story: **US-1.1: As a Student, I want the ability to access the map of SGW Campus so I can easily navigate within the campus.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
 
 Recording evidence:
 [US-1.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4) 
+
 ---
 
 ## E2E Test Scenario 2 – Building Selection
