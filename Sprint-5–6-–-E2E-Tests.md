@@ -11,7 +11,7 @@ Every test fllows the following structure:
 ```yaml
 # [US-00]: This annotation refences the User Story that is being tested.
 # 
-# This comment states that particular US does not have its own flow since it is tested implicitly.
+# [Optional] This comment states that particular US does not have its own flow since it is tested implicitly.
 
 appId: com.example.myapplication
 ---
