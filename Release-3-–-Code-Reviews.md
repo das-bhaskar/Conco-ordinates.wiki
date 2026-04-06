@@ -118,3 +118,22 @@ The duplicate `AlertDialog` in `MapScreen` was removed, leaving the arrival dial
 The `calculateBearing` function was updated to accept the current `bearing: Float` as a parameter. When no valid forward target is found (during the final approach), the function now returns the last stable bearing instead of resetting to `0f`, eliminating the jarring camera snap.
 
 The `MapViewModel` parameter was removed from `NavigationOverlay`; the composable now accepts only `destinationName: String`, matching the principle that UI components should receive pre-computed values rather than data sources. The comment incorrectly describing the arrival threshold as "15 meters" while the code used 50m was corrected to match the actual implementation. These changes, combined with the `NavigationState` separation and the empty lambda fix for `onStartNavigation`, satisfied both reviewers, and the PR was approved and merged.
+
+--
+
+## Pull Request #306 – acceptance test issues addressed
+
+Pull Request Link:
+https://github.com/das-bhaskar/Conco-ordinates/pull/306
+
+##Overview
+
+This PR addressed several Release 3 acceptance-test issues across shuttle routing, Google Calendar authentication, and live ETA updates. It consolidated fixes for routing bugs, implemented stronger error handling for calendar connection failures, introduced a reactive minute-based heartbeat for live updates, and improved shuttle-related route rendering and state behavior.
+
+##Issues Identified
+
+During review, the main issues were around correctness, reactivity, and state consistency. The existing ETA display behavior was too static, which meant time-sensitive UI such as the next-class countdown and route durations could become stale. Shuttle routing also had correctness issues, including route rendering and stop-selection behavior that did not always reflect the user’s live position. Review also highlighted that authentication failures for Google Calendar were not being surfaced robustly enough to the UI. In addition, some route and shuttle-state updates could produce flicker or inconsistent intermediate states, and there were concerns about when shuttle-specific UI should appear for routes that were actually walking-only.
+
+##Resolutions Implemented
+
+These issues were resolved by strengthening both the routing architecture and the UI state model. The PR introduced a RouteSegment structure so the system could represent mixed-mode routes more clearly, and updated the shuttle provider to compose Walk → Shuttle → Walk legs into a single route object. A global minute ticker was introduced so that view models could reactively update ETA-related UI every minute instead of relying on static strings. RouteData was updated to track raw duration values in seconds, enabling accurate live recalculation. Error propagation for Google Calendar failures was improved through explicit error-state handling, allowing the UI to present failures safely. Shuttle-specific UI visibility was also refined so that shuttle cards appear only when a shuttle ride is actually part of the route. These changes addressed both correctness and user-facing consistency.
