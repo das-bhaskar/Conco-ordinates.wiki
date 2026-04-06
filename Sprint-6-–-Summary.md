@@ -56,6 +56,10 @@ Adding tunnel and bridge connector data for US-4.7 required verifying the physic
 | **Total Planned** | | 17 | |
 | **Completed** | | 17 | |
 
+Project velocity after Sprint 6: 17
+
+(17 story points were completed during this sprint.)
+
 ---
 
 ## Sprint 6 Burndown Chart
