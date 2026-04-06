@@ -1,6 +1,6 @@
 # Sprint 3–4 – Testing Report (Release 2)
 
-This section describes the testing strategy and testing results for **Release 2**, which corresponds to **Sprint 3 and Sprint 4** of the project.
+This section describes the testing strategy and testing results for **Release 3**, which corresponds to **Sprint 5 and Sprint 6** of the project.
 
 The objective of this testing report is to demonstrate that the implemented features have been validated through multiple testing levels:
 
@@ -16,7 +16,7 @@ Testing is performed using the following tools:
 | Category | Tool |
 |--------|------|
 | Unit Testing | JUnit4 |
-| End-to-End Testing | Espresso |
+| End-to-End Testing | Maestro |
 | Code Coverage | JaCoCo / SonarQube |
 | Usability Testing | Smartlook and Google Form |
 
