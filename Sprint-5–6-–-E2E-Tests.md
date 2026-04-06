@@ -115,10 +115,12 @@ User Story: **US-1.1: As a Student, I want the ability to access the map of SGW 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location outside campus.
+2. Launch the app with a clean state.
+3. Verify that the main map screen loads correctly.
+4. Tap the recenter button.
+5. Switch to the **SGW** campus view.
+6. Confirm that the map and main navigation elements are still visible.  
 
 Recording evidence:
 [US-1.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4) 
@@ -131,10 +133,12 @@ User Story: **US-1.2: As a Student, I want the ability to access the map of Loyo
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location outside campus.
+2. Launch the app with a clean state.
+3. Verify that the main map screen loads correctly.
+4. Tap the recenter button.
+5. Switch to the **LOY** campus view.
+6. Confirm that the map and main navigation elements are still visible.  
 
 Recording evidence:
 [US-1.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_2.mp4)
@@ -148,10 +152,14 @@ User Story: **US-1.4: As a campus map user, I want to easily switch between SGW 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location outside campus.
+2. Launch the app with a clean state.
+3. Verify that the main map screen loads correctly.
+4. Tap the recenter button.
+5. Switch to **SGW** and confirm the map is displayed.
+6. Switch to **LOY** and confirm the map is displayed.
+7. Switch back to **SGW** and confirm the map is displayed.
+8. Recenter the map again. 
 
 Recording evidence:
 [US-1.3 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_3.mp4)
@@ -164,10 +172,13 @@ User Story: **US-1.5: As a campus map user, I want the map to show the building 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Start with the user located outside campus.
+2. Launch the app and verify the main map screen loads.
+3. Recenter and switch to the **SGW** campus.
+4. Update the user location to **Hall Building**.
+5. Relaunch the app and allow the new location to load.
+6. Verify the main map screen is visible.
+7. Tap the recenter button to show the user’s current building.
 
 Recording evidence:
 [US-1.5 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_5.mp4)
@@ -181,10 +192,12 @@ User Story: **US-1.6: As a campus map user, I want to see additional information
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location to the Loyola campus.
+2. Launch the app and verify the main map screen loads.
+3. Switch to the **SGW** campus.
+4. Tap on **Hall Building**.
+5. Verify that the building information panel appears with details and actions.
+6. Close the panel and confirm the map screen is visible again. 
 
 Recording evidence:
 [US-1.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_6.mp4)
@@ -199,10 +212,15 @@ User Story: **US-2.2: As a campus map user, I want my current building to be use
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Start with the user located outside campus.
+2. Launch the app and verify the main map screen loads.
+3. Use the search bar to find **Vanier Library**.
+4. Open directions and verify the destination is selected while the current position is used as the starting point.
+5. Change the travel mode and confirm route options are available.
+6. Restart with the user located at Loyola campus.
+7. Switch to **SGW** and tap on **Hall Building** directly from the map.
+8. Open directions and verify the destination and starting point are set correctly.
+9. Change the travel mode and confirm the route can be started.  
 
 Recording evidence:
 [US-2.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_1.mp4)
@@ -216,10 +234,13 @@ User Story: **US-2.4: As a campus map user, I want to get directions between SGW
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location to the Loyola campus.
+2. Launch the app and verify the main map screen loads.
+3. Search for **Henry F. Hall Building**.
+4. Open the directions panel for the selected building.
+5. Verify the start point, destination, and travel mode options are displayed.
+6. Select **Drive** mode.
+7. Start the route and confirm directions are shown on the map.
 
 Recording evidence:
 [US-2.3 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_3.mp4)
@@ -232,10 +253,11 @@ User Story: **US-2.5: As a campus map user, I want to be able to choose between 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Start with the user located outside campus.
+2. Launch the app and verify the main map screen loads.
+3. Search for **Vanier Library** and open directions.
+4. Verify the available travel modes are displayed.
+5. Switch between **Drive**, **Transit**, **Shuttle**, and **Walk**.
 
 Recording evidence:
 [US-2.5 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_5.mp4)
@@ -250,10 +272,11 @@ User Story: **US-2.8: As a campus map user, I want the nearest shuttle stop to b
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location to the Loyola campus.
+2. Launch the app and verify the main map screen loads.
+3. Search for **Henry F. Hall Building** and open directions.
+4. Select **Shuttle** as the travel mode.
+5. Verify either the shuttle is unavailable at the current time or the nearest shuttle stop is displayed. 
 
 Recording evidence:
 [US-2.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_6.mp4)
@@ -269,10 +292,13 @@ User Story: **US-3.2: As a student with multiple Google calendars, I want to sel
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Launch the app and verify the main screen loads.
+2. Open the **Schedule** tab.
+3. Tap **Connect** to link a Google account.
+4. Select the Google account to connect.
+5. Verify the **Choose a Calendar** screen appears.
+6. Select the desired calendar as the data source.
+7. Confirm that the schedule view loads successfully.  
 
 Recording evidence:
 [US-3.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_3_1.mp4)
@@ -285,10 +311,14 @@ User Story: **US-3.3: As a student, I want the app to automatically identify my 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Launch the app and verify the main screen loads.
+2. Open the **Schedule** tab.
+3. Connect the Google account and select the calendar.
+4. Open the next class event (**SOEN 345 Lab**).
+5. Verify that the app displays the classroom details automatically.
+6. Tap **Navigate** to open directions to the class location.
+7. Verify the available travel modes and route information.
+8. Start the trip and confirm navigation begins. 
 
 Recording evidence:
 [US-3.3 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_3_3.mp4)
@@ -301,10 +331,14 @@ User Story: **US-3.4: As a student, I want the app to automatically generate a r
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Launch the app and verify the main screen loads.
+2. Open the **Schedule** tab.
+3. Connect the Google account and select the calendar.
+4. Return to the **Map** view.
+5. Select the next class event (**SOEN 345 Lab**).
+6. Verify that directions to the class are generated automatically.
+7. Confirm the available travel modes and route details.
+8. Start the trip and confirm navigation begins.
 
 Recording evidence:
 [US-3.4 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_3_4.mp4)
@@ -319,10 +353,12 @@ User Story: **US-4.1: As a student, I want to be able to search for specific roo
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Launch the app and switch to the **SGW** campus.
+2. Select **Henry F. Hall Building** from the map.
+3. Open the **Indoor** view.
+4. Navigate through multiple floors on the indoor map.
+5. Verify that the correct floor is shown each time.
+6. Return to the building information screen. 
 
 Recording evidence:
 [US-4.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_4_1.mp4)
@@ -338,10 +374,14 @@ User Story: **US-4.5: As a student, I want to be able to get direction between r
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location to **Hall Building** and launch the app.
+2. Switch to the **SGW** campus and open **Henry F. Hall Building**.
+3. Enter the **Indoor** view and move to **Floor 8**.
+4. Select room **H-859** as the destination.
+5. Enter **H-110** as the starting room and enable the accessibility/disability route option.
+6. Start navigation and follow the indoor route prompts.
+7. Confirm the floor transition and continue until arrival.
+8. Finish the trip. 
 
 Recording evidence:
 [US-4.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_4_2.mp4)
@@ -354,10 +394,14 @@ User Story: **US-4.6: As a student, I want to see a single route from a room on 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location to **Hall Building** and launch the app.
+2. Search for **CC-101** as the destination room.
+3. Enter the current room (**H-110**) as the starting point.
+4. Start indoor navigation and follow the prompts to the building exit.
+5. Continue with outdoor navigation between campuses.
+6. Change the user location to the destination campus and continue the route.
+7. Enter the destination building and follow the indoor directions to the room.
+8. Confirm arrival and finish the trip.
 
 Recording evidence:
 [US-4.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_4_6.mp4)
@@ -372,10 +416,14 @@ User Story: **US-5.1: As a student, I want to locate the nearest outdoor Points 
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location near the SGW campus and launch the app.
+2. Verify that the main map screen loads correctly.
+3. Switch to the **SGW** campus.
+4. Open the **Nearby Places** panel.
+5. Select the visible filters: **Cafe**, **Restaurant**, and **Pharmacy**.
+6. Swipe horizontally through the filter row to reveal more categories.
+7. Select additional filters such as **Grocery**, **Gym**, and **ATM**.
+8. Confirm that the requested nearby place categories can be accessed through the filter panel.  
 
 Recording evidence:
 [US-5.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_5_1.mp4)
@@ -389,10 +437,13 @@ User Story: **US-5.2: As a student, I want to get directions to an outdoor point
 
 Steps:
 
-1. Open campus map  
-2. Tap on building marker  
-3. Display building information  
-4. Verify building data is correct  
+1. Set the user location near the SGW campus and launch the app.
+2. Verify that the main map screen loads correctly.
+3. Switch to the **SGW** campus.
+4. Open the **Nearby Places** panel.
+5. Select **RBC Royal Bank ATM** from the list of nearby places.
+6. Tap **Get Directions**.
+7. Start the route and confirm navigation begins.
 
 Recording evidence:
 [US-5.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_5_2.mp4)
