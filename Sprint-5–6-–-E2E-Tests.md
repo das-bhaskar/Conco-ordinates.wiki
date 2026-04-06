@@ -186,11 +186,11 @@ appId: com.example.myapplication
 
 ### EPIC 5
 
-<u>**US-5.1**: As a student, I want to locate the nearest outdoor Points of interest (restaurants, coffee shops, etc.) so that I can quickly know where to eat, to get coffee, etc.</u>
+<u>**US-5.1**</u>: As a student, I want to locate the nearest outdoor Points of interest (restaurants, coffee shops, etc.) so that I can quickly know where to eat, to get coffee, etc.
 
 [US-5.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_5_1.mp4)
 
-<u>**US-5.1**: As a student, I want to be able to know the directions of a selected outdoor point of interest, so that I know how to get there from my position or any other position.</u>
+<u>**US-5.1**</u>: As a student, I want to be able to know the directions of a selected outdoor point of interest, so that I know how to get there from my position or any other position.
 
 [US-5.2 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_5_2.mp4)
 
