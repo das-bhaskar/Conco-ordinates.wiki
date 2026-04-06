@@ -1,10 +1,10 @@
 ## Sprint 5 Retrospective
 
 ### What Went Well
-- Team members had a clearer understanding of their roles and responsibilities during the sprint.
-- Task accountability and follow-up improved compared to previous sprints.
-- Ownership of work items was tracked more consistently, which reduced information gaps that had caused delays before.
-- Previous issues were successfully resolved before moving on to the next feature set.
+- Team members had a better and clearer understanding of their roles and responsibilities during the sprint.
+- Task accountability and follow-up improved as compared to the previous sprints.
+- Ownership of work items was indeed tracked more consistently, which helped reduce information gaps that had caused some delays before.
+- Previous issues were resolved before moving on to the next feature set.
 - The team entered the next stage of work with a more stable codebase.
 - Collaboration was more organized because people generally knew what they had to do.
 
@@ -13,18 +13,18 @@
 ### What Didn’t Go Well
 - Planning for the indoor navigation feature was too exploratory and took too long.
 - A significant amount of time was spent discussing what could be built rather than how it would actually be implemented.
-- The planning approach for the indoor feature was not linear enough, which made execution harder.
+- The planning approach for the indoor feature was not linear enough, and that made execution harder.
 - Some of the work that was planned during the sprint was never used.
 
 ---
 
 ### Action Items for Improvement
-- Adopt a more agile development cadence instead of spending too much time in upfront design discussions.
-- Focus more on concrete implementation planning rather than experimental or conceptual planning.
+- Adopt a more agile development approach instead of spending too much time in design discussions.
+- Focus on a more on concrete implementation planning rather than experimental or conceptual planning.
 - Start with the smallest working implementation and iterate from there.
-- Break complex features into smaller and more linear implementation steps.
+- Break the complex features into smaller, simpler, and more linear implementation steps.
 - During sprint planning, identify specific classes, interfaces, and data flows rather than only high-level feature descriptions.
-- Continue improving task ownership and follow-up so responsibilities remain clear throughout the sprint.
+- Continue improving task ownership and follow-up so responsibilities remain clear throughout the sprint and so that confusion remains at a minimum.
 
 ---
 
