@@ -426,8 +426,7 @@ Steps:
 8. Confirm that the requested nearby place categories can be accessed through the filter panel.  
 
 Recording evidence:
-[US-5.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_5_1.mp4)
-https://github.com/user-attachments/assets/e3f5823b-f1d6-4651-84a3-284518455e44
+[US-5.1 Recording](https://github.com/user-attachments/assets/e3f5823b-f1d6-4651-84a3-284518455e44)
 
 ---
 
