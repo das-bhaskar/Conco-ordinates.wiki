@@ -57,14 +57,6 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 
 ---
 
-## Project Velocity after Sprint 5
-
-Project velocity after Sprint 5: **18**
-
-(All 18 planned story points were completed during this sprint. Epic 4 Indoor Navigation was researched and planned during this sprint but no implementation was undertaken; the full implementation was scoped for Sprint 6.)
-
----
-
 ## Implementation Overview
 
 - All features were implemented through Pull Requests.
