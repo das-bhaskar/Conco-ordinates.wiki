@@ -37,7 +37,7 @@ The `IndoorMapCanvas` was restructured by extracting `IndoorMapState` as a dedic
 Pull Request Link:  
 https://github.com/das-bhaskar/Conco-ordinates/pull/390
 
-actually merged PR (due to merge conflicts) by squashing:
+Actual merged PR (due to merge conflicts) by squashing:
 https://github.com/das-bhaskar/Conco-ordinates/pull/398
 
 ### Overview
