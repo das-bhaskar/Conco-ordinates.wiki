@@ -48,53 +48,104 @@ Unit tests focus primarily on validating the application's **business logic and 
 
 ## Relevant Units Tested
 
-The following components are tested using unit tests:
+The following components are tested using unit tests. All tests are pure JVM tests located in test and require no Android device or emulator to run.
 
 ### ViewModel Logic
-Responsible for managing application state and business logic.
+Responsible for managing application state and mediating between the UI and business logic layers.
 
-Examples:
-• MapViewModel  
-• CalendarViewModel 
- 
+| Test Class | Production Class Tested |
+|---|---|
+| `MapViewModelTest` | `MapViewModel` — search handling, navigation state transitions, shuttle status updates |
+| `MapViewModelStateTest` | `MapViewModel` — UI state correctness across location and building updates |
+| `CalendarViewModelTest` | `CalendarViewModel` — calendar loading, account selection, and error state handling |
+| `POIViewModelTest` | `POIViewModel` — POI loading, category filtering, and UI state machine |
 
 ### Business Logic Classes
-Responsible for application logic separate from UI.
+Responsible for application logic decoupled from the UI layer.
 
-Examples:
-* MapManager
-* LocationProvider  
-* RouteProvider  
-* MapInteractionHandler  
+| Test Class | Production Class Tested |
+|---|---|
+| `NavigationEngineTest` / `NavigationEngineAdditionalTest` | `CampusNavigationEngine` — route stepping, bearing calculation, arrival detection |
+| `NavigationStateTest` | `NavigationState` — state data class correctness and copy semantics |
+| `MapManagerTest` / `MapManagerCompanionAdditionalTest` | `MapManager` — polygon containment, campus detection helpers |
+| `MapInteractionHandlerTest` / `MapInteractionHandlerAdditionalTest` | `MapInteractionHandler` — building tap handling, search field routing |
+| `ShuttleServiceTest` | `ShuttleService` — nearest stop selection, availability calculation |
+| `ShuttleRouteProviderTest` | `ShuttleRouteProvider` — route delegation and multimodal route assembly |
+| `SearchProviderTest` / `SearchProviderAdditionalTest` / `SearchProviderFormatsTest` | `HybridSearchProvider` — building search, indoor room search, display name formatting |
+| `SearchResultBehaviorTest` | `SearchResult` sealed class — `displayName` and `coordinates()` polymorphism |
+| `LocationResolverTest` | `LocationResolver` — address parsing and campus coordinate resolution |
+| `LocationUtilsTest` / `LocationUtilsAdditionalTest` | `LocationUtils` — Haversine distance, bearing math |
+| `DateUtilsTest` | `DateUtils` — event time formatting, week boundary calculations |
+| `CalendarProviderTest` | `GoogleCalendarProvider` — event parsing and calendar filtering |
+| `CalendarPreferencesTest` | `SharedPrefsCalendarPreferences` — preference read/write logic |
+| `TravelModeTest` | `TravelMode` — enum correctness and mode mapping |
+| `POIUtilsTest` | `POIUtils` — POI marker hue mapping per category |
+| `DispatcherProviderTest` | `DefaultDispatcherProvider` — dispatcher property correctness |
+| `IndoorPathfinderTest` | `IndoorPathfinder` — A\* correctness, accessible-only filtering, no-path edge cases |
+| `IndoorStepBuilderTest` | `IndoorStepBuilder` — turn instruction generation, step merging, distance scaling |
+| `IndoorJourneyHandlerTest` | `IndoorJourneyHandler` — journey phase transition logic, pure function correctness |
+| `IndoorOutdoorRouterTest` / `IndoorOutdoorRouterAdditionalTest` / `IndoorOutdoorRouterEdgeCasesTest` | `IndoorOutdoorRouter` — single-floor, cross-floor, and multi-building route assembly |
+| `CrossFloorNavigatorTest` / `CrossFloorNavigatorAdvancedTest` / `CrossFloorNavigatorPreferenceFallbackTest` | `CrossFloorNavigator` — elevator/escalator/staircase path selection, transfer preference filtering |
+| `IndoorRoomResolverTest` / `IndoorRoomResolverDefaultsTest` | `IndoorRoomResolver` — room-to-node resolution, label matching, fallback behaviour |
+| `TransferPreferenceTest` | `TransferPreference` — enum value mapping and filtering predicates |
+| `GoogleRouteProviderTest` / `RouteProviderTest` / `RouteProviderAdditionalTest` | `GoogleRouteProvider` — route parsing, error handling, mock response handling |
 
-### Repository Layer
-Responsible for retrieving and managing data sources.
+### Repository and Data Layer
+Responsible for loading, caching, and providing domain data.
 
-Examples:
-* CampusRepo  
-* ShuttleRepo  
-* BuildingNameProvider
+| Test Class | Production Class Tested |
+|---|---|
+| `CampusRepoTest` / `CampusRepoAdditionalTest` | `CampusRepo` — campus parsing, building lookup, polygon data integrity |
+| `CampusDataTest` / `CampusDataModelsAdditionalTest` | `Campus` / `Building` data models — center calculation, outline mapping |
+| `ShuttleRepoTest` / `ShuttleRepoAdditionalTest` | `ShuttleRepo` — schedule JSON parsing, stop data retrieval |
+| `IndoorRepositoryTest` | `IndoorRepository` — floor loading, cache key correctness, parser delegation |
+| `IndoorJsonParserTest` | `IndoorJsonParser` — full floor JSON parsing including rooms, nodes, edges, POIs |
+| `IndoorBuildingConfigTest` / `IndoorBuildingConfigDimsTest` | `IndoorBuildingConfig` — floor lists, building dimensions, `hasIndoorMap` lookups |
+| `BuildingEntrancesTest` / `BuildingEntrancesAdditionalTest` | `BuildingEntrances` — JSON parsing, nearest-entrance selection, `forBuilding` lookup |
+| `BuildingNameProviderTest` / `BuildingNameProviderAdditionalTest` | `BuildingNameProvider` — building code to name resolution |
+| `AuthRepositoryTest` | `AuthRepository` — token storage and retrieval logic |
+| `POITest` / `POIRepositoryAdditionalTest` | `POI` domain model and `POIRepository` interface contract |
+| `PlacesPOIRepositoryTest` | `PlacesPOIRepository` — Nearby Search response parsing, category deduplication |
 
-### UI Models
-Responsible for aggregating all the individual pieces of data a view needs into a single object.
+### UI Models and State Classes
+Responsible for aggregating UI data and modelling screen state.
 
-Examples:
-* BuildingInfo 
-* CalendarUiState 
+| Test Class | Production Class Tested |
+|---|---|
+| `BuildingUiStateTest` | `BuildingUiState` — default values and copy semantics |
+| `IndoorJourneyStateTest` | `IndoorJourneyPhase` sealed class — `canGoBack` per phase, state machine transitions |
+| `IndoorModelsTest` / `IndoorEnumsTest` | `RoomType`, `NodeType`, `IndoorRoom`, `IndoorNode`, `IndoorEdge` — enum parsing, `fromRaw` factories |
+| `SearchUiStateTest` | `SearchUiState` — field defaults and state update correctness |
+| `ParsedLocationTest` / `ParsedLocationPropertiesTest` | `ParsedLocation` — coordinate and label properties |
+| `CalendarStateTest` | `CalendarUiState` — state field defaults |
+| `CalendarEventTest` | `CalendarEvent` — event data model correctness |
+| `ResolvedCalendarEventTest` / `ResolvedCalendarEventAdditionalTest` | `ResolvedCalendarEvent` — building code extraction and urgency calculation |
+| `ShuttleModelsTest` | `ShuttleStop`, `ShuttleSchedule` — data model fields and parsing |
+| `LocationProviderTest` | `LocationProvider` interface contract |
+
+### Analytics and Telemetry
+| Test Class | Production Class Tested |
+|---|---|
+| `AnalyticsRegistryTest` | `AnalyticsRegistry` — provider registration and dispatch |
+| `NoOpAnalyticsProviderTest` | `NoOpAnalyticsProvider` — no-op contract correctness |
+| `MockCalendarProviderAdditionalTest` | Mock contract validation for `CalendarProvider` |
 
 ---
 
 ## Components Not Suitable for Unit Testing
 
-Certain components depend heavily on Android framework behavior and cannot be effectively unit tested.
+Certain components depend on the Android framework, a physical device, or a graphical rendering environment and cannot be exercised in pure JVM unit tests.
 
-| Component | Reason | Alternative Testing |
-|----------|--------|--------------------|
-| Jetpack Compose UI components | Depend on UI rendering | Espresso UI tests |
-| Map interaction gestures | Require graphical environment | End-to-End testing |
-| Navigation flows | Depend on Android lifecycle | System tests |
-
-These components are instead validated using **System and End-to-End tests**.
+| Component | Reason | Alternative Testing Method |
+|---|---|---|
+| Jetpack Compose UI components (`IndoorMapCanvas`, `NavigationOverlay`, `BuildingInfoPopup`, `MapPOIOverlay`, etc.) | Require a Compose rendering environment and semantics tree; cannot be instantiated in a JVM test | Maestro end-to-end tests |
+| `MapsActivity` | Depends on Android `ComponentActivity` lifecycle, `setContent`, and view model delegation | Maestro end-to-end tests |
+| `IndoorNavViewModel` | Extends `AndroidViewModel` and holds an `Application` reference; cannot be constructed without an Android runtime | Verified through full flow Maestro tests |
+| `TrueLocationProvider` | Wraps `FusedLocationProviderClient`, which requires Google Play Services on a real or emulated device | End-to-end tests with simulated GPS coordinates in Maestro |
+| `CampusMap` / `CampusToggle` composables | Embed a live `GoogleMap` SDK view; map rendering requires GPU and Google Play Services | Maestro end-to-end tests |
+| Multi-gesture map interactions (pinch-to-zoom, drag-to-pan on `IndoorMapCanvas`) | Require a touch-capable graphical surface | Maestro end-to-end tests |
+| `IndoorNavScreen` full navigation flow | Depends on coroutine-driven `StateFlow` updates rendered live in Compose | Maestro end-to-end tests (US-4.2 recording) |
+| Navigation between Activity screens and deep-link flows | Depend on the Android Navigation component and back-stack | Maestro end-to-end tests |
 
 ---
 
