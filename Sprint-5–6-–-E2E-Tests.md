@@ -134,12 +134,12 @@ appId: com.example.myapplication
 
 ### EPIC 2
 
-<u>**US-2.1**</u>: As a user, I want to select my start and destination points by either typing a building name or clicking a building on the map, so that I can plan my route with minimal effort.
+<u>**US-2.1**</u>: As a user, I want to select my start and destination points by either typing a building name or clicking a building on the map, so that I can plan my route with minimal effort.<br>
 <u>**US-2.2**</u>: As a campus map user, I want my current building to be used as the starting point, so that I don’t have to manually select it.
 
 [US-2.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_2_1.mp4)
 
-<u>**US-2.3**</u>: As a campus map user, I want directions to be shown on the map, so that I can visually follow the route.
+<u>**US-2.3**</u>: As a campus map user, I want directions to be shown on the map, so that I can visually follow the route.<br>
 <u>**US-2.4**</u>: As a campus map user, I want to get directions between SGW and Loyola campuses, so that I can travel between campuses.
 
 [US-2.3 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_2_3.mp4)
@@ -148,15 +148,15 @@ appId: com.example.myapplication
 
 [US-2.5 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_2_5.mp4)
 
-<u>**US-2.6**</u>: As a campus map user, I want shuttle service routes to be displayed, so that I can efficiently use the Concordia Shuttle.
-<u>**US-2.7**</u>: As a campus map user, I want the application to determine shuttle availability based on the current time, so that I only see shuttle routes when the service is operating.
+<u>**US-2.6**</u>: As a campus map user, I want shuttle service routes to be displayed, so that I can efficiently use the Concordia Shuttle.<br>
+<u>**US-2.7**</u>: As a campus map user, I want the application to determine shuttle availability based on the current time, so that I only see shuttle routes when the service is operating.<br>
 <u>**US-2.8**</u>: As a campus map user, I want the nearest shuttle stop to be identified, so that I know where to board.
 
 [US-2.6 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_2_6.mp4)
 
 ### EPIC 3
 
-<u>**US-3.1**</u>: As a student, I want to connect my Google Calendar, so that the app can automatically find my next class location and show me how to get there.
+<u>**US-3.1**</u>: As a student, I want to connect my Google Calendar, so that the app can automatically find my next class location and show me how to get there.<br>
 <u>**US-3.2**</u>: As a student with multiple Google calendars, I want to select specific calendars as the data source for my classes so that my navigation is only based on my academic schedule and not my personal events.
 
 [US-3.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_3_1.mp4)
@@ -171,12 +171,25 @@ appId: com.example.myapplication
 
 <u>**US-4.1**</u>: As a student, I want to be able to search for specific room numbers on the indoor map, so that I can see exactly where my destination is within the building layout.
 
-<u>**US-4.2**</u>: As a student, I want to be able to get direction on the shortest path to get to a certain room, so that I can save time and do my stuff.
-<u>**US-4.3**</u>: As a student with disabilities, I want to be able to get direction on the path that I can take physically with my disability, so that I can get to the room I want to go.
-<u>**US-4.4**</u>: As a student, I want to see when I am looking at an indoor map different point of interest like (washrooms, water fountains, stairs, elevators), so I know quickly where are located all those point of interest.
+[US-4.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_4_1.mp4)
+
+<u>**US-4.2**</u>: As a student, I want to be able to get direction on the shortest path to get to a certain room, so that I can save time and do my stuff.<br>
+<u>**US-4.3**</u>: As a student with disabilities, I want to be able to get direction on the path that I can take physically with my disability, so that I can get to the room I want to go.<br>
+<u>**US-4.4**</u>: As a student, I want to see when I am looking at an indoor map different point of interest like (washrooms, water fountains, stairs, elevators), so I know quickly where are located all those point of interest.<br>
 <u>**US-4.5**</u>: As a student, I want to be able to get direction between rooms in different floor, so that I can conveniently plan my trip between room without constantly replanning route on each floor.
 
+[US-4.2 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_4_2.mp4)
+
 <u>**US-4.6**</u>: As a student, I want to see a single route from a room on one campus to a room on the other, so that I don't have to restart my navigation mid-trip.
+
+[US-4.6 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_4_6.mp4)
+
+### EPIC 5
+
+<u></u>
+
+<u></u>
+
 
 
 
