@@ -193,3 +193,8 @@ appId: com.example.myapplication
 <u>**US-5.2**</u>: As a student, I want to get directions to an outdoor point of interest so that I can easily navigate to it.
 
 [US-5.2 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_5_2.mp4)
+
+
+### Note
+
+One of the requirements of this project was to implement automated E2E Tests. Epic 1, 2 and 5 tests were successfully implemented. Unfortunately, epic 3 tests could not be implemented as automated E2E tests due to the google calendar api verification step making the tests crash in the workflow. Furthermore, for unknown reasons, epic 4 tests could not be implemented as automated tests. After multiple tries changing the parameters of the emulator, the api-level of the emulator, the type of emulator, etc the tests would not pass in the workflow. On the other hand, all tests were successfully running locally when running on personal emulators. 
