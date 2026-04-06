@@ -210,10 +210,11 @@ The following metrics are reported:
 | Method Coverage | 25% |
 
 Coverage screenshot:
+<img width="1920" height="873" alt="Screenshot (422)" src="https://github.com/user-attachments/assets/16759bd0-635a-4b3d-8c5b-dd681a4e13a3" />
 
-<img width="1920" height="611" alt="Screenshot (368)" src="https://github.com/user-attachments/assets/e262511b-6417-44e4-872e-323052b625cf" />
 
 ---
+
 
 ## Sprint 4 Coverage Report
 
