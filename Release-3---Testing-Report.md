@@ -424,3 +424,5 @@ Pull Requests implementing improvements:
 Responsible Team Member(s):
 
 **[Insert Name(s)]**
+
+<img width="781" height="500" alt="Screenshot 2026-04-05 at 23 54 09" src="https://github.com/user-attachments/assets/4f437c62-b197-4220-ba5e-9af3e9ca192a" />
