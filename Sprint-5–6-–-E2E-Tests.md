@@ -143,7 +143,7 @@ Recording evidence:
 
 ## E2E Test Scenario 3 – Display Building Shapes and switch between campuses
 
-User Story: **US-1.3: As a Student, when I am looking at the outdoor campus map, I want that all the campus buildings have distinct shapes so that I can easily distinguish them from the city buildings.**
+User Story: **US-1.3: As a Student, when I am looking at the outdoor campus map, I want that all the campus buildings have distinct shapes so that I can easily distinguish them from the city buildings.**<br>
 User Story: **US-1.4: As a campus map user, I want to easily switch between SGW and Loyola campuses, so that I can quickly navigate between them.**
 
 Steps:
