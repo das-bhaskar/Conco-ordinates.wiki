@@ -1,5 +1,3 @@
-# Code Review Report – Release 3
-
 During Release 3, the team conducted structured code reviews using GitHub Pull Requests before merging changes into the main branch. Code reviews focused on identifying potential defects, improving code readability, enforcing architectural consistency, ensuring thread safety, and maintaining compliance with SonarCloud quality gates. Reviewers made comments directly on modified source code lines within the pull requests and suggested improvements when necessary.
 
 The following section summarizes the **five pull requests that contained the most extensive and meaningful code review discussions during Release 3.** Each subsection describes the issues raised during the review process and explains how those issues were resolved before the pull request was merged.
