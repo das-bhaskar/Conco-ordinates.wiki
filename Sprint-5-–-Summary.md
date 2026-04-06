@@ -57,6 +57,21 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 
 ---
 
+## Sprint 5 Burndown Chart
+
+<img width="1715" height="1351" alt="Burn_Down_Sprint_5_Including_Remaining_Issues" src="https://github.com/user-attachments/assets/ebca0e98-1df4-4940-842b-c655c7343116" />
+
+
+The burndown chart for Sprint 5 shows a distinctive two-phase pattern that reflects how the sprint's workload was naturally structured.
+
+The first notable feature is the large completion spike at Day 1, where the actual line drops sharply from approximately 140 to 88 remaining tasks. This corresponds to the resolution of the four high-priority bugs (#305, #307, #308, #309) that were addressed as the team's first priority at the start of the sprint. Because these were focused, well-scoped fixes rather than large feature implementations, they were completed and closed quickly, producing the steep early drop visible in the chart.
+
+Following this initial burst, the actual line enters a prolonged flat period from Day 1 through Day 9 where it remains near 85–88 remaining tasks despite ongoing development activity. This plateau reflects the nature of the sprint's primary deliverable: the active outdoor navigation feature (PR #301). Implementing a production-quality navigation experience — including polygon-based arrival detection, real-time route regeneration, bearing-aware camera control, and the `NavigationOverlay` component — required sustained effort across multiple days before any issues could be formally closed. The work was continuous but the burndown could not reflect it until the PR cleared review and was merged.
+
+The final phase from Day 10 through Day 13 shows a gradual step-down as the navigation PR merged and remaining tasks were closed in smaller batches. The sprint ends with approximately 37 tasks remaining, primarily the Epic 4 indoor navigation user stories (US-4.4, US-4.5, US-4.6) that were deliberately carried into Sprint 6 after planning revealed their full scope exceeded what could be delivered within this sprint window.
+
+---
+
 ## Implementation Overview
 
 - All features were implemented through Pull Requests.
