@@ -1,4 +1,4 @@
-# Sprint 3–4 – Testing Report (Release 2)
+# Sprint 5-6 – Testing Report (Release 3)
 
 This section describes the testing strategy and testing results for **Release 3**, which corresponds to **Sprint 5 and Sprint 6** of the project.
 
