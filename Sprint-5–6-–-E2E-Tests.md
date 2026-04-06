@@ -106,3 +106,10 @@ appId: com.example.myapplication
     timeout: 5000
 
 ```
+
+## Recordings
+
+### US-1.1: As a Student, I want the ability to access the map of SGW Campus so I can easily navigate within the campus.
+
+[US-1.1 Recording] (./e2e-video-recordings/2026-04-05_PR-local/us_1_1.mp4)
+
