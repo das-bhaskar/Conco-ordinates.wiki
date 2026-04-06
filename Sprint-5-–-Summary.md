@@ -2,7 +2,7 @@
 
 ## Sprint Goal
 
-Deliver active outdoor navigation as the core feature of Sprint 5, resolve all outstanding high-priority bugs affecting navigation and calendar functionality, conduct initial usability testing sessions to gather user feedback, and begin early exploratory planning for Epic 4 indoor navigation.
+Deliver active outdoor navigation as the core feature of Sprint 5, resolve all outstanding high-priority bugs affecting navigation and calendar functionality, address usability testing issues raised in the last release meeting, and begin early exploratory planning for Epic 4 indoor navigation.
 
 ---
 
@@ -10,7 +10,7 @@ Deliver active outdoor navigation as the core feature of Sprint 5, resolve all o
 
 - Implementation of active turn-by-turn outdoor navigation with live GPS tracking.
 - Resolution of all high-priority bugs identified after Sprint 4 integration.
-- Usability testing sessions to evaluate existing feature flows.
+- Addressing usability testing issues raised in the last release meeting.
 - Early experimental planning and scoping for Epic 4 (Indoor Navigation).
 - Preliminary Sprint 6 backlog refinement based on indoor navigation research.
 
@@ -22,7 +22,7 @@ Sprint 5 focused on delivering the active navigation feature set and restoring s
 
 In parallel, the team resolved four high-priority bugs that had been reported after the Sprint 4 merge. These bugs affected core user-facing features: ETAs were not updating after being initially retrieved (#308), the "Next Class" pill was not rendering after recent merges (#309), no error message was shown to users on failed Google Calendar authentication (#307), and the active route was displaying only the shuttle bus segment rather than the complete multimodal path (#305). All four were resolved within the sprint.
 
-The team also conducted early usability evaluations of the existing feature set to identify pain points ahead of the final sprint. Separately, the team began exploratory planning for Epic 4 Indoor Navigation — researching A* pathfinding on indoor graphs, floor-plan JSON formats, and cross-floor navigation state machines. Three user stories (US-4.1, US-4.2, US-4.3) were opened and partially scoped during this sprint but remained incomplete at the end of the sprint window and were carried into Sprint 6 for full implementation.
+The team also addressed usability testing issues raised in the last release meeting. Separately, the team conducted exploratory planning for Epic 4 Indoor Navigation — researching A* pathfinding on indoor graphs, floor-plan JSON formats, and cross-floor navigation state machines. No implementation was undertaken; the output of this planning work was a detailed task breakdown that informed the Sprint 6 backlog.
 
 ---
 
@@ -34,8 +34,8 @@ Implementing a reliable "Destination Reached" trigger required moving away from 
 ### 2. High-Priority Bug Backlog
 Four high-priority bugs surfaced after Sprint 4's integration, all affecting prominently visible features. Addressing them consumed a significant portion of the sprint's available capacity and required careful coordination to avoid introducing regressions into recently stabilised code.
 
-### 3. Indoor Navigation Research Scope
-Early investigation into Epic 4 revealed that indoor navigation is substantially more complex than originally scoped. Requirements around cross-floor pathfinding, accessibility transfer preferences, and the indoor→outdoor→indoor journey state machine were identified during planning, which caused the initial indoor user stories (US-4.1, US-4.2, US-4.3) to remain incomplete at the close of the sprint. They were rescheduled into Sprint 6 with a more detailed task breakdown.
+### 3. Indoor Navigation Planning Scope
+Early investigation into Epic 4 revealed that indoor navigation is substantially more complex than originally estimated. Requirements around cross-floor pathfinding, accessibility transfer preferences, and the indoor→outdoor→indoor journey state machine were identified during planning. No implementation was started; the planning output was used to construct the detailed Sprint 6 task breakdown that allowed Epic 4 to be delivered in full during the following sprint.
 
 ### 4. MVVM Boundary Enforcement During Navigation
 The initial implementation of `NavigationOverlay` passed the full `MapViewModel` into the composable, which reviewers correctly identified as an MVVM violation. Resolving this during code review required backtracking on the composable's API design, adding time to the PR cycle for PR #301.
@@ -51,10 +51,7 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 | #307 | BUG: No message on failed Calendar auth | 2 | Completed |
 | #305 | BUG: Route only shows shuttle segment | 3 | Completed |
 | #309 | BUG: Next class pill not showing | 2 | Completed |
-| US-4.1 | Locate rooms on indoor maps | 5 | Pushed to Sprint 6 |
-| US-4.2 | Show shortest indoor path | 8 | Pushed to Sprint 6 |
-| US-4.3 | Support accessibility routes | 8 | Pushed to Sprint 6 |
-| **Total Planned** | | **39** | |
+| **Total Planned** | | **18** | |
 | **Completed** | | **18** | |
 
 ---
@@ -63,7 +60,7 @@ The initial implementation of `NavigationOverlay` passed the full `MapViewModel`
 
 Project velocity after Sprint 5: **18**
 
-(18 story points were completed during this sprint. The three indoor navigation user stories — US-4.1, US-4.2, and US-4.3 — were started but **pushed to Sprint 6** after early research revealed that the full scope of Epic 4 required a substantially more complex implementation than originally estimated.)
+(All 18 planned story points were completed during this sprint. Epic 4 Indoor Navigation was researched and planned during this sprint but no implementation was undertaken; the full implementation was scoped for Sprint 6.)
 
 ---
 
@@ -83,4 +80,4 @@ This ensured controlled feature integration and code quality validation througho
 
 Sprint 5 successfully delivered the active outdoor navigation experience as its primary feature, resolving the highest-priority open issue in the backlog. Users can now receive real-time turn-by-turn instructions, have their position tracked against the active route, and receive an arrival confirmation when they enter the destination building's polygon footprint. The four high-priority bugs introduced by Sprint 4's integrations were all closed, restoring stability to the ETA display, Next Class pill, Calendar authentication flow, and multimodal route rendering.
 
-The indoor navigation user stories initiated this sprint were not completed within the sprint window. This was expected given the scope discovered during planning — Epic 4 requires a full A\* pathfinding engine, a cross-floor navigation state machine, building-specific JSON floor plans, and an indoor→outdoor→indoor journey orchestrator. The early research and scoping work conducted in Sprint 5 provided the detailed task breakdowns that enabled Sprint 6 to deliver the complete Epic 4 implementation in a single, well-structured PR (PR #388).
+The indoor navigation planning conducted during this sprint produced no implementation but yielded detailed task breakdowns covering A\* pathfinding, cross-floor navigation, building-specific JSON floor plans, and the indoor→outdoor→indoor journey orchestrator. This groundwork directly enabled the complete Epic 4 delivery in Sprint 6 via PR #388.
