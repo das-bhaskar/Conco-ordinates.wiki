@@ -190,10 +190,75 @@ Recording evidence:
 [US-1.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_1_6.mp4)
 
 ---
+## EPIC 2
 
+## E2E Test Scenario 1 – Display Route and current building
+
+User Story: **US-2.1: As a user, I want to select my start and destination points by either typing a building name or clicking a building on the map, so that I can plan my route with minimal effort.**<br>
+User Story: **US-2.1: As a campus map user, I want my current building to be used as the starting point, so that I don't have to manually select it.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-2.1 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_1.mp4)
 
 ---
 
+## E2E Test Scenario 2 – Display Outdoor Directions
+
+User Story: **US-2.3: As a campus map user, I want directions to be shown on the map, so that I can visually follow the route.** <br>
+User Story: **US-2.4: As a campus map user, I want to get directions between SGW and Loyola campuses, so that I can travel between campuses.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-2.3 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_3.mp4)
+
+---
+
+## E2E Test Scenario 3 – Support multiple modes of transportation
+
+User Story: **US-2.5: As a campus map user, I want to be able to choose between walking, driving, and public transportation, so that I can travel using my preferred method based on the weather or my schedule.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-2.5 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_5.mp4)
+
+---
+
+## E2E Test Scenario 4 – Support Concordia Shuttle Service
+
+User Story: **US-2.6: As a campus map user, I want shuttle service routes to be displayed, so that I can efficiently use the Concordia Shuttle.**<br>
+User Story: **US-2.7: As a campus map user, I want the application to determine shuttle availability based on the current time, so that I only see shuttle routes when the service is operating.**<br>
+User Story: **US-2.8: As a campus map user, I want the nearest shuttle stop to be identified, so that I know where to board.**
+
+Steps:
+
+1. Open campus map  
+2. Tap on building marker  
+3. Display building information  
+4. Verify building data is correct  
+
+Recording evidence:
+[US-2.6 Recording](https://github.com/das-bhaskar/Conco-ordinates/blob/main/e2e-video-recordings/2026-04-05_PR-local/us_2_6.mp4)
+
+---
 
 
 ### EPIC 1
