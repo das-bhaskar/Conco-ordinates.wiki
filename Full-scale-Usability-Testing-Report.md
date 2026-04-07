@@ -255,9 +255,59 @@ There were 11 recording made for 11 different full scale usability tester.
 <img width="1269" height="779" alt="image" src="https://github.com/user-attachments/assets/201c74fe-0af6-447e-a017-890bee64e2af" />
 
 Link to some smartlook recording: https://youtu.be/vI7Z7MImM9U
+
+---
+## Comparison with Pilot Usability results
+
+### Scope of comparison
+
+The quantitative comparison between the **Pilot Testing** and the **Full Scale Usability Testing** is as follows:
+
+### Quantitative comparison
+
+| Metric | Release 2 | Release 3 | Observation |
+|---|---:|---:|---|
+| Number of survey participants | 5 | 11 | Larger test group in Release 3 |
+| Average campus familiarity (1–5) | 3.40 | 3.36 | Nearly unchanged |
+| Average ease of exploring the map (1–5) | 3.40 | 4.36 | Improved |
+| Average overall ease of use (1–5) | 2.80 | 4.27 | Improved |
+| Average app rating (1–10) | 4.40 | 8.36 | Improved significantly |
+| Participants who felt lost/confused | 4 / 5 (80.0%) | 5 / 11 (45.5%) | Reduced confusion |
+
+### Comparison of major pain points
+
+In **Release 2**, the major recurring problems were broad usability issues such as difficulty closing panels, confusing current location behavior, weak search support for non-Concordia places, lag, and unclear interface actions.
+
+In **Release 3**, the remaining issues were more specific:
+- search for non-Concordia places such as coffee shops still did not work properly,
+- some users still wanted a clearer close / exit button,
+- one user mentioned difficulty clicking building info while text remained in the search bar,
+- one user had trouble spotting a button,
+- and one user did not understand the shuttle feature well.
+
+### What improved
+
+The Release 3 results show a clear improvement in usability. Users rated the application more positively, found it easier to explore, and reported less confusion overall. The Release 3 task log also showed that most tested tasks were completed successfully, usually in one attempt, with low error counts and short completion times.
+
+### Insights
+
+1. **The UI improvements were effective.**  
+   Release 3 shows stronger usability outcomes and higher user satisfaction than the Release 2 baseline.
+
+2. **Search is now the main remaining weakness.**  
+   In Release 2, users reported many different issues. In Release 3, the most repeated problem became much more specific: search for non-Concordia places still needs improvement.
+
+3. **Confusion was reduced, but not fully eliminated.**  
+   Fewer users reported getting lost, but some interaction issues still remain, especially around search behavior, close/clear actions, and the shuttle feature.
+
+4. **Release 3 is more polished for general use.**  
+   The task logs suggest that the interface is now easier to understand and more consistent across the tested workflows.
+
+### Short conclusion
+
+Compared with Release 2, the Release 3 results show a **strong overall usability improvement**. The app became easier to use, easier to explore, and much better rated by users. The main remaining improvements should focus on **search behavior**, **exit/close interactions**, and **clarity for specialized features such as shuttle navigation**.
 <br>
-<br>
-<br>
+
 This is the click heatmaps generated from the Pilot usability testing:
 
 Map:
