@@ -407,14 +407,14 @@ Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/
 
 <img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
 
-#### Refining search behavior and search-related interactions
-Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
+#### Add Building Information
+Based on the usability testing results, one important improvement identified was the need for richer building information. While users could already select a building on the map, they did not have access to a short description or background information about that building, which limited the usefulness of the feature.
 
-To address this issue, the search behavior was improved so that once the user finishes typing and presses **Enter**, the search bar becomes unfocused. After that, the user can interact normally with the map and tap on a building to display its information.
+To address this issue, a dedicated **Info button** was added to the building information popup. When a user selects a building, they can now open an additional section that displays a short bio and useful contextual information about that building.
 
-This improvement was implemented to make the search flow more intuitive, prevent the search bar from interfering with other actions, and reduce frustration when switching from searching to exploring the map.
+This improvement was implemented to make the application more informative, help users better understand campus facilities, and provide more value than simple location-based navigation alone.
 
-Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/430)
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/396)
 
 <img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
 
@@ -427,15 +427,14 @@ This improvement was implemented to make the app more practical for everyday cam
 
 Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/429)
 
-#### Add Building Information
-Based on the usability testing results, one important improvement identified was the need for richer building information. While users could already select a building on the map, they did not have access to a short description or background information about that building, which limited the usefulness of the feature.
+#### Refining search behavior and search-related interactions
+Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
 
-To address this issue, a dedicated **Info button** was added to the building information popup. When a user selects a building, they can now open an additional section that displays a short bio and useful contextual information about that building.
+To address this issue, the search behavior was improved so that once the user finishes typing and presses **Enter**, the search bar becomes unfocused. After that, the user can interact normally with the map and tap on a building to display its information.
 
-This improvement was implemented to make the application more informative, help users better understand campus facilities, and provide more value than simple location-based navigation alone.
+This improvement was implemented to make the search flow more intuitive, prevent the search bar from interfering with other actions, and reduce frustration when switching from searching to exploring the map.
 
-Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/396)
-
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/430)
 
 ### Pull requests implementing the UI improvements
 
