@@ -228,11 +228,6 @@ Here is a link to the detailed result : [Link to Excel sheet](https://docs.googl
 
 Here is a link to the tasks(the questions asked to the user) for the full scale usability test: [Link to Google Doc](https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing)
 
-# Key Findings
-
-- Most tasks were completed successfully, indicating good overall usability.
-- Task 9 showed the most usability issues, with higher errors and the presence of rage clicks.
-
 
 ---
 
@@ -394,7 +389,6 @@ Based on the analysis of the usability reports, the following UI improvement act
 | Cannot click building information when there is text in the search bar | Have the bar clear itself when when user click on a building so user can see building information |
 | User cannot search for coffee near campus or anything not related to Concordia in the search bar  | Improve search functionality to support broader queries (e.g., cafés, nearby places) |
 |Concordia building on the map not clear enough that they are building for user that are visitor | Make the building 3d so that they stand out more and so that it is clear for the user that they are Concordia's building  |
-| Unclear campus switching | Improve visibility and labeling of the campus toggle (e.g., add “Campus” label) |
 | Lack of feature clarity | Provide onboarding or tooltips explaining key features |
 | Limited shuttle information | Display full shuttle schedule instead of only the next arrival |
 
@@ -402,13 +396,42 @@ These actions were intended to make the application more intuitive, reduce hesit
 
 ### UI improvements implemented
 
-The main improvements implemented in Release 3 include:
+#### Adding the close control for building popup
+Based on the usability testing results, one important issue identified was that users did not know how to close the building information pop-up after selecting a building on the map. Many users clicked around the screen trying to leave the pop-up, which caused confusion and frustration because there was no clear close action.
 
-- adding or improving close / clear controls where needed,
-- refining search behavior and search-related interactions,
-- improving button visibility and layout clarity,
-- improving route and navigation flow presentation,
-- and clarifying specialized features such as shuttle-related navigation.
+To address this issue, a visible **X button** was added to the building pop-up. This improvement gives users a clear and intuitive way to close the window and return to the main map view. The button was implemented so that users can exit the pop-up immediately without guessing where to tap.
+
+This change was made because a significant portion of users expressed frustration about not having a clear close option during usability testing. By adding the **X button**, the interface became easier to understand, reduced unnecessary user actions, and improved the overall navigation experience.
+
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/389)
+
+#### Refining search behavior and search-related interactions
+Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
+
+To address this issue, the search behavior was improved so that once the user finishes typing and presses **Enter**, the search bar becomes unfocused. After that, the user can interact normally with the map and tap on a building to display its information.
+
+This improvement was implemented to make the search flow more intuitive, prevent the search bar from interfering with other actions, and reduce frustration when switching from searching to exploring the map.
+
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/430)
+
+#### Ability to search Point of Interests
+Users could not effectively search for places near campus that were not directly related to Concordia buildings, such as coffee shops or other nearby services. In the previous version, users could type these locations into the search bar and see results, but selecting those results did not properly help them navigate to the desired place.
+
+To address this issue, an **Explore** feature was added. This improvement allows users to search for nearby non-Concordia places more effectively and access directions to those locations directly from the map interface. As a result, the application now supports a broader range of search queries and provides a more useful experience for users who want to find destinations near campus beyond academic buildings.
+
+This improvement was implemented to make the app more practical for everyday campus use and to reduce user frustration during search and navigation tasks.
+
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/429)
+
+#### Add Building Information
+Based on the usability testing results, one important improvement identified was the need for richer building information. While users could already select a building on the map, they did not have access to a short description or background information about that building, which limited the usefulness of the feature.
+
+To address this issue, a dedicated **building bio button** was added to the building information view. When a user selects a building, they can now open an additional section that displays a short bio and useful contextual information about that building, similar to the information available on Concordia’s official building pages.
+
+This improvement was implemented to make the application more informative, help users better understand campus facilities, and provide more value than simple location-based navigation alone.
+
+Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/396)
+
 
 ### Pull requests implementing the UI improvements
 
