@@ -426,7 +426,7 @@ Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/
 #### Add Building Information
 Based on the usability testing results, one important improvement identified was the need for richer building information. While users could already select a building on the map, they did not have access to a short description or background information about that building, which limited the usefulness of the feature.
 
-To address this issue, a dedicated **building bio button** was added to the building information view. When a user selects a building, they can now open an additional section that displays a short bio and useful contextual information about that building, similar to the information available on Concordia’s official building pages.
+To address this issue, a dedicated **Info button** was added to the building information popup. When a user selects a building, they can now open an additional section that displays a short bio and useful contextual information about that building.
 
 This improvement was implemented to make the application more informative, help users better understand campus facilities, and provide more value than simple location-based navigation alone.
 
