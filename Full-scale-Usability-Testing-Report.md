@@ -71,7 +71,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 10 | 1 | 0 | 1 | pass | 0 |  |
 | 5 | 20 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 25 | 3 | 0 | 1 | pass | 0 | The search bar only work for Concordia buildings, so when user try to search for non concordian building like cofee shop, he gets results, but when he click on them it does not focus on the location of what he searched, maybe we should implement a "search coffe shop near me" kind of functionnalities. |
+| 7 | 25 | 3 | 0 | 1 | pass | 0 | The search bar only works for Concordia buildings. |
 | 8 | 20 | 2 | 0 | 1 | pass | 0 |  |
 | 9 | 25 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -85,7 +85,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 25 | 3 | 0 | 1 | pass | 0 |  |
 | 5 | 10 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 25 | 3 | 0 | 1 | pass | 0 | The search bar only work for Concordia buildings, so when user try to search for non concordian building like cofee shop, he gets results, but when he click on them it does not focus on the location of what he searched, maybe we should implement a "search coffe shop near me" kind of functionnalities. |
+| 7 | 25 | 3 | 0 | 1 | pass | 0 | The search bar only work for Concordia buildings. |
 | 8 | 5 | 1 | 1 | 1 | pass | 0 |  |
 | 9 | 15 | 5 | 0 | 1 | pass | 0 |  |
 
@@ -97,9 +97,9 @@ The following table summarizes the results of the full-scale usability testing:
 | 2 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 3 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 4 | 10 | 1 | 0 | 1 | pass | 0 |  |
-| 5 | 60 | 5 | 0 | 1 | pass | 0 | it tooks more time than usual because the user was asking question while doing the task |
+| 5 | 60 | 5 | 0 | 1 | pass | 0 | It took more time than usual because the user was asking question while doing the task |
 | 6 | 10 | 3 | 0 | 1 | pass | 0 |  |
-| 7 | 10 | 3 | 0 | 1 | pass | 0 | The search bar only work for Concordia buildings, so when user try to search for non concordian building like cofee shop, he gets results, but when he click on them it does not focus on the location of what he searched, maybe we should implement a "search coffe shop near me" kind of functionnalities. |
+| 7 | 10 | 3 | 0 | 1 | pass | 0 |  |
 | 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 9 | 20 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -113,7 +113,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 10 | 4 | 0 | 1 | pass | 0 |  |
 | 5 | 30 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 30 | 3 | 0 | 1 | pass | 0 | Search bar does not works for coffe shop, also user had difficulty closing search bar after typing something. |
+| 7 | 30 | 3 | 0 | 1 | pass | 0 | Search bar does not works for coffee shop, also user had difficulty closing search bar after typing something. |
 | 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 9 | 30 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -143,7 +143,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 6 | 20 | 3 | 0 | 1 | pass | 0 |  |
 | 7 | 25 | 3 | 0 | 1 | pass | 0 |  |
 | 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 9 | 60 | 10 | 7 | 1 | pass | 2 | Cannot click building info when something is in search bar |
+| 9 | 60 | 10 | 7 | 1 | pass | 2 | Cannot click building info when something is in search bar. |
 
 ### Tester 7
 
@@ -155,7 +155,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 5 | 3 | 0 | 1 | pass | 0 |  |
 | 5 | 60 | 5 | 0 | 1 | pass | 0 |  |
 | 6 | 15 | 3 | 0 | 1 | pass | 0 |  |
-| 7 | 30 | 3 | 0 | 1 | pass | 0 | coffee near me does not works |
+| 7 | 30 | 3 | 0 | 1 | pass | 0 |  |
 | 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 9 | 20 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -169,7 +169,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 20 | 3 | 0 | 1 | pass | 0 |  |
 | 5 | 15 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 10 | 4 | 0 | 1 | pass | 0 |  |
-| 7 | 30 | 4 | 0 | 1 | pass | 0 | coffee near me does not works |
+| 7 | 30 | 4 | 0 | 1 | pass | 0 | Coffee near me does not works |
 | 8 | 7 | 1 | 0 | 1 | pass | 0 |  |
 | 9 | 120 | 10 | 7 | 1 | pass | 0 | Did not know what a shuttle bus was |
 
@@ -183,7 +183,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 10 | 1 | 0 | 1 | pass | 0 |  |
 | 5 | 60 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 30 | 3 | 0 | 1 | pass | 0 | coffe near me does not works |
+| 7 | 30 | 3 | 0 | 1 | pass | 0 | Coffee near me does not works |
 | 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
 | 9 | 15 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -197,7 +197,7 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 10 | 1 | 0 | 1 | pass | 0 |  |
 | 5 | 20 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 25 | 3 | 0 | 1 | pass | 0 | coffe near me does not works |
+| 7 | 25 | 3 | 0 | 1 | pass | 0 | Coffee near me does not works |
 | 8 | 20 | 2 | 0 | 1 | pass | 0 |  |
 | 9 | 25 | 4 | 0 | 1 | pass | 0 |  |
 
@@ -211,9 +211,11 @@ The following table summarizes the results of the full-scale usability testing:
 | 4 | 15 | 3 | 0 | 1 | pass | 0 |  |
 | 5 | 30 | 3 | 0 | 1 | pass | 0 |  |
 | 6 | 5 | 1 | 0 | 1 | pass | 0 |  |
-| 7 | 30 | 3 | 0 | 1 | pass | 0 | coffee near me does not works |
+| 7 | 30 | 3 | 0 | 1 | pass | 0 | Coffee near me does not works |
+| 8 | 5 | 1 | 0 | 1 | pass | 0 |  |
+| 9 | 20 | 5 | 0 | 1 | fail | 0 | The user tried to open directions, in order to access the shuttle bus, but when he clicked building, the building menu did not want to pop out. |
 
-Link to all the raw data for the result (WARNING ⚠️⚠️⚠️ This google sheet is in french, so the "." are replaced with ","): https://docs.google.com/spreadsheets/d/16D1IG7tvp-VPabZVJkfNPlCnih1mRW-lyWgsF83JAd0/edit?usp=sharing 
+Here is a link to the detailed result : [Link to Excel sheet](https://docs.google.com/spreadsheets/d/16D1IG7tvp-VPabZVJkfNPlCnih1mRW-lyWgsF83JAd0/edit?usp=sharing) 
 
 
 # Key Findings
