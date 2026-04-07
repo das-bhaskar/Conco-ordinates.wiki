@@ -405,6 +405,8 @@ This change was made because a significant portion of users expressed frustratio
 
 Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/389)
 
+<img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
+
 #### Refining search behavior and search-related interactions
 Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
 
@@ -413,6 +415,8 @@ To address this issue, the search behavior was improved so that once the user fi
 This improvement was implemented to make the search flow more intuitive, prevent the search bar from interfering with other actions, and reduce frustration when switching from searching to exploring the map.
 
 Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/430)
+
+<img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
 
 #### Ability to search Point of Interests
 Users could not effectively search for places near campus that were not directly related to Concordia buildings, such as coffee shops or other nearby services. In the previous version, users could type these locations into the search bar and see results, but selecting those results did not properly help them navigate to the desired place.
