@@ -369,10 +369,31 @@ This chart shows the average number of repeated rapid clicks/taps, which can ind
 
 
 ---
+## Analysis and actions [Sprint 5, 6]
 
-# Analysis and Actions
+### Analysis
 
-Based on the usability test results, the following improvements were identified:
+The usability reports showed that the application improved significantly in Release #3, but they also revealed a few remaining interface issues that still affect the user experience.
+
+Compared with the Pilot Testing, users found the app easier to use, easier to explore, and less confusing overall. Task performance also improved, since most tasks were completed successfully in a single attempt with low error counts. This suggests that the UI changes made in Release #3 improved both clarity and efficiency.
+
+However, the reports also highlighted several remaining usability problems:
+
+- **Search limitations:** users still had difficulty searching for non-Concordia places such as coffee shops and other nearby destinations.
+- **Search bar interaction issues:** in some cases, the search bar was difficult to clear or close, and it could interfere with other interactions.
+- **Control visibility:** some users had difficulty noticing certain buttons or understanding what they were supposed to do.
+- **Feature clarity:** the shuttle feature was not immediately clear to all users, especially first-time users.
+- **Navigation flow friction:** some tasks required extra hesitation or unnecessary interaction before completion.
+
+### Actions taken for UI improvements
+
+Based on the analysis of the usability reports, the following UI improvement actions were taken in Release #3:
+
+- improved the visibility and placement of important controls,
+- refined the search and panel interaction flow,
+- made navigation actions easier to identify,
+- reduced sources of confusion in route-related workflows,
+- and improved interface consistency across screens.
 
 | Issue | Improvement |
 |------|-------------|
@@ -382,3 +403,30 @@ Based on the usability test results, the following improvements were identified:
 | Unclear campus switching | Improve visibility and labeling of the campus toggle (e.g., add “Campus” label) |
 | Lack of feature clarity | Provide onboarding or tooltips explaining key features |
 | Limited shuttle information | Display full shuttle schedule instead of only the next arrival |
+
+These actions were intended to make the application more intuitive, reduce hesitation during task completion, and improve the experience for both familiar and unfamiliar users.
+
+### UI improvements implemented
+
+The main improvements implemented in Release #3 include:
+
+- adding or improving close / clear controls where needed,
+- refining search behavior and search-related interactions,
+- improving button visibility and layout clarity,
+- improving route and navigation flow presentation,
+- and clarifying specialized features such as shuttle-related navigation.
+
+### Pull requests implementing the UI improvements
+
+The following pull requests were used to implement the UI improvements in Release #3:
+
+- **PR #[insert number]** – Improve search interaction and result handling  
+- **PR #[insert number]** – Add or refine close / clear controls  
+- **PR #[insert number]** – Improve button visibility and interface clarity  
+- **PR #[insert number]** – Refine navigation flow and route interaction  
+- **PR #[insert number]** – Improve shuttle feature clarity and usability  
+
+### Conclusion
+
+The Release #3 usability results show that the implemented UI changes were effective. Users were able to complete tasks more successfully, the interface became easier to understand, and overall satisfaction increased. The remaining issues identified in the reports provide clear direction for future refinements.
+
