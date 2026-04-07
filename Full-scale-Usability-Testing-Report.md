@@ -437,11 +437,11 @@ Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/
 
 The following pull requests were used to implement the UI improvements in Release 3:
 
-- **PR #[insert number]** – Improve search interaction and result handling  
-- **PR #[insert number]** – Add or refine close / clear controls  
-- **PR #[insert number]** – Improve button visibility and interface clarity  
-- **PR #[insert number]** – Refine navigation flow and route interaction  
-- **PR #[insert number]** – Improve shuttle feature clarity and usability  
+- **PR 421** – Adding the close control for building popup  
+- **PR 421** – Add Building Information  
+- **PR #[insert number]** – Refining search behavior and search-related interactions  
+- **PR #398** – Ability to search Point of Interests  
+
 
 ### Conclusion
 
