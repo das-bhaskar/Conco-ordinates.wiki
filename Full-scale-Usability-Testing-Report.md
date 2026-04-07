@@ -369,13 +369,13 @@ This chart shows the average number of repeated rapid clicks/taps, which can ind
 
 
 ---
-## Analysis and actions [Sprint 5, 6]
+## Analysis and actions 
 
 ### Analysis
 
-The usability reports showed that the application improved significantly in Release #3, but they also revealed a few remaining interface issues that still affect the user experience.
+The usability reports showed that the application improved significantly in Release 3, but they also revealed a few remaining interface issues that still affect the user experience.
 
-Compared with the Pilot Testing, users found the app easier to use, easier to explore, and less confusing overall. Task performance also improved, since most tasks were completed successfully in a single attempt with low error counts. This suggests that the UI changes made in Release #3 improved both clarity and efficiency.
+Compared with the Pilot Testing, users found the app easier to use, easier to explore, and less confusing overall. Task performance also improved, since most tasks were completed successfully in a single attempt with low error counts. This suggests that the UI changes made in Release 3 improved both clarity and efficiency.
 
 However, the reports also highlighted several remaining usability problems:
 
@@ -387,18 +387,12 @@ However, the reports also highlighted several remaining usability problems:
 
 ### Actions taken for UI improvements
 
-Based on the analysis of the usability reports, the following UI improvement actions were taken in Release #3:
-
-- improved the visibility and placement of important controls,
-- refined the search and panel interaction flow,
-- made navigation actions easier to identify,
-- reduced sources of confusion in route-related workflows,
-- and improved interface consistency across screens.
+Based on the analysis of the usability reports, the following UI improvement actions were identified:
 
 | Issue | Improvement |
 |------|-------------|
 | Cannot click building information when there is text in the search bar | Have the bar clear itself when when user click on a building so user can see building information |
-| User cannot search for coffe near campus or anything not related to Concordia in the search bar  | Improve search functionality to support broader queries (e.g., cafés, nearby places) |
+| User cannot search for coffee near campus or anything not related to Concordia in the search bar  | Improve search functionality to support broader queries (e.g., cafés, nearby places) |
 |Concordia building on the map not clear enough that they are building for user that are visitor | Make the building 3d so that they stand out more and so that it is clear for the user that they are Concordia's building  |
 | Unclear campus switching | Improve visibility and labeling of the campus toggle (e.g., add “Campus” label) |
 | Lack of feature clarity | Provide onboarding or tooltips explaining key features |
@@ -408,7 +402,7 @@ These actions were intended to make the application more intuitive, reduce hesit
 
 ### UI improvements implemented
 
-The main improvements implemented in Release #3 include:
+The main improvements implemented in Release 3 include:
 
 - adding or improving close / clear controls where needed,
 - refining search behavior and search-related interactions,
@@ -418,7 +412,7 @@ The main improvements implemented in Release #3 include:
 
 ### Pull requests implementing the UI improvements
 
-The following pull requests were used to implement the UI improvements in Release #3:
+The following pull requests were used to implement the UI improvements in Release 3:
 
 - **PR #[insert number]** – Improve search interaction and result handling  
 - **PR #[insert number]** – Add or refine close / clear controls  
@@ -428,5 +422,5 @@ The following pull requests were used to implement the UI improvements in Releas
 
 ### Conclusion
 
-The Release #3 usability results show that the implemented UI changes were effective. Users were able to complete tasks more successfully, the interface became easier to understand, and overall satisfaction increased. The remaining issues identified in the reports provide clear direction for future refinements.
+The Release 3 usability results show that the implemented UI changes were effective. Users were able to complete tasks more successfully, the interface became easier to understand, and overall satisfaction increased. The remaining issues identified in the reports provide clear direction for future refinements.
 
