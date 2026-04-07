@@ -335,6 +335,15 @@ https://docs.google.com/spreadsheets/d/1Md9sewHU19dxdWtv0M1f_HhzA211Rb0bpfV5pgq6
 
 ---
 
+## Usability Metrics Charts
+
+### 1. Task Completion Time
+
+This chart shows the average time required to complete each task.
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/ce855afd-f801-4304-b030-04fc18204269" />
+
+---
+
 # Analysis and Actions
 
 Based on the usability test results, the following improvements were identified:
