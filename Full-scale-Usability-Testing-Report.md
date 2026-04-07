@@ -308,7 +308,7 @@ The Release 3 results show a clear improvement in usability. Users rated the app
 Compared with Release 2, the Release 3 results show a **strong overall usability improvement**. The app became easier to use, easier to explore, and much better rated by users. 
 
 ---
-##Heatmaps generated in Pilot Testing
+## Heatmaps generated in Pilot Testing
 
 This is the click heatmaps generated from the Pilot usability testing:
 
