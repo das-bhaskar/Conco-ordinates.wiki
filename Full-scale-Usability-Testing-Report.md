@@ -305,7 +305,7 @@ The Release 3 results show a clear improvement in usability. Users rated the app
 
 ### Short conclusion
 
-Compared with Release 2, the Release 3 results show a **strong overall usability improvement**. The app became easier to use, easier to explore, and much better rated by users. The main remaining improvements should focus on **search behavior**, **exit/close interactions**, and **clarity for specialized features such as shuttle navigation**.
+Compared with Release 2, the Release 3 results show a **strong overall usability improvement**. The app became easier to use, easier to explore, and much better rated by users. 
 <br>
 
 This is the click heatmaps generated from the Pilot usability testing:
