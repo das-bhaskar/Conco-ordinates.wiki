@@ -226,7 +226,7 @@ The following table summarizes the results of the full-scale usability testing:
 
 Here is a link to the detailed result : [Link to Excel sheet](https://docs.google.com/spreadsheets/d/16D1IG7tvp-VPabZVJkfNPlCnih1mRW-lyWgsF83JAd0/edit?usp=sharing) 
 
-Here is a link to the tasks(the questions asked to the user) for the full scale usability test: https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing
+Here is a link to the tasks(the questions asked to the user) for the full scale usability test: [Link to Google Doc](https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing)
 
 # Key Findings
 
