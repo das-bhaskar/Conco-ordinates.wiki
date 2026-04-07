@@ -292,7 +292,7 @@ The Release 3 results show a clear improvement in usability. Users rated the app
 ### Insights
 
 1. **The UI improvements were effective.**  
-   Release 3 shows stronger usability outcomes and higher user satisfaction than the Release 2 baseline.
+   Release 3 shows stronger usability outcomes and higher user satisfaction than the Release 2 Pilot Testing.
 
 2. **Search is now the main remaining weakness.**  
    In Release 2, users reported many different issues. In Release 3, the most repeated problem became much more specific: search for non-Concordia places still needs improvement.
