@@ -340,7 +340,37 @@ https://docs.google.com/spreadsheets/d/1Md9sewHU19dxdWtv0M1f_HhzA211Rb0bpfV5pgq6
 ### 1. Task Completion Time
 
 This chart shows the average time required to complete each task.
-<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/ce855afd-f801-4304-b030-04fc18204269" />
+![Task Completion Time](<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/ce855afd-f801-4304-b030-04fc18204269" />)
+
+### 2. Task Success Rate
+
+This chart shows the percentage of successful task completions.
+
+![Task Success Rate](chart_task_success_rate.png)
+
+### 3. Number of Steps
+
+This chart shows the average number of clicks/taps required to complete each task.
+
+![Number of Steps](chart_number_of_steps.png)
+
+### 4. Number of Errors
+
+This chart shows the average number of user mistakes made during each task.
+
+![Number of Errors](chart_number_of_errors.png)
+
+### 5. Number of Attempts
+
+This chart shows the average number of tries required to complete each task.
+
+![Number of Attempts](chart_number_of_attempts.png)
+
+### 6. Rage Clicks
+
+This chart shows the average number of repeated rapid clicks/taps, which can indicate frustration or confusion.
+
+![Rage Clicks](chart_rage_clicks.png)
 
 ---
 
