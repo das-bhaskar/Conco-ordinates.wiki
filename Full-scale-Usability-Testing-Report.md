@@ -13,10 +13,10 @@ For the usability testing, the participants were chosen so that they reflect the
 
 The usability testing group included users with the following characteristics:
 
-- **Age:** Primarily 18–30 years old, representing typical undergraduate and graduate students.
+- **Age:** Primarily 18–35 years old, representing typical undergraduate and graduate students.
 - **Gender:** A mixed group of participants, so the results are not biased toward a single gender.
 - **Technical expertise:** Users with varying levels of comfort with mobile applications, ranging from average smartphone users to more technically experienced users.
-- **Campus familiarity:** A mix of students who are very familiar with Concordia campuses and students who are new to the campuses or unfamiliar with specific buildings and rooms.
+- **Campus familiarity:** A mix of students who are very familiar with Concordia campuses and students who are new to the campuses or unfamiliar with specific buildings and rooms (including the visitors).
 - **Schedule complexity:** Students with different academic schedules, including users who rely heavily on Google Calendar and users with simpler schedules.
 - **Accessibility needs:** At least some participants who can evaluate accessibility-related functions, such as mobility-friendly routing and indoor navigation support.
 - **Navigation habits:** A mix of students who mainly stay on one campus and students who regularly move between SGW and Loyola.
@@ -80,12 +80,6 @@ Several other usability testing tools were also considered during the research p
 
 Google doc was used to wrote the tasks for the full scale usability test, here is the link to the questions asked to the user: https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing
 
----
-
-# User Group Characteristics / Load Characteristics
-
-The usability testing participants consisted mainly of individuals between 20 and 50 years old who are familiar with using smartphones and mobile applications. Although the application is primarily intended for university students, including participants with different age groups helps evaluate whether the interface is easy to use for a broader range of users.
-The participants therefore represent users who may interact with the application when navigating the campus.
 
 ---
 
