@@ -405,10 +405,12 @@ This change was made because a significant portion of users expressed frustratio
 
 Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/389)
 
-The Old UI
+#### The Old UI
+<br>
 <img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
 <br>
-The New UI
+#### The New UI
+<br>
 <img width="455" height="981" alt="Screenshot 2026-04-04 at 23 20 51" src="https://github.com/user-attachments/assets/d5b51ec8-7cec-4b2d-aee6-62d0159b3aa1" />
 
 #### Add Building Information
@@ -420,10 +422,12 @@ This improvement was implemented to make the application more informative, help 
 
 Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/396)
 
-The Old UI
+####The Old UI
+<br>
 <img width="367" height="793" alt="Image" src="https://github.com/user-attachments/assets/02e856e5-1fde-4079-b5d9-69a024c62a25" />
 <br>
-The New UI
+#### The New UI
+<br>
 <img width="455" height="981" alt="Screenshot 2026-04-04 at 23 20 51" src="https://github.com/user-attachments/assets/d5b51ec8-7cec-4b2d-aee6-62d0159b3aa1" />
 <img width="463" height="990" alt="Screenshot 2026-04-04 at 23 21 33" src="https://github.com/user-attachments/assets/6953eafb-323c-40f4-acd2-c9d753acebca" />
 <img width="457" height="985" alt="Screenshot 2026-04-04 at 23 21 53" src="https://github.com/user-attachments/assets/a6bb74a7-d8d5-4386-bbb7-28709c609eb3" />
