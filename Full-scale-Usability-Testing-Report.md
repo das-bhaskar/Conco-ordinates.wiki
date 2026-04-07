@@ -5,6 +5,27 @@ Usability testing is conducted to evaluate how effectively users can interact wi
 
 ---
 
+# Usability Testing Participants
+
+For the usability testing, the participants were chosen so that they reflect the characteristics of the intended end-users of the application.
+
+### Participant Characteristics
+
+The usability testing group included users with the following characteristics:
+
+- **Age:** Primarily 18–30 years old, representing typical undergraduate and graduate students.
+- **Gender:** A mixed group of participants, so the results are not biased toward a single gender.
+- **Technical expertise:** Users with varying levels of comfort with mobile applications, ranging from average smartphone users to more technically experienced users.
+- **Campus familiarity:** A mix of students who are very familiar with Concordia campuses and students who are new to the campuses or unfamiliar with specific buildings and rooms.
+- **Schedule complexity:** Students with different academic schedules, including users who rely heavily on Google Calendar and users with simpler schedules.
+- **Accessibility needs:** At least some participants who can evaluate accessibility-related functions, such as mobility-friendly routing and indoor navigation support.
+- **Navigation habits:** A mix of students who mainly stay on one campus and students who regularly move between SGW and Loyola.
+
+### Similarity to Intended End-Users
+
+The test users are similar to the intended end-users because they belong to the same general population that the app is designed for: university students navigating Concordia campuses. Their age range, mobile app usage, class scheduling habits, and campus navigation needs closely match those of the real target users. In addition, including participants with different levels of campus familiarity and technical expertise helps ensure that the results reflect both new and experienced users.
+
+
 # Metrics
 
 The following usability metrics were used:
