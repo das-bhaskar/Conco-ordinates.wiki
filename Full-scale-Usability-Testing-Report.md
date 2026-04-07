@@ -5,6 +5,15 @@ Usability testing is conducted to evaluate how effectively users can interact wi
 
 ---
 
+# Tools
+
+For the usability testing, the tools selected were Google Forms and Smartlook. Google Forms was chosen because we can easily make surveys with it. The survey generated was used to gather information about user satisfaction, perceived ease of use, and overall user experience. Here is the link to the survey for the full scale usability testing: https://forms.gle/opBNFxW2fcB2cfvN8
+
+Smartlook was selected because it provides useful usability testing features such as session recording and heatmap visualization, which allow us to observe how users interact with the application. These recordings help identify potential usability issues such as repeated taps, navigation difficulties, or confusion when interacting with the interface.
+Several other usability testing tools were also considered during the research phase, but many of them require paid enterprise plans or are primarily designed for web applications. Smartlook was therefore selected because it offers the necessary features for usability analysis while remaining accessible for a student project.
+
+---
+
 # Usability Testing Participants
 
 For the usability testing, the participants were chosen so that they reflect the characteristics of the intended end-users of the application.
@@ -217,23 +226,12 @@ The following table summarizes the results of the full-scale usability testing:
 
 Here is a link to the detailed result : [Link to Excel sheet](https://docs.google.com/spreadsheets/d/16D1IG7tvp-VPabZVJkfNPlCnih1mRW-lyWgsF83JAd0/edit?usp=sharing) 
 
+Here is a link to the tasks(the questions asked to the user) for the full scale usability test: https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing
 
 # Key Findings
 
 - Most tasks were completed successfully, indicating good overall usability.
 - Task 9 showed the most usability issues, with higher errors and the presence of rage clicks.
-
-
----
-
-# Tools
-
-For the usability testing, the tools selected were Google Forms and Smartlook. Google Forms was chosen because we can easily make surveys with it. The survey generated was used to gather information about user satisfaction, perceived ease of use, and overall user experience. Here is the link to the survey for the full scale usability testing: https://forms.gle/opBNFxW2fcB2cfvN8
-
-Smartlook was selected because it provides useful usability testing features such as session recording and heatmap visualization, which allow us to observe how users interact with the application. These recordings help identify potential usability issues such as repeated taps, navigation difficulties, or confusion when interacting with the interface.
-Several other usability testing tools were also considered during the research phase, but many of them require paid enterprise plans or are primarily designed for web applications. Smartlook was therefore selected because it offers the necessary features for usability analysis while remaining accessible for a student project.
-
-Google doc was used to wrote the tasks for the full scale usability test, here is the link to the questions asked to the user: https://docs.google.com/document/d/1xQRllO8hXywbPUfI1AlKdNCVsiZBC7O6_xzkS27lu_g/edit?usp=sharing
 
 
 ---
