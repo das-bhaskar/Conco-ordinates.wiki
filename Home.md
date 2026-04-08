@@ -60,10 +60,12 @@
 * [[Sprint 5 – Retrospective]]
 * [[Sprint 6 – Summary]]
 * [[Sprint 6 – Retrospective]]
-* [[Sprint 5–6 – E2E Tests]]
+* [[Release 3 – Quality Measurements]]
+* [[Release 3 – Code Reviews]]
+* [[Release 3 – Refactoring Report]]
 * [[Full scale Usability Testing Report]]
 * [[Sprint 5–6 – E2E Tests]]
-* [[Release 3 – Code Reviews]]
+
 
 ---
 
