@@ -455,22 +455,12 @@ This improvement was implemented to make the app more practical for everyday cam
 
 
 
-#### Refining search behavior and search-related interactions
-Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
-
-To address this issue, the search behavior was improved so that once the user finishes typing and presses **Enter**, the search bar becomes unfocused. After that, the user can interact normally with the map and tap on a building to display its information.
-
-This improvement was implemented to make the search flow more intuitive, prevent the search bar from interfering with other actions, and reduce frustration when switching from searching to exploring the map.
-
-Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/430)
-
 ### Pull requests implementing the UI improvements
 
 The following pull requests were used to implement the UI improvements in Release 3:
 
 - **PR 421** – Adding the close control for building popup  
 - **PR 421** – Add Building Information  
-- **PR #[insert number]** – Refining search behavior and search-related interactions  
 - **PR #398** – Ability to search Point of Interests  
 
 
