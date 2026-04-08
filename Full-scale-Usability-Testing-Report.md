@@ -461,7 +461,7 @@ The following pull requests were used to implement the UI improvements in Releas
 
 - **PR 421** – Adding the close control for building popup  
 - **PR 421** – Add Building Information  
-- **PR #398** – Ability to search Point of Interests  
+- **PR 398** – Ability to search Point of Interests  
 
 
 ### Conclusion
