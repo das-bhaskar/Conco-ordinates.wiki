@@ -443,7 +443,17 @@ To address this issue, an **Explore** feature was added. This improvement allows
 
 This improvement was implemented to make the app more practical for everyday campus use and to reduce user frustration during search and navigation tasks.
 
-Link to the issue: [Link](https://github.com/das-bhaskar/Conco-ordinates/issues/429)
+#### The Old UI
+<br>
+<img width="334" height="643" alt="Screenshot (426)" src="https://github.com/user-attachments/assets/a8a0ed63-b723-4179-a8b3-ffaec62863c8" />
+<br>
+
+#### The New UI
+<br>
+<img width="338" height="647" alt="Screenshot (429)" src="https://github.com/user-attachments/assets/727f9df8-5e8e-43c8-ab68-d8e0488e2ebc" />
+<img width="328" height="630" alt="Screenshot (430)" src="https://github.com/user-attachments/assets/d82305e3-8190-48ae-a30d-80816ad463bd" />
+
+
 
 #### Refining search behavior and search-related interactions
 Users could not open building information while there was still text active in the search bar. This created confusion because users expected to be able to tap on a building directly, but the search bar remained focused and blocked that interaction.
